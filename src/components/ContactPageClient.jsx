@@ -8,8 +8,8 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import { track, waLink } from "@/components/comparison/Interactive";
 import { getRecaptchaToken, recaptchaEnabled } from "@/lib/recaptcha";
 
-// Brochure is being revised — the button stays, but the download is off until the new PDF is in place.
-const BROCHURE_AVAILABLE = false;
+// Company brochure 2026 (public/pdf). Set to false to switch the download off while a new version is prepared.
+const BROCHURE_AVAILABLE = true;
 
 const FIELD_BASE =
   "w-full bg-[#161616] border border-white/10 rounded-lg px-4 py-3.5 sm:py-3 text-[15px] sm:text-[14px] text-white placeholder:text-white/55 focus:outline-none focus:border-white/30 focus:bg-[#1c1c1c] transition-colors";
@@ -149,12 +149,11 @@ export default function ContactPageClient() {
               Kozhikode (Calicut), Kerala 673014
             </address>
 
-            {/* Brochure download — button stays visible; the download is disabled until the updated brochure is ready.
-                Set BROCHURE_AVAILABLE to true to re-enable it. */}
+            {/* Brochure download (tracked as GA4 "brochure_download"). BROCHURE_AVAILABLE = false shows "coming soon" instead. */}
             <a
               style={rise(0.22)}
               {...(BROCHURE_AVAILABLE
-                ? { href: "/pdf/Ivoniz%20Brochure%202026.pdf", download: "Ivoniz Brochure 2026.pdf" }
+                ? { href: "/pdf/Ivoniz_Brochure_2026.pdf", download: "Ivoniz-LLP-Brochure-2026.pdf", onClick: () => track("brochure_download", { location: "contact_page" }) }
                 : { "aria-disabled": true, role: "link", title: "Updated brochure coming soon" })}
               className={`hero-rise group mt-6 flex items-center gap-4 bg-white/3 border border-white/10 rounded-xl p-3 max-w-sm transition-colors ${
                 BROCHURE_AVAILABLE ? "hover:border-white/25 hover:bg-white/5" : "cursor-default"
@@ -170,7 +169,7 @@ export default function ContactPageClient() {
                 <p className="font-semibold text-white text-[14px] leading-tight">Download Our Brochure</p>
                 {BROCHURE_AVAILABLE ? (
                   <p className="text-white/60 text-[12px] mt-1 flex items-center gap-1.5">
-                    PDF · 2.8 MB
+                    PDF · 1.1 MB
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" className="group-hover:translate-y-0.5 transition-transform" aria-hidden="true">
                       <path d="M12 3v13m0 0-5-5m5 5 5-5M5 21h14" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                     </svg>
