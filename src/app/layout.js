@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import RightQuickActions from "@/components/RightQuickActions";
 import ChatWidgetLoader from "@/components/ChatWidgetLoader";
 import LeadPopup from "@/components/LeadPopup";
+import HideOnArabic from "@/components/ar/HideOnArabic";
 import AnalyticsRouteTracker from "@/components/AnalyticsRouteTracker";
 import { organizationSchema, websiteSchema } from "@/lib/schema";
 
@@ -98,18 +99,21 @@ export const viewport = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    /* Arabic pages: scripts/arabic-html.mjs rewrites lang and dir after the build */
+    <html lang="en" suppressHydrationWarning>
       <body
         className={`${geistSans.variable} ${openSans.variable} antialiased`}
         suppressHydrationWarning
       >
         {/* ── Skip navigation — first focusable element for keyboard/screen-reader users ── */}
-        <a
-          href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-200 focus:px-5 focus:py-3 focus:rounded-full focus:bg-black focus:text-white focus:text-sm focus:font-semibold focus:shadow-2xl"
-        >
-          Skip to main content
-        </a>
+        <HideOnArabic>
+          <a
+            href="#main-content"
+            className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-200 focus:px-5 focus:py-3 focus:rounded-full focus:bg-black focus:text-white focus:text-sm focus:font-semibold focus:shadow-2xl"
+          >
+            Skip to main content
+          </a>
+        </HideOnArabic>
 
         {/* ── Sitewide JSON-LD — Organization/LocalBusiness + WebSite ── */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />
@@ -164,11 +168,13 @@ export default function RootLayout({ children }) {
         </noscript>
 
         <AnalyticsRouteTracker/>
-        <Navbar/>
+        <HideOnArabic><Navbar/></HideOnArabic>
         {children}
-        <RightQuickActions/>
-        <ChatWidgetLoader/>
-        <LeadPopup/>
+        <HideOnArabic>
+          <RightQuickActions/>
+          <ChatWidgetLoader/>
+          <LeadPopup/>
+        </HideOnArabic>
       </body>
     </html>
   );

@@ -3,6 +3,7 @@
    text clickable, so the header points people to /sitemap, the page with links. */
 @import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&display=swap");
 @namespace image url("http://www.google.com/schemas/sitemap-image/1.1");
+@namespace xhtml url("http://www.w3.org/1999/xhtml");
 
 urlset {
   display: grid;
@@ -74,7 +75,7 @@ lastmod::before { content: "Updated "; }
 
 changefreq,
 priority,
-image|image { display: none; }
+image|image, xhtml|link { display: none; }
 
 /* Phones: an XML file cannot carry a viewport meta tag, so mobile browsers
    lay it out at desktop width (~980px) and shrink it. Touch screens get

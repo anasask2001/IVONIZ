@@ -32,7 +32,7 @@ export const OUTLINE = {
 export function Label({ children, dark = true }) {
   return (
     <div className="flex items-center gap-2.5 mb-5">
-      <span className={`text-[10px] ${dark ? "text-white" : "text-black"}`} style={{ lineHeight: 1 }} aria-hidden="true">▶</span>
+      <span className={`rtl-flip text-[10px] ${dark ? "text-white" : "text-black"}`} style={{ lineHeight: 1 }} aria-hidden="true">▶</span>
       <span className={`text-[12px] sm:text-[11px] font-bold tracking-[0.2em] sm:tracking-[0.22em] uppercase ${dark ? "text-white/60" : "text-black/60"}`}>{children}</span>
     </div>
   );
@@ -54,11 +54,11 @@ export function Heading({ children, dark = true, className = "" }) {
 export function HeroTitle({ children, outline }) {
   return (
     <h1
-      className="m-0 max-w-[1100px]"
+      className="hero-title m-0 max-w-[1100px]"
       style={{ fontFamily: OPEN_SANS, fontWeight: 300, fontSize: "clamp(40px, 6.4vw, 96px)", lineHeight: 0.98, letterSpacing: "-0.03em", color: "#D9D9D9" }}
     >
       {children}
-      {outline && <> <span style={OUTLINE}>{outline}</span></>}
+      {outline && <> <span className="hero-outline" style={OUTLINE}>{outline}</span></>}
     </h1>
   );
 }
@@ -104,7 +104,7 @@ export function FaqList({ items }) {
             <h3 className="text-[16.5px] sm:text-[18px] text-white leading-snug" style={{ fontFamily: OPEN_SANS, fontWeight: 400 }}>{f.q}</h3>
             <span className="shrink-0 w-9 h-9 sm:w-8 sm:h-8 rounded-full border border-white/20 flex items-center justify-center text-white/80 text-[18px] leading-none transition-transform duration-300 group-open:rotate-45" aria-hidden="true">+</span>
           </summary>
-          <p className="mt-3 text-[15px] leading-[1.75] text-white/60 sm:pr-12">{f.a}</p>
+          <p className="mt-3 text-[15px] leading-[1.75] text-white/60 sm:pe-12">{f.a}</p>
         </details>
       ))}
     </div>

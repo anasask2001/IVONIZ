@@ -222,7 +222,7 @@ export function PlatformQuiz() {
 const FORM_TARGETS = ["quote", "free-audit"];
 const findForm = () => FORM_TARGETS.map((id) => document.getElementById(id)).find(Boolean) || null;
 
-export function StickyMobileCTA({ message = "Hi Ivoniz, I'm comparing a custom website vs WordPress for my business. Can you help me choose?", estimateLabel = "Get Estimate", dark = false }) {
+export function StickyMobileCTA({ message = "Hi Ivoniz, I'm comparing a custom website vs WordPress for my business. Can you help me choose?", estimateLabel = "Get Estimate", whatsappLabel = "WhatsApp", dark = false }) {
   const [scrolled, setScrolled] = useState(false);
   const [formInView, setFormInView] = useState(false);
   const [typing, setTyping] = useState(false);
@@ -303,7 +303,7 @@ export function StickyMobileCTA({ message = "Hi Ivoniz, I'm comparing a custom w
           onClick={() => track("whatsapp_click", { location: "sticky_mobile" })}
           className="h-12 rounded-full bg-[#25d366] text-white text-[14.5px] font-bold flex items-center justify-center gap-2 active:scale-[0.98] transition-transform"
         >
-          <FaWhatsapp aria-hidden="true" /> WhatsApp
+          <FaWhatsapp aria-hidden="true" /> {whatsappLabel}
         </a>
       </div>
     </div>
@@ -321,7 +321,7 @@ export function PillLink({ href, label, location, event = "generate_lead_click",
     <>
       {icon}
       {label}
-      <FiArrowUpRight aria-hidden="true" className="text-[15px] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200" />
+      <FiArrowUpRight aria-hidden="true" className="rtl-flip text-[15px] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200" />
     </>
   );
   const onClick = () => track(event, { location });

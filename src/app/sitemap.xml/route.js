@@ -12,8 +12,9 @@ export function GET() {
   const urls = sitemapEntries()
     .map((e) => {
       const images = (e.images || []).map((img) => `\n    <image:image><image:loc>${esc(img)}</image:loc></image:image>`).join("");
+      const langs = e.alternates.map(([lang, href]) => `\n    <xhtml:link rel="alternate" hreflang="${lang}" href="${esc(href)}"/>`).join("");
       return `  <url>
-    <loc>${esc(e.url)}</loc>
+    <loc>${esc(e.url)}</loc>${langs}
     <lastmod>${e.lastModified.toISOString().slice(0, 10)}</lastmod>
     <changefreq>${e.changeFrequency}</changefreq>
     <priority>${e.priority}</priority>${images}
@@ -23,7 +24,7 @@ export function GET() {
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="/sitemap.css"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${urls}
 </urlset>
 `;

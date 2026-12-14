@@ -9,6 +9,7 @@ import { WEBSITE_ID, ORG_ID } from "@/lib/schema";
 import { CLIENTS, domainOf } from "@/lib/clients";
 import { PillLink, StickyMobileCTA } from "@/components/comparison/Interactive";
 import { PAD, OPEN_SANS, GLASS, waLink, Label, Heading, HeroTitle, Grid, FaqList } from "@/components/site/SiteUI";
+import LanguageLink from "@/components/ar/LanguageLink";
 import ProjectQuoteForm from "@/components/site/ProjectQuoteForm";
 import { WP_DUBAI_RANGE, CATALOGUE_PACKAGES, STORE_TYPES, PORTAL_PACKAGES } from "@/components/ecommerce/costs";
 
@@ -135,7 +136,10 @@ export default function WebsiteDubaiPage() {
       <section className={`relative pt-28 sm:pt-40 pb-12 sm:pb-20 ${PAD} overflow-hidden`} style={{ background: "#060606" }}>
         <Grid />
         <div className="relative mx-auto max-w-[1400px]">
-          <Breadcrumbs dark items={[{ label: "Website Development", href: W }, { label: "Websites for Dubai Businesses", href: `${W}/website-development-company-dubai` }]} />
+          <div className="flex items-start justify-between gap-4">
+            <Breadcrumbs dark items={[{ label: "Website Development", href: W }, { label: "Websites for Dubai Businesses", href: `${W}/website-development-company-dubai` }]} />
+            <LanguageLink url={PAGE_URL} />
+          </div>
           <div className="mt-8"><Label>Dubai · UAE · Remote team in Kerala</Label></div>
           <HeroTitle outline="for Dubai Businesses">Web Design and Web Development Agency</HeroTitle>
           <div className="mt-10 grid lg:grid-cols-[1fr_auto] gap-8 lg:gap-16 items-end">

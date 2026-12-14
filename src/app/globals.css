@@ -258,3 +258,18 @@ html[data-popup-open] .chat-root { display: none; }
 .article pre { background: #0b0b0c; color: #e8e8ea; border-radius: 12px; padding: 16px 18px; overflow-x: auto; font-size: 13.5px; line-height: 1.6; }
 .article pre code { background: none; padding: 0; color: inherit; font-size: inherit; }
 .article code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: #f1f1f3; border-radius: 6px; padding: 1px 6px; font-size: 0.88em; color: #000; }
+
+/* ── Arabic pages (src/app/ar) ──
+   Arabic letters join up, so tracking must be 0; the script also needs more
+   line height, and text-stroke outlines show every join, so that is a plain tint. */
+.ar {
+  --font-open-sans: var(--font-ar);
+  font-family: var(--font-ar), "Segoe UI", Tahoma, sans-serif;
+}
+.ar :is(h1, h2, h3, p, span, a, button, label, legend, th, td, summary, input, textarea, li) { letter-spacing: 0 !important; }
+.ar .hero-title { font-size: clamp(36px, 5.2vw, 76px) !important; line-height: 1.3 !important; }
+.ar h2 { line-height: 1.4 !important; }
+.ar .hero-outline { -webkit-text-stroke: 0 !important; -webkit-text-fill-color: rgba(217, 217, 217, 0.55) !important; }
+.ar .rtl-flip { transform: scaleX(-1); }
+.ar th { font-size: 14px; }
+.ar ::placeholder { text-align: start; }

@@ -265,6 +265,7 @@ export default function Footer({ hideLocation = false }) {
             <Link href="/privacy" className="py-3 -my-3 hover:text-black transition-colors">Privacy Policy</Link>
             <Link href="/terms"   className="py-3 -my-3 hover:text-black transition-colors">Terms of Service</Link>
             <Link href="/sitemap" className="py-3 -my-3 hover:text-black transition-colors">Site Map</Link>
+            <Link href="/ar" hrefLang="ar" lang="ar" dir="rtl" className="py-3 -my-3 hover:text-black transition-colors">العربية</Link>
           </div>
         </div>
 

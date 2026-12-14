@@ -17,7 +17,28 @@ import { waLink, OPEN_SANS, GLASS } from "@/components/site/SiteUI";
  * country and page. A place starting "Outside" is not counted as that country.
  */
 
-const TIMING = ["Within a month", "1–3 months", "Just comparing options"];
+/* Arabic options keep an English id, so GA4 and the message stay readable for the team. */
+const TIMING = {
+  en: ["Within a month", "1–3 months", "Just comparing options"],
+  ar: [{ id: "Within a month", label: "خلال شهر" }, { id: "1–3 months", label: "من شهر إلى 3 أشهر" }, { id: "Just comparing options", label: "أقارن الخيارات حاليًا" }],
+};
+const STR = {
+  en: {
+    where: "Where is your business?", when: "When do you want to start? (optional)",
+    name: "Name", phone: "Phone / WhatsApp (with country code)", email: "Email", site: "Current website (optional)", details: "Details (optional)",
+    errPlace: "Please choose where your business is.", errContact: "Please add your name and a phone number or email so we can reply.",
+    wa: "Send on WhatsApp", mail: "Send by email",
+    note: "Your details go straight to our team. We reply with questions about scope, then a fixed written quote.",
+    noteStrict: "This opens WhatsApp or your email app with your details filled in. Press send there to reach us.",
+  },
+  ar: {
+    where: "أين يقع نشاطك التجاري؟", when: "متى تريد البدء؟ (اختياري)",
+    name: "الاسم", phone: "الهاتف / واتساب (مع رمز الدولة)", email: "البريد الإلكتروني", site: "الموقع الحالي (اختياري)", details: "تفاصيل إضافية (اختياري)",
+    errPlace: "اختر موقع نشاطك التجاري من فضلك.", errContact: "أضف اسمك ورقم هاتف أو بريدًا إلكترونيًا حتى نتمكن من الرد عليك.",
+    wa: "إرسال عبر واتساب", mail: "إرسال بالبريد الإلكتروني",
+    noteStrict: "سيُفتح واتساب أو تطبيق البريد لديك وفيه بياناتك جاهزة. اضغط «إرسال» هناك لتصلنا رسالتك.",
+  },
+};
 const EMAIL = "info@ivoniz.com";
 
 export default function ProjectQuoteForm({
@@ -31,17 +52,39 @@ export default function ProjectQuoteForm({
   question = "What do you need?",
   country,               // country pages only, see above
   phonePlaceholder = "+91 or +971 …",
+  requirePlace = false,  // like `country`, for pages that serve several countries
+  lang = "en",
 }) {
-  const [type, setType] = useState(country ? "" : types[0].id);
-  const [place, setPlace] = useState(country ? "" : places[0]);
+  const s = STR[lang];
+  const strict = Boolean(country || requirePlace);
+  const text = (list, id) => list.map((o) => (typeof o === "string" ? { id: o, label: o } : o)).find((o) => o.id === id)?.label;
+  const [type, setType] = useState(strict ? "" : types[0].id);
+  const [place, setPlace] = useState(strict ? "" : places[0]);
   const [timing, setTiming] = useState("");
   const [f, setF] = useState({ name: "", phone: "", email: "", url: "", message: "" });
   const [error, setError] = useState("");
-  const set = (k) => (e) => setF((s) => ({ ...s, [k]: e.target.value }));
+  const set = (k) => (e) => setF((prev) => ({ ...prev, [k]: e.target.value }));
   const typeLabel = types.find((t) => t.id === type)?.label || "Not selected";
-  const inCountry = place.startsWith("Outside") ? place : country;
+  const inCountry = place.startsWith("Outside") ? place : country || (requirePlace ? place : undefined);
 
-  const summary = () =>
+  /* Arabic visitors get an Arabic message; English labels follow in brackets
+     because the team reading it works in English. */
+  const summaryAr = () =>
+    [
+      `مرحبًا Ivoniz، أرغب في عرض سعر: ${subject}.`,
+      `المشروع (Project): ${type ? `${typeLabel} (${type})` : "لم يُحدد (not selected)"}`,
+      `الموقع (Location): ${text(places, place)} (${place})`,
+      country ? `الدولة (Country): ${inCountry}` : null,
+      timing ? `موعد البدء (Timing): ${text(TIMING.ar, timing)} (${timing})` : null,
+      f.url ? `الموقع الحالي (Website): ${f.url}` : null,
+      `الاسم (Name): ${f.name}`,
+      f.phone ? `الهاتف (Phone): ${f.phone}` : null,
+      f.email ? `البريد (Email): ${f.email}` : null,
+      f.message ? `التفاصيل (Details): ${f.message}` : null,
+      `Sent from: ivoniz.com${window.location.pathname}`,
+    ].filter(Boolean).join("\n");
+
+  const summary = () => lang === "ar" ? summaryAr() :
     [
       `Hi Ivoniz, I'd like a quote for a ${subject}.`,
       `Project: ${typeLabel}`,
@@ -58,20 +101,20 @@ export default function ProjectQuoteForm({
 
   const send = (channel) => (e) => {
     e.preventDefault();
-    if (country && !place) {
-      setError("Please choose where your business is.");
+    if (strict && !place) {
+      setError(s.errPlace);
       return;
     }
     if (!f.name.trim() || (!f.phone.trim() && !f.email.trim())) {
-      setError("Please add your name and a phone number or email so we can reply.");
+      setError(s.errContact);
       return;
     }
     setError("");
-    track("generate_lead", { lead_type: leadType, channel, project: type || "not_selected", place, timing, location, ...(country && { country: inCountry }) });
+    track("generate_lead", { lead_type: leadType, channel, project: type || "not_selected", place, timing, location, ...(strict && { country: inCountry }), ...(lang !== "en" && { form_lang: lang }) });
     if (channel === "whatsapp") {
       window.open(waLink(summary()), "_blank", "noopener,noreferrer");
     } else {
-      const subj = country ? `Website enquiry (${inCountry}) – ${f.name}` : `${typeLabel} enquiry – ${f.name}`;
+      const subj = strict ? `Website enquiry (${inCountry}) – ${f.name}` : `${typeLabel} enquiry – ${f.name}`;
       window.location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(summary())}`;
     }
   };
@@ -79,17 +122,17 @@ export default function ProjectQuoteForm({
   return (
     <form onSubmit={send("whatsapp")} className="p-6 sm:p-9" style={GLASS} noValidate>
       <div className="grid gap-7">
-        <Field label={question}><Choice name="Project" options={types} value={type} onChange={setType} /></Field>
-        <Field label={country ? "Where is your business? *" : "Where is your business?"}><Choice name="Business location" options={places} value={place} onChange={setPlace} /></Field>
-        <Field label="When do you want to start? (optional)"><Choice name="Timing" options={TIMING} value={timing} onChange={setTiming} /></Field>
+        <Field label={question}><Choice name="Project" label={question} options={types} value={type} onChange={setType} /></Field>
+        <Field label={strict ? `${s.where} *` : s.where}><Choice name="Business location" label={s.where} options={places} value={place} onChange={setPlace} /></Field>
+        <Field label={s.when}><Choice name="Timing" label={s.when} options={TIMING[lang]} value={timing} onChange={setTiming} /></Field>
         <div className="grid sm:grid-cols-2 gap-4">
-          <Input id={`${idPrefix}-name`} label="Name" required value={f.name} onChange={set("name")} autoComplete="name" />
-          <Input id={`${idPrefix}-phone`} label="Phone / WhatsApp (with country code)" type="tel" value={f.phone} onChange={set("phone")} autoComplete="tel" placeholder={phonePlaceholder} />
-          <Input id={`${idPrefix}-email`} label="Email" type="email" value={f.email} onChange={set("email")} autoComplete="email" />
-          <Input id={`${idPrefix}-url`} label="Current website (optional)" type="url" value={f.url} onChange={set("url")} placeholder="https://" />
+          <Input id={`${idPrefix}-name`} label={s.name} required value={f.name} onChange={set("name")} autoComplete="name" />
+          <Input id={`${idPrefix}-phone`} label={s.phone} type="tel" dir="ltr" value={f.phone} onChange={set("phone")} autoComplete="tel" placeholder={phonePlaceholder} />
+          <Input id={`${idPrefix}-email`} label={s.email} type="email" dir="ltr" value={f.email} onChange={set("email")} autoComplete="email" />
+          <Input id={`${idPrefix}-url`} label={s.site} type="url" dir="ltr" value={f.url} onChange={set("url")} placeholder="https://" />
         </div>
         <div>
-          <label htmlFor={`${idPrefix}-message`} className="block text-[13px] text-white/55 mb-2">Details (optional)</label>
+          <label htmlFor={`${idPrefix}-message`} className="block text-[13px] text-white/55 mb-2">{s.details}</label>
           <textarea
             id={`${idPrefix}-message`}
             rows={3}
@@ -105,16 +148,14 @@ export default function ProjectQuoteForm({
         {error && <p role="alert" className="mb-4 text-[14px] text-[#ff8a8a]">{error}</p>}
         <div className="flex flex-col sm:flex-row gap-3">
           <button type="submit" className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-white text-black text-[15px] font-medium hover:bg-white/85 transition-colors">
-            <FaWhatsapp aria-hidden="true" /> Send on WhatsApp
+            <FaWhatsapp aria-hidden="true" /> {s.wa}
           </button>
           <button type="button" onClick={send("email")} className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full border border-white/25 text-white text-[15px] font-medium hover:bg-white hover:text-black transition-colors">
-            <FaEnvelope aria-hidden="true" /> Send by email
+            <FaEnvelope aria-hidden="true" /> {s.mail}
           </button>
         </div>
         <p className="mt-4 text-[13px] text-white/55">
-          {country
-            ? "This opens WhatsApp or your email app with your details filled in. Press send there to reach us."
-            : "Your details go straight to our team. We reply with questions about scope, then a fixed written quote."}
+          {strict ? s.noteStrict : s.note}
         </p>
       </div>
     </form>
@@ -130,9 +171,9 @@ function Field({ label, children }) {
   );
 }
 
-function Choice({ options, value, onChange, name }) {
+function Choice({ options, value, onChange, name, label: groupLabel }) {
   return (
-    <div role="radiogroup" aria-label={name} className="flex flex-wrap gap-2">
+    <div role="radiogroup" aria-label={groupLabel || name} className="flex flex-wrap gap-2">
       {options.map((o) => {
         const id = typeof o === "string" ? o : o.id;
         const label = typeof o === "string" ? o : o.label;

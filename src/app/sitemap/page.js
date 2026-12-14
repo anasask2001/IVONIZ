@@ -4,6 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import { WEBSITE_ID, ORG_ID } from "@/lib/schema";
 import { CLIENTS } from "@/lib/clients";
 import { POSTS } from "@/lib/blog";
+import { ARABIC_PAGES } from "@/lib/arabic";
 
 /* ════════════════════════════════════════════════════════════════
    /sitemap — human-readable map of every page (search engines use
@@ -126,6 +127,7 @@ const SECTIONS = [
     ],
   },
   { title: "Blog", href: "/blog", links: POSTS.map((p) => [p.title, `/blog/${p.slug}`]) },
+  { title: "العربية (Arabic)", href: "/ar", links: ARABIC_PAGES.slice(1).map((p) => [p.label, p.path]) },
   { title: "UI/UX Design", href: "/ui-ux-design", links: [] },
   { title: "Works", href: "/works", links: CLIENTS.map((c) => [c.title, `/works/${c.slug}`]) },
   { title: "About Us", href: "/about", links: [["Founder", "/about/founder"]] },

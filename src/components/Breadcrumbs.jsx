@@ -5,17 +5,17 @@ import Link from "next/link";
  * <Breadcrumbs items={[{ label: "About", href: "/about" }]} />
  * Pairs with the BreadcrumbList JSON-LD already on each page (src/lib/schema.js).
  */
-export default function Breadcrumbs({ items, dark = false }) {
+export default function Breadcrumbs({ items, dark = false, home = { label: "Home", href: "/" }, label = "Breadcrumb" }) {
   const textColor = dark ? "text-white/60" : "text-black/60";
   const hoverColor = dark ? "hover:text-white" : "hover:text-black";
   const currentColor = dark ? "text-white/80" : "text-black/70";
 
   return (
-    <nav aria-label="Breadcrumb" className={`text-[13px] sm:text-[12px] ${textColor}`}>
+    <nav aria-label={label} className={`text-[13px] sm:text-[12px] ${textColor}`}>
       <ol className="flex items-center gap-x-2 gap-y-1 flex-wrap">
         <li>
-          <Link href="/" className={`${hoverColor} transition-colors inline-block py-3 -my-3`}>
-            Home
+          <Link href={home.href} className={`${hoverColor} transition-colors inline-block py-3 -my-3`}>
+            {home.label}
           </Link>
         </li>
         {items.map((item, i) => {

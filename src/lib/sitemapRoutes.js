@@ -1,6 +1,7 @@
 import { execSync } from "node:child_process";
 import { CLIENTS } from "@/lib/clients";
 import { POSTS } from "@/lib/blog";
+import { ARABIC_PAGES, alternatesFor } from "@/lib/arabic";
 
 /* Single source for /sitemap.xml (src/app/sitemap.xml/route.js).
    Add a page here when you add it to the site. */
@@ -106,12 +107,17 @@ const projectRoutes = CLIENTS.map((c) => ({
 /* One entry per blog post (/blog/<slug>). */
 const postRoutes = POSTS.map((p) => ({ path: `/blog/${p.slug}`, priority: 0.7, changeFrequency: "monthly" }));
 
+/* Arabic pages (/ar…), listed in src/lib/arabic.js */
+const arabicRoutes = ARABIC_PAGES.map((p) => ({ path: p.path, priority: 0.85, changeFrequency: "monthly" }));
+
 export function sitemapEntries() {
-  return [...routes, ...postRoutes, ...projectRoutes].map((route) => ({
+  return [...routes, ...arabicRoutes, ...postRoutes, ...projectRoutes].map((route) => ({
     url: `${BASE_URL}${route.path}`,
     lastModified: lastModified(route.file || `src/app${route.path}/page.js`),
     changeFrequency: route.changeFrequency,
     priority: route.priority,
+    /* hreflang: which page is the English and which the Arabic version */
+    alternates: (alternatesFor(route.path) || []).map(([lang, path]) => [lang, `${BASE_URL}${path}`]),
     ...(route.images ? { images: route.images } : {}),
   }));
 }
