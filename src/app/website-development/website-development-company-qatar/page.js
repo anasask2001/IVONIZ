@@ -73,7 +73,7 @@ const page = {
     label: "Our Work in the Gulf",
     heading: "Gulf websites we've built",
     intro: "Gaming Qatar is our Qatar client; the others are live sites for UAE and Saudi businesses.",
-    slugs: ["gaming-qatar", "elnyca-solutions", "capitalcore", "technical-trade-co", "sky-pure-water", "feraro-international"],
+    slugs: ["gaming-qatar", "elnyca-solutions", "capitalcore", "technical-trade-co", "sky-pure-water"],
   },
   costs: {
     label: "Cost",

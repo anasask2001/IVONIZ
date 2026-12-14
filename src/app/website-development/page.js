@@ -122,15 +122,24 @@ const MARKETS = [
       <>
         We have no office in the Gulf. We work with GCC clients remotely from Kozhikode, by video call and WhatsApp
         scheduled in Gulf time. We build English and Arabic (RTL) websites and can connect local gateways such as PayTabs,
-        Telr, Tap and Mada. In the UAE? See{" "}
+        Telr, Tap and Mada. See our pages for{" "}
+        <Link href="/website-development/web-development-company-uae" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-white">
+          the UAE
+        </Link>,{" "}
         <Link href="/website-development/website-development-company-dubai" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-white">
-          websites for Dubai businesses
-        </Link>{" "}or{" "}
+          Dubai
+        </Link>,{" "}
         <Link href="/website-development/web-development-company-abu-dhabi" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-white">
-          Abu Dhabi businesses
-        </Link>. In Qatar? See{" "}
+          Abu Dhabi
+        </Link>,{" "}
+        <Link href="/website-development/website-development-company-saudi-arabia" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-white">
+          Saudi Arabia
+        </Link>,{" "}
+        <Link href="/website-development/website-development-company-oman" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-white">
+          Oman
+        </Link>{" "}and{" "}
         <Link href="/website-development/website-development-company-qatar" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-white">
-          websites for Qatar businesses
+          Qatar
         </Link>.
       </>
     ),

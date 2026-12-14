@@ -76,7 +76,7 @@ const page = {
     label: "Our Work in the Gulf",
     heading: "Gulf businesses we've built for",
     intro: "Live websites for companies in the UAE, Saudi Arabia and Qatar. Open them and judge the work yourself.",
-    slugs: ["elnyca-solutions", "sky-pure-water", "technical-trade-co", "capitalcore", "feraro-international", "gaming-qatar"],
+    slugs: ["elnyca-solutions", "sky-pure-water", "technical-trade-co", "capitalcore", "gaming-qatar"],
   },
   process: {
     heading: "How a bilingual project runs",

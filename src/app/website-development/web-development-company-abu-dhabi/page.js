@@ -140,7 +140,7 @@ const page = {
     label: "Our Work in the Gulf",
     heading: "Gulf websites we've built",
     intro: "Live sites for businesses in the UAE, Saudi Arabia and Qatar. We don't have Abu Dhabi clients to list yet; these show the same kind of work.",
-    slugs: ["elnyca-solutions", "sky-pure-water", "capitalcore", "feraro-international", "technical-trade-co", "gaming-qatar"],
+    slugs: ["elnyca-solutions", "sky-pure-water", "capitalcore", "technical-trade-co", "gaming-qatar"],
   },
   extra: ChooseSection,
   costs: {

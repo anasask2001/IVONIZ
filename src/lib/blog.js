@@ -104,7 +104,7 @@ export const POSTS = [
       "What changes when your website expands into Saudi Arabia, Qatar and the GCC: Arabic, local currencies and VAT, Mada payments, ZATCA e-invoicing, delivery and site structure.",
     excerpt: "Arabic, Mada, VAT, e-invoicing and delivery: what to plan before selling across the border.",
     published: "2026-11-26",
-    updated: "2026-11-26",
+    updated: "2026-12-14",
     minutes: 8,
     market: "GCC",
     topic: "GCC expansion",

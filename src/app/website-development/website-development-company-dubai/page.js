@@ -27,14 +27,14 @@ import { WP_DUBAI_RANGE, CATALOGUE_PACKAGES, STORE_TYPES, PORTAL_PACKAGES } from
 const PAGE_URL = "https://ivoniz.com/website-development/website-development-company-dubai";
 const TITLE = "Web Design & Web Development Agency for Dubai | Ivoniz LLP";
 const DESCRIPTION =
-  "Web design and development agency for Dubai and UAE businesses: English and Arabic sites, online stores and SEO built in. Team in Kerala, quoted in AED.";
+  "Web design and development agency for Dubai businesses: English and Arabic sites, online stores and SEO built in. Team in Kerala, quoted in AED.";
 
 export const metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: PAGE_URL },
-  openGraph: { siteName: "Ivoniz LLP", title: "Web Design & Web Development Agency for Dubai & UAE Businesses", description: DESCRIPTION, url: PAGE_URL, type: "website", images: [{ url: "/ivoniz-og-image.webp", width: 1734, height: 907, alt: "Website development for Dubai and UAE businesses by Ivoniz" }] },
-  twitter: { card: "summary_large_image", title: "Web Design & Web Development Agency for Dubai & UAE Businesses", description: DESCRIPTION, images: ["/ivoniz-og-image.webp"] },
+  openGraph: { siteName: "Ivoniz LLP", title: "Web Design & Web Development Agency for Dubai Businesses", description: DESCRIPTION, url: PAGE_URL, type: "website", images: [{ url: "/ivoniz-og-image.webp", width: 1734, height: 907, alt: "Website development for Dubai and UAE businesses by Ivoniz" }] },
+  twitter: { card: "summary_large_image", title: "Web Design & Web Development Agency for Dubai Businesses", description: DESCRIPTION, images: ["/ivoniz-og-image.webp"] },
   robots: { index: true, follow: true },
 };
 
@@ -83,7 +83,6 @@ const FAQS = [
   { q: "How long does a website take?", a: "A business website usually takes a few weeks from approved content; a bilingual site or an online store takes longer. We give you a timeline in the written scope, and the biggest factor is how quickly content and approvals come in." },
   { q: "Are you the best web development company in Dubai?", a: "We won't claim that; 'best' depends on what you need, and we don't have a Dubai office. Most 'top 10 web design companies in Dubai' lists are written by agencies that appear on them, so they're a starting point at best. Judge us the way you'd judge any agency: live work, who builds it, the technology, ownership, an itemised AED quote and support after launch." },
   { q: "Is SEO included in your web design?", a: "The SEO basics are built into every site: page titles and descriptions, fast mobile pages, clean URLs, a sitemap, Search Console setup and redirects from your old site. Ongoing SEO to rank for competitive Dubai searches is a separate monthly service." },
-  { q: "Are you a web development company in the UAE?", a: "We're a web development company in Kozhikode, Kerala, India, working for UAE businesses. We don't have a UAE office; projects run remotely in Gulf time, with live UAE, Saudi and Qatar client sites on this page as proof." },
   { q: "Do you build real estate websites in Dubai?", a: "Yes: brokerage sites with listing search, off-plan project microsites and commercial property sites. See our real estate website development page for details." },
   { q: "Who owns the website when it's finished?", a: "You do. The domain, hosting, admin logins and code are in your company's name, and we hand everything over at launch." },
 ];
@@ -106,7 +105,7 @@ const schema = {
       "@type": "WebPage",
       "@id": `${PAGE_URL}#webpage`,
       url: PAGE_URL,
-      name: "Web Design & Web Development Agency for Dubai & UAE Businesses",
+      name: "Web Design & Web Development Agency for Dubai Businesses",
       description: DESCRIPTION,
       inLanguage: "en",
       isPartOf: { "@id": WEBSITE_ID },
@@ -138,7 +137,7 @@ export default function WebsiteDubaiPage() {
         <div className="relative mx-auto max-w-[1400px]">
           <Breadcrumbs dark items={[{ label: "Website Development", href: W }, { label: "Websites for Dubai Businesses", href: `${W}/website-development-company-dubai` }]} />
           <div className="mt-8"><Label>Dubai · UAE · Remote team in Kerala</Label></div>
-          <HeroTitle outline="for Dubai & UAE Businesses">Web Design and Web Development Agency</HeroTitle>
+          <HeroTitle outline="for Dubai Businesses">Web Design and Web Development Agency</HeroTitle>
           <div className="mt-10 grid lg:grid-cols-[1fr_auto] gap-8 lg:gap-16 items-end">
             <p className="text-white/60 text-[16px] sm:text-[18px] leading-relaxed max-w-[720px]">
               We&apos;re a web development agency that designs and builds websites, online stores and web apps for UAE
@@ -158,7 +157,7 @@ export default function WebsiteDubaiPage() {
         <div className="mx-auto max-w-[1400px]">
           <div className="max-w-[820px] mb-8 sm:mb-12">
             <Label>What We Build</Label>
-            <Heading>Website development services in Dubai and the UAE</Heading>
+            <Heading>Website development services in Dubai</Heading>
             <p className="mt-5 text-white/55 text-[16px] leading-relaxed">
               Prices are typical UAE market ranges, as a guide. Each links to the full detail.
             </p>
@@ -193,6 +192,8 @@ export default function WebsiteDubaiPage() {
             ))}
           </div>
           <p className="mt-10 text-[15.5px] text-black/60 leading-relaxed max-w-[760px]">
+            In Sharjah, Ajman or another emirate? See{" "}
+            <Link href="/website-development/web-development-company-uae" className="text-black font-medium underline underline-offset-4 decoration-black/25 hover:decoration-black">web development for UAE businesses</Link>.{" "}
             Based in Abu Dhabi? See{" "}
             <Link href="/website-development/web-development-company-abu-dhabi" className="text-black font-medium underline underline-offset-4 decoration-black/25 hover:decoration-black">web development for Abu Dhabi businesses</Link>.{" "}
             Need English and Arabic? See{" "}

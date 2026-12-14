@@ -11,6 +11,10 @@ import { waLink, OPEN_SANS, GLASS } from "@/components/site/SiteUI";
  * WhatsApp (primary) or email. Each page passes its own project types and
  * places, so the questions match what that page sells.
  * GA4: generate_lead { lead_type, channel, project, place, timing, location }.
+ *
+ * Country pages also pass `country` (e.g. "Oman"). Then nothing is pre-selected,
+ * the visitor must pick a location, and the message and GA4 event carry the
+ * country and page. A place starting "Outside" is not counted as that country.
  */
 
 const TIMING = ["Within a month", "1–3 months", "Just comparing options"];
@@ -25,40 +29,49 @@ export default function ProjectQuoteForm({
   idPrefix = "pq",
   messageHint = "Tell us about your business and what the website needs to do.",
   question = "What do you need?",
+  country,               // country pages only, see above
+  phonePlaceholder = "+91 or +971 …",
 }) {
-  const [type, setType] = useState(types[0].id);
-  const [place, setPlace] = useState(places[0]);
+  const [type, setType] = useState(country ? "" : types[0].id);
+  const [place, setPlace] = useState(country ? "" : places[0]);
   const [timing, setTiming] = useState("");
   const [f, setF] = useState({ name: "", phone: "", email: "", url: "", message: "" });
   const [error, setError] = useState("");
   const set = (k) => (e) => setF((s) => ({ ...s, [k]: e.target.value }));
-  const typeLabel = types.find((t) => t.id === type)?.label;
+  const typeLabel = types.find((t) => t.id === type)?.label || "Not selected";
+  const inCountry = place.startsWith("Outside") ? place : country;
 
   const summary = () =>
     [
       `Hi Ivoniz, I'd like a quote for a ${subject}.`,
       `Project: ${typeLabel}`,
       `Business location: ${place}`,
+      country ? `Country: ${inCountry}` : null,
       timing ? `Timing: ${timing}` : null,
       f.url ? `Current website: ${f.url}` : null,
       `Name: ${f.name}`,
       f.phone ? `Phone / WhatsApp: ${f.phone}` : null,
       f.email ? `Email: ${f.email}` : null,
       f.message ? `Details: ${f.message}` : null,
+      country ? `Sent from: ivoniz.com${window.location.pathname}` : null,
     ].filter(Boolean).join("\n");
 
   const send = (channel) => (e) => {
     e.preventDefault();
+    if (country && !place) {
+      setError("Please choose where your business is.");
+      return;
+    }
     if (!f.name.trim() || (!f.phone.trim() && !f.email.trim())) {
       setError("Please add your name and a phone number or email so we can reply.");
       return;
     }
     setError("");
-    track("generate_lead", { lead_type: leadType, channel, project: type, place, timing, location });
+    track("generate_lead", { lead_type: leadType, channel, project: type || "not_selected", place, timing, location, ...(country && { country: inCountry }) });
     if (channel === "whatsapp") {
       window.open(waLink(summary()), "_blank", "noopener,noreferrer");
     } else {
-      const subj = `${typeLabel} enquiry – ${f.name}`;
+      const subj = country ? `Website enquiry (${inCountry}) – ${f.name}` : `${typeLabel} enquiry – ${f.name}`;
       window.location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(summary())}`;
     }
   };
@@ -67,11 +80,11 @@ export default function ProjectQuoteForm({
     <form onSubmit={send("whatsapp")} className="p-6 sm:p-9" style={GLASS} noValidate>
       <div className="grid gap-7">
         <Field label={question}><Choice name="Project" options={types} value={type} onChange={setType} /></Field>
-        <Field label="Where is your business?"><Choice name="Business location" options={places} value={place} onChange={setPlace} /></Field>
+        <Field label={country ? "Where is your business? *" : "Where is your business?"}><Choice name="Business location" options={places} value={place} onChange={setPlace} /></Field>
         <Field label="When do you want to start? (optional)"><Choice name="Timing" options={TIMING} value={timing} onChange={setTiming} /></Field>
         <div className="grid sm:grid-cols-2 gap-4">
           <Input id={`${idPrefix}-name`} label="Name" required value={f.name} onChange={set("name")} autoComplete="name" />
-          <Input id={`${idPrefix}-phone`} label="Phone / WhatsApp (with country code)" type="tel" value={f.phone} onChange={set("phone")} autoComplete="tel" placeholder="+91 or +971 …" />
+          <Input id={`${idPrefix}-phone`} label="Phone / WhatsApp (with country code)" type="tel" value={f.phone} onChange={set("phone")} autoComplete="tel" placeholder={phonePlaceholder} />
           <Input id={`${idPrefix}-email`} label="Email" type="email" value={f.email} onChange={set("email")} autoComplete="email" />
           <Input id={`${idPrefix}-url`} label="Current website (optional)" type="url" value={f.url} onChange={set("url")} placeholder="https://" />
         </div>
@@ -99,7 +112,9 @@ export default function ProjectQuoteForm({
           </button>
         </div>
         <p className="mt-4 text-[13px] text-white/55">
-          Your details go straight to our team. We reply with questions about scope, then a fixed written quote.
+          {country
+            ? "This opens WhatsApp or your email app with your details filled in. Press send there to reach us."
+            : "Your details go straight to our team. We reply with questions about scope, then a fixed written quote."}
         </p>
       </div>
     </form>

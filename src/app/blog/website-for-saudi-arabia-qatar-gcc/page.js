@@ -43,6 +43,8 @@ export default function Page() {
       related={[
         { label: "Arabic & bilingual website development", href: "/website-development/arabic-website-development", note: "English + Arabic sites for GCC markets." },
         { label: "Arabic + English websites: a practical guide", href: "/blog/arabic-english-bilingual-website-guide", note: "The technical side, step by step." },
+        { label: "Web design and development for Saudi Arabia", href: "/website-development/website-development-company-saudi-arabia", note: "Supplier sites and stores in Arabic and English." },
+        { label: "Website development for Oman", href: "/website-development/website-development-company-oman", note: "Company sites and stores priced in OMR." },
         { label: "Website development for Qatar", href: "/website-development/website-development-company-qatar", note: "Company websites and stores for Doha and Qatar." },
       ]}
       sources={[["ZATCA: E-Invoicing", "https://zatca.gov.sa/en/E-Invoicing/Pages/default.aspx"]]}
@@ -71,8 +73,8 @@ export default function Page() {
       <h2 id="arabic">Arabic stops being optional</h2>
       <p>
         In the UAE, many customers are comfortable searching in English. Saudi Arabia is different. When we checked search
-        data for Saudi Arabia in November 2026, the English search &ldquo;website development company saudi arabia&rdquo;
-        showed almost no measurable volume in Ubersuggest&apos;s database; people search in Arabic instead.
+        data for Saudi Arabia in December 2026, Ubersuggest estimated about 50 searches a month for &ldquo;website
+        development company in saudi arabia&rdquo; and about 480 for the closest Arabic phrase, &ldquo;<span lang="ar" dir="rtl">شركة تصميم مواقع</span>&rdquo;.
       </p>
       <ul>
         <li>Arabic pages written by native speakers, not machine translation.</li>

@@ -78,7 +78,7 @@ const page = {
     label: "Our Work in the Gulf",
     heading: "Gulf websites we've built",
     intro: "We don't have a real estate client to show yet. These live sites for UAE, Saudi and Qatar businesses show how we build: fast, mobile-first and focused on enquiries.",
-    slugs: ["elnyca-solutions", "capitalcore", "sky-pure-water", "feraro-international", "technical-trade-co", "gaming-qatar"],
+    slugs: ["elnyca-solutions", "capitalcore", "sky-pure-water", "technical-trade-co", "gaming-qatar"],
   },
   costs: {
     label: "Cost",

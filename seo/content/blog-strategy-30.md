@@ -201,3 +201,28 @@ Search volumes are **not verified** unless stated. Location variants are used on
 | 3 | #12, #13, #14, #15, #16 | SEO cluster |
 | 4 | #18, #19, #20, #21, #22 | UAE / GCC |
 | 5 | #26, #27, #28, #29, #30 | Ecommerce + AI |
+
+## Gulf country research (14 Dec 2026)
+
+Semrush API units were used up, so UAE = Semrush export (27 Nov 2026) and Oman / Saudi Arabia / Sharjah = Ubersuggest (14 Dec 2026). Difficulty scores from the two tools are not comparable.
+
+| Market | Keyword | Volume/mo | Difficulty | CPC |
+|---|---|---|---|---|
+| Oman | website development company in oman | 320 | 10 | $3.72 |
+| Oman | website design company in oman | 260 | 6 | $2.48 |
+| Oman | web development company in oman | 260 | 9 | $1.74 |
+| Oman | web design oman / website design oman | 140 each | 11–12 | $2.46 |
+| UAE (Semrush) | web development company uae | 720 | 25 | – |
+| UAE (Semrush) | web development services in uae | 260 | 37 | – |
+| UAE (Semrush) | website development cost in uae (blog owns) | 170 | 14 | – |
+| UAE | web design company sharjah | 390 | 8 | $8.30 |
+| KSA English | web design saudi arabia | 140 | 30 | $31.52 |
+| KSA English | web development company in riyadh | 110 | 28 | $2.81 |
+| KSA English | website design company in jeddah | 70 | 14 | – |
+| KSA English | website development company in saudi arabia | 50 | 22 | $6.61 |
+| KSA Arabic | تصميم متجر الكتروني | 590 | 17 | $3.91 |
+| KSA Arabic | شركة تصميم مواقع | 480 | 7 | $7.82 |
+| KSA Arabic | شركة تصميم مواقع في الرياض | 320 | 9 | $6.24 |
+
+Pages: website-development-company-oman, web-development-company-uae, website-development-company-saudi-arabia.
+Next: Arabic Saudi page (needs a native-speaker writer); standalone Sharjah page.
