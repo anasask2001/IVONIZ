@@ -24,7 +24,7 @@ const page = {
   title: "Website Maintenance Services for UAE & Kerala | Ivoniz LLP",
   ogTitle: "Website Maintenance Services for UAE and Kerala Businesses",
   description:
-    "Website maintenance services for businesses in Dubai, the UAE and Kerala: updates, backups, security, fixes and small changes for WordPress, WooCommerce and custom sites.",
+    "Website maintenance for businesses in Kerala, Dubai and the UAE: updates, backups, security and fixes for WordPress and custom sites.",
   schemaName: "Website Maintenance Services",
   serviceType: "Website maintenance",
   areaServed: [{ "@type": "City", name: "Dubai" }, { "@type": "Country", name: "United Arab Emirates" }, { "@type": "State", name: "Kerala" }],

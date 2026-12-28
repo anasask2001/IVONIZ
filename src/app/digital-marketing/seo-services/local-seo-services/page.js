@@ -218,7 +218,7 @@ export default function LocalSeoServicesPage() {
               </a>
             </li>
             <li className="flex items-center gap-2"><FaBan aria-hidden="true" className="text-white/55" /> Real reviews only, never fake</li>
-            <li className="flex items-center gap-2"><FaMapMarkerAlt aria-hidden="true" className="text-white/55" /> Calicut team at HiLITE Business Park</li>
+            <li className="flex items-center gap-2"><FaMapMarkerAlt aria-hidden="true" className="text-white/55" /> Main office in Palazhi, Kozhikode</li>
           </ul>
         </div>
       </section>
@@ -423,7 +423,7 @@ export default function LocalSeoServicesPage() {
           </div>
           <ul className="border-t border-white/10">
             {[
-              "Calicut-based team at HiLITE Business Park; we know Kerala search habits",
+              "Calicut-based team with its main office in Palazhi; we know Kerala search habits",
               "Malayalam and English content and review replies",
               <>Website fixes in-house: local pages, schema and speed by our <Link key="wd" href="/website-development" className={LINK}>website development</Link> team</>,
               "Real reviews only: safe, policy-compliant methods",

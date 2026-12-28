@@ -516,7 +516,7 @@ export default function FlutterAppDevelopmentPage() {
             <article className="p-6 sm:p-10 flex flex-col" style={GLASS}>
               <h3 className="text-white" style={h2Style}>Kerala</h3>
               <p className="mt-5 text-[15.5px] leading-relaxed text-white/65">
-                Our Flutter developers work from HiLITE Business Park, Kozhikode (Calicut), and support businesses across
+                Our Flutter developers work from our main office in Palazhi and a workspace at HiLITE Business Park, Kozhikode (Calicut), and support businesses across
                 Kerala, including Kochi and Thrissur.
               </p>
               {/* NAP: keep identical to the Google Business Profile (source: src/lib/schema.js) */}

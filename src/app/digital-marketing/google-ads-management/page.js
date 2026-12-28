@@ -33,7 +33,7 @@ const page = {
     <>
       Google Ads can bring enquiries the same week, or spend your budget on clicks that never call. The difference is
       usually in the setup: keywords, negative keywords, landing pages and tracking. We build and manage Google Ads
-      campaigns for businesses in Kerala and the UAE from our team at HiLITE Business Park, Kozhikode.
+      campaigns for businesses in Kerala and the UAE from our team in Kozhikode.
     </>
   ),
   cta: "Get a Google Ads Review",
@@ -99,7 +99,7 @@ const page = {
   form: {
     heading: "Tell us about your Google Ads",
     text: "Running ads already, or starting fresh? Share your website and rough monthly budget. We reply with a short review and a quote.",
-    aside: "Office: 7th Floor, HiLITE Business Park, Kozhikode. We work with UAE clients remotely, in Gulf time.",
+    aside: "Offices: main office in Palazhi and a workspace at HiLITE Business Park, both in Kozhikode. We work with UAE clients remotely, in Gulf time.",
     props: {
       idPrefix: "gads",
       subject: "Google Ads management",

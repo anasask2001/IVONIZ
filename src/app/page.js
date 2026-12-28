@@ -32,6 +32,7 @@ const homePageSchema = webPageSchema({
 const homeServiceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
+  name: "Website, App, Software and Digital Marketing Services",
   serviceType: "Digital Solutions Provider",
   provider: { "@id": ORG_ID },
   areaServed: [
@@ -435,7 +436,7 @@ export default function Home() {
             {/* Direct contact, so the column beside the form isn't empty */}
             <ul className="mt-10 max-w-[440px] border-t border-white/10">
               {[
-                ["Visit", "HiLITE Business Park, Kozhikode", organizationSchema.hasMap, true],
+                ["Visit", "Palazhi, Kozhikode", organizationSchema.hasMap, true],
                 ["Call", "+91 96457 60023", "tel:+919645760023", false],
                 ["Email", "info@ivoniz.com", "mailto:info@ivoniz.com", false],
                 ["WhatsApp", "Message us", waLink("Hi Ivoniz, I'd like to discuss a project."), true],

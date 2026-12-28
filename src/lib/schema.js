@@ -3,6 +3,8 @@
    entity IDs every page's structured data references.
    ════════════════════════════════════════════════════════════════ */
 
+import { MAIN_OFFICE, REGISTRATION } from "@/lib/offices";
+
 export const ORG_ID = "https://ivoniz.com/#organization";
 export const WEBSITE_ID = "https://ivoniz.com/#website";
 
@@ -14,10 +16,12 @@ export const organizationSchema = {
   "@type": ["Organization", "LocalBusiness", "ProfessionalService"],
   "@id": ORG_ID,
   name: "Ivoniz LLP",
-  legalName: "Ivoniz LLP",
-  // The business name used everywhere on the site is "Ivoniz LLP". Short and long forms are listed so directories,
-  // reviews and search results using them are tied to this same business.
-  alternateName: ["Ivoniz", "Ivoniz Technologies", "Ivoniz Technologies LLP"],
+  legalName: REGISTRATION.legalName,
+  // Registered name: IVONIZ LLP (Limited Liability Partnership). "Ivoniz" is the customer-facing brand.
+  // Do not list other legal forms here: no "Pvt Ltd", "Private Limited" or "Technologies LLP".
+  alternateName: "Ivoniz",
+  foundingDate: REGISTRATION.incorporated,
+  identifier: { "@type": "PropertyValue", propertyID: "LLPIN", value: REGISTRATION.llpin },
   slogan: "Web, app and digital growth company in Kozhikode (Calicut), Kerala",
   knowsAbout: [
     "Website development",
@@ -68,20 +72,21 @@ export const organizationSchema = {
       height: 1000,
     },
   },
-  // Keep character-for-character the same as the Google Business Profile (name, address, phone), because Google
-  // matches the website to the profile with them. TODO: add openingHoursSpecification once the profile's hours are set.
+  // Registered office (also the main office): the same address and pin as the Google Business Profile, because Google matches the website to
+  // the profile with them. The HiLITE workspace is not on the profile, so it is not listed here (src/lib/offices.js).
+  // TODO: add openingHoursSpecification once the profile's hours are confirmed.
   address: {
     "@type": "PostalAddress",
-    streetAddress: "7th Floor, Phase 1, HiLITE Business Park",
-    addressLocality: "Kozhikode",
+    streetAddress: MAIN_OFFICE.street,
+    addressLocality: MAIN_OFFICE.locality,
     addressRegion: "Kerala",
-    postalCode: "673014",
+    postalCode: MAIN_OFFICE.postalCode,
     addressCountry: "IN",
   },
   geo: {
     "@type": "GeoCoordinates",
-    latitude: 11.247798588931074,
-    longitude: 75.83147697481216,
+    latitude: MAIN_OFFICE.geo.latitude,
+    longitude: MAIN_OFFICE.geo.longitude,
   },
   areaServed: [
     { "@type": "City", name: "Kozhikode", alternateName: "Calicut" },

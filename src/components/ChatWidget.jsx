@@ -17,7 +17,7 @@ const IDENTITY_WHO = /who('?s| is| are) (your|ur) (owner|creator|maker|founder|d
 /* Company founder/owner/leadership — checked as its own topic, not identity. */
 const FOUNDER_OWNER = /who (founded|started)|who is the (founder|owner|ceo|managing director)|who owns (ivoniz|the company)|who runs (ivoniz|the company)/i;
 const FOUNDER_REPLY =
-  "I'm Ivoniz AI Assistant. Ivoniz LLP was founded by Muhammed Anas, who serves as Founder & Managing Director. He leads our web development, mobile app development, digital marketing, and AI solutions teams from our HiLITE Business Park office in Kozhikode (Calicut), Kerala.";
+  "I'm Ivoniz AI Assistant. Ivoniz LLP was founded by Muhammed Anas, who serves as Founder & Managing Director. He leads our web development, mobile app development, digital marketing, and AI solutions teams from Kozhikode (Calicut), Kerala.";
 const FOUNDER_IMAGE = {
   src: "/founder/founder-of-ivoniz.jpg",
   alt: "Muhammed Anas — Founder & Managing Director, Ivoniz LLP",
@@ -34,7 +34,8 @@ const SALES_EMAIL = "sales@ivoniz.com";
 const HR_EMAIL = "hr@ivoniz.com";
 const INFO_EMAIL = "info@ivoniz.com";
 const MAIN_PHONE = "+91 96457 60023";
-const OFFICE_ADDRESS = "7th Floor, Phase 1, HiLITE Business Park, Kozhikode, Kerala 673014";
+const OFFICE_ADDRESS = "Puthoor, Payadimeethal, Puthoor, Palazhi, Kozhikode, Kerala 673019";
+const WORKSPACE_ADDRESS = "7th Floor, Phase 1, HiLITE Business Park, Kozhikode, Kerala 673014";
 
 /* Hook table — regular canned replies, checked top to bottom.
    Order matters: specific topics before broad catch-alls. */
@@ -106,7 +107,7 @@ const CANNED_REPLIES = [
   },
   {
     match: /\b(office|location|address|where are you (located|based))\b/,
-    reply: `Our office is at ${OFFICE_ADDRESS}.`,
+    reply: `Our registered office (also our main office) is at ${OFFICE_ADDRESS}, and we also have an additional workspace at ${WORKSPACE_ADDRESS}. Please call or WhatsApp +91 96457 60023 before visiting.`,
   },
   {
     match: /\b(business hours|working hours|open now|work on weekends)\b/,

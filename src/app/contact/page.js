@@ -5,7 +5,7 @@ const pageSchema = webPageSchema({
   url: "https://ivoniz.com/contact",
   name: "Contact Ivoniz LLP | Kozhikode, Kerala",
   description:
-    "Get in touch with Ivoniz LLP at HiLITE Business Park, Kozhikode (Calicut), Kerala. Call +91 96457 60023 or +91 81138 47950 (Sales) for web development, app development, and digital marketing enquiries.",
+    "Get in touch with Ivoniz LLP, Kozhikode (Calicut), Kerala: main office in Palazhi and a workspace at HiLITE Business Park. Call +91 96457 60023 or +91 81138 47950 (Sales) for web development, app development, and digital marketing enquiries.",
   type: "ContactPage",
 });
 pageSchema.mainEntity = { "@id": ORG_ID };
@@ -17,7 +17,7 @@ const pageBreadcrumb = breadcrumbSchema([
 export const metadata = {
   title: "Contact Us — Kozhikode, Kerala",
   description:
-    "Contact Ivoniz LLP at HiLITE Business Park, Kozhikode, Kerala for web development, app development, and digital marketing. Call +91 96457 60023 today.",
+    "Contact Ivoniz LLP in Kozhikode, Kerala (Palazhi and HiLITE Business Park) for websites, apps and digital marketing. Call +91 96457 60023 today.",
   alternates: {
     canonical: "https://ivoniz.com/contact",
   },
@@ -25,7 +25,7 @@ export const metadata = {
     siteName: "Ivoniz LLP",
     title: "Contact Ivoniz LLP | Kozhikode, Kerala",
     description:
-      "Get in touch with Ivoniz LLP — HiLITE Business Park, Kozhikode (Calicut), Kerala. Web development, app development, and digital marketing.",
+      "Get in touch with Ivoniz LLP in Kozhikode (Calicut), Kerala. Web development, app development, and digital marketing.",
     url: "https://ivoniz.com/contact",
     type: "website",
     images: [
@@ -40,7 +40,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Contact Ivoniz LLP | Kozhikode, Kerala",
-    description: "Web development, app development, and digital marketing — HiLITE Business Park, Kozhikode, Kerala.",
+    description: "Web development, app development, and digital marketing from Kozhikode, Kerala.",
     images: ["/ivoniz-og-image.webp"],
   },
   robots: { index: true, follow: true },

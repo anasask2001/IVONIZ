@@ -203,8 +203,8 @@ export default function SocialMediaMarketingPage() {
               <p className="text-white/60 text-[16px] sm:text-[18px] leading-relaxed max-w-[800px]">
                 Ivoniz is a social media marketing agency in Calicut (Kozhikode) helping businesses across Kerala, India
                 and the UAE turn social media into enquiries and sales. We plan your content, create posts and reels,
-                manage your pages and run ads on Instagram, Facebook and LinkedIn, all from one team at HiLITE Business
-                Park.
+                manage your pages and run ads on Instagram, Facebook and LinkedIn, all from one team in
+                Kozhikode.
               </p>
               <p className="mt-6 inline-flex flex-wrap items-baseline gap-x-3 gap-y-1 rounded-full border border-white/15 px-5 py-2.5">
                 <span className="text-[14px] text-white/75">Free social media audit · content, ads and reporting from one team · pricing in ₹ and AED</span>

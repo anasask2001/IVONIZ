@@ -419,7 +419,7 @@ export default function CrmSoftwareDevelopmentPage() {
             <Label>Kerala</Label>
             <h2 className="text-white" style={h2Style}>CRM software development in Calicut, Kochi and across Kerala</h2>
             <p className="mt-6 text-[15.5px] leading-relaxed text-white/65">
-              Ivoniz is based at HiLITE Business Park, Kozhikode (Calicut), and builds CRM systems for businesses across
+              Ivoniz is based in Kozhikode (Calicut), and builds CRM systems for businesses across
               Kerala, including Kochi, Malappuram and Thrissur. As a CRM software development company serving Kochi and
               Calicut, we can meet your sales team in person to map your process and train them at launch.
             </p>

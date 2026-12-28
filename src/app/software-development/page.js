@@ -200,7 +200,7 @@ export default function SoftwareDevelopmentPage() {
           </div>
 
           <ul className="mt-10 sm:mt-12 flex flex-wrap gap-x-8 gap-y-3 text-[13.5px] text-white/60">
-            <li className="flex items-center gap-2"><FaMapMarkerAlt aria-hidden="true" className="text-white/55" /> HiLITE Business Park, Kozhikode</li>
+            <li className="flex items-center gap-2"><FaMapMarkerAlt aria-hidden="true" className="text-white/55" /> Main office in Palazhi, Kozhikode</li>
             <li className="flex items-center gap-2"><FaCheck aria-hidden="true" className="text-white/55" /> You own the source code, with no per-user licence fees</li>
             <li className="flex items-center gap-2"><FaCheck aria-hidden="true" className="text-white/55" /> Start small, add modules as you grow</li>
           </ul>
@@ -418,7 +418,7 @@ export default function SoftwareDevelopmentPage() {
             <Label>Kerala</Label>
             <h2 className="text-white" style={h2Style}>Software development company in Calicut, serving all of Kerala</h2>
             <p className="mt-6 text-[15.5px] leading-relaxed text-white/65">
-              Our team works from HiLITE Business Park, Kozhikode (Calicut). We build software for businesses across
+              Our team works from our main office in Palazhi and a workspace at HiLITE Business Park, Kozhikode (Calicut). We build software for businesses across
               Kerala, including Kochi, Malappuram, Thrissur and Kannur, and visit clients for requirement study and
               training where needed.
             </p>

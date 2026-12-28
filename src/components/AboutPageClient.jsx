@@ -10,6 +10,7 @@ import Footer from "@/components/Footer";
 import AboutHero from "@/components/AboutHero";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import useLazyBackground from "@/components/home/useLazyBackground";
+import { REGISTRATION } from "@/lib/offices";
 
 /* Purely decorative background animation — no content, safe to skip
    prerendering entirely and load only client-side. */
@@ -154,6 +155,9 @@ export default function AboutPageClient() {
                 and technology solutions. By combining strategic thinking, creative design, advanced development, and
                 modern marketing, we help businesses build a strong digital presence and achieve sustainable growth.
               </motion.p>
+              <motion.p {...fadeUp(0.2)} className="mt-5 text-white/55 text-[14px] leading-relaxed">
+                {REGISTRATION.line} Incorporated on 17 August 2026.
+              </motion.p>
             </div>
 
             {/* proof stats */}
@@ -203,7 +207,7 @@ export default function AboutPageClient() {
                   { t: "Learning By Doing", d: "Years of self-taught development, real client projects, and hard-won problem-solving — turning curiosity into real, usable skill." },
                   { t: "Ivoniz Is Born", d: "A clear mission takes shape: bridge the gap between business goals and technology solutions, under one accountable roof." },
                   { t: "Building Momentum", d: "Capabilities grow across web, mobile, AI, and digital marketing — one client outcome at a time, one referral at a time." },
-                  { t: "Today", d: `A team at HiLITE Business Park, Kozhikode, with ${CLIENT_STATS.total} live client websites across Kerala, the UAE, Saudi Arabia and Qatar.` },
+                  { t: "Today", d: `Ivoniz LLP operates from its registered office in Palazhi, Kozhikode, with an additional workspace at HiLITE Business Park, and has ${CLIENT_STATS.total} live client websites across Kerala, the UAE, Saudi Arabia and Qatar.` },
                 ].map((stage, i) => (
                   <motion.div
                     key={stage.t}

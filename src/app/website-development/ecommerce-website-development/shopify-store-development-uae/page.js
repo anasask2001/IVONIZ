@@ -26,7 +26,7 @@ import ProjectQuoteForm from "@/components/site/ProjectQuoteForm";
 const PAGE_URL = "https://ivoniz.com/website-development/ecommerce-website-development/shopify-store-development-uae";
 const TITLE = "Shopify Store Development for Dubai & UAE Businesses | Ivoniz LLP";
 const DESCRIPTION =
-  "Shopify store setup and development for UAE businesses: theme, products, AED pricing, VAT, payments, delivery and Arabic, by our team in Kerala. See a Gulf store we built.";
+  "Shopify store setup for UAE businesses: theme, products, AED pricing, VAT, payments, delivery and Arabic. See a Gulf store we built.";
 
 export const metadata = {
   title: { absolute: TITLE },

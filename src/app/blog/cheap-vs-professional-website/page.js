@@ -44,7 +44,7 @@ export default function Page() {
       cta={{
         label: "Compare Properly",
         title: "Want a quote you can actually compare?",
-        text: "We send a written list of every page, feature and post-launch cost, so you can put it next to any other quote and see the difference. Our team is at HiLITE Business Park, Kozhikode.",
+        text: "We send a written list of every page, feature and post-launch cost, so you can put it next to any other quote and see the difference. Our main office is in Palazhi, Kozhikode.",
         button: "Get a written quote",
         href: "/website-development/website-development-cost-in-kerala#quote",
         message: "Hi Ivoniz, I'm comparing website quotes. Can you send a written scope and price?",

@@ -12,12 +12,12 @@ Fields marked **[YOU]** need a real fact only you know (don't guess, don't round
 |---|---|
 | Company name | Ivoniz LLP |
 | Website | https://ivoniz.com/ |
-| Address | 7th Floor, Phase 1, HiLITE Business Park, Kozhikode, Kerala 673014, India |
+| Address | Puthoor, Payadimeethal, Puthoor, Palazhi, Kozhikode, Kerala 673019, India (registered and main office; same as the Google Business Profile. Never use the HiLITE workspace address in a listing) |
 | Phone | +91 96457 60023 |
 | Email | info@ivoniz.com |
 | Sales email | sales@ivoniz.com |
 | Founder | Muhammed Anas, Founder & Managing Director |
-| Founded | **[YOU]**: year on the LLP registration |
+| Founded | 2026 (IVONIZ LLP incorporated 17 August 2026, LLPIN ADB-3273) |
 | Team size | **[YOU]**: real headcount band |
 | Hourly rate band (Clutch/GoodFirms) | **[YOU]** |
 | Minimum project size | **[YOU]** |
@@ -42,7 +42,7 @@ We design and build business websites, online stores (Shopify, WooCommerce and c
 Our clients include a hospital, a dental clinic, a jewellery showroom, retail stores, an academy and an exporter in Kerala, and trading, consulting and ecommerce businesses in the UAE, Saudi Arabia and Qatar, whom we work with remotely in Gulf time. Every project is listed with a link to the live site at ivoniz.com/works.
 
 **IndiaMART / Justdial (simpler)**
-Website design and development company in Kozhikode. Business websites, online stores, product catalogue websites, mobile apps, SEO and social media marketing. Office at HiLITE Business Park, Kozhikode. Live client work at ivoniz.com/works.
+Website design and development company in Kozhikode. Business websites, online stores, product catalogue websites, mobile apps, SEO and social media marketing. Office in Palazhi, Kozhikode. Live client work at ivoniz.com/works.
 
 ## 3. Service categories (pick these, in this order)
 

@@ -251,7 +251,7 @@ export default function IosAppDevelopmentPage() {
           <ul className="mt-10 flex flex-wrap gap-x-8 gap-y-3 text-[13.5px] text-white/60">
             <li className="flex items-center gap-2"><FaCheck aria-hidden="true" className="text-white/55" /> Test your app on your own iPhone every sprint (TestFlight)</li>
             <li className="flex items-center gap-2"><FaCheck aria-hidden="true" className="text-white/55" /> App Store submission handled for you</li>
-            <li className="flex items-center gap-2"><FaMapMarkerAlt aria-hidden="true" className="text-white/55" /> Office at HiLITE Business Park, Kozhikode</li>
+            <li className="flex items-center gap-2"><FaMapMarkerAlt aria-hidden="true" className="text-white/55" /> Main office in Palazhi, Kozhikode</li>
           </ul>
         </div>
       </section>
@@ -509,7 +509,7 @@ export default function IosAppDevelopmentPage() {
             <article className="p-6 sm:p-10 flex flex-col" style={GLASS}>
               <h3 className="text-white" style={h2Style}>Kerala</h3>
               <p className="mt-5 text-[15.5px] leading-relaxed text-white/65">
-                Our team works from HiLITE Business Park, Kozhikode (Calicut), and supports businesses across Kerala,
+                Our team works from our main office in Palazhi and a workspace at HiLITE Business Park, Kozhikode (Calicut), and supports businesses across Kerala,
                 including Kochi (Cochin).
               </p>
               {/* NAP: keep identical to the Google Business Profile (source: src/lib/schema.js) */}

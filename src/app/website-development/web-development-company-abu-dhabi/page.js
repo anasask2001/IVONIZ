@@ -99,8 +99,8 @@ const page = {
   intro: (
     <>
       In Abu Dhabi, buyers compare several vendors before they make a single call, so your website has to load fast,
-      look credible and make the next step obvious. We&apos;re a web design and development team at HiLITE Business
-      Park in Kozhikode, Kerala, building custom websites, online stores and web apps for UAE businesses. We don&apos;t
+      look credible and make the next step obvious. We&apos;re a web design and development team in
+      Kozhikode, Kerala, building custom websites, online stores and web apps for UAE businesses. We don&apos;t
       have an Abu Dhabi office: we work remotely, in hours that overlap almost completely with yours.
     </>
   ),

@@ -439,7 +439,7 @@ export default function StaticWebsiteDevelopmentPage() {
               Static website development in Calicut and across India
             </h2>
             <p className="mt-6 text-[15.5px] leading-relaxed text-white/65">
-              Ivoniz is based at HiLITE Business Park, Kozhikode (Calicut), and builds static websites for businesses
+              Ivoniz is based in Kozhikode (Calicut), and builds static websites for businesses
               across Kerala and the rest of India. Meet us at the office or complete the whole project online. We also
               build websites for clients in the UAE and GCC; see our{" "}
               <Link href="/website-development" className={LINK}>website development services</Link>.

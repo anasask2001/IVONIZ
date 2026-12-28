@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { OFFICES } from "@/lib/offices";
 import { ARABIC_PAGES } from "@/lib/arabic";
 
 /* Service pages only: country pages stay out of the footer, as on the English site. */
@@ -30,6 +31,7 @@ export default function ArFooter() {
               <li><Link href="/about" hrefLang="en" className={linkCls}>من نحن</Link></li>
               <li><Link href="/privacy" hrefLang="en" className={linkCls}>سياسة الخصوصية</Link></li>
               <li><Link href="/terms" hrefLang="en" className={linkCls}>الشروط</Link></li>
+              <li><Link href="/company-information" hrefLang="en" className={linkCls}>معلومات الشركة</Link></li>
               <li><Link href="/sitemap" hrefLang="en" className={linkCls}>خريطة الموقع</Link></li>
             </ul>
           </div>
@@ -37,9 +39,14 @@ export default function ArFooter() {
             <p className={headCls}>تواصل معنا</p>
             <a href="tel:+919645760023" className={linkCls}><bdi dir="ltr">+91 96457 60023</bdi></a><br />
             <a href="mailto:info@ivoniz.com" className={linkCls}><bdi dir="ltr">info@ivoniz.com</bdi></a>
-            <address dir="ltr" lang="en" className="mt-2 not-italic text-end text-[14px] text-black/60 leading-relaxed">
-              Ivoniz LLP, 7th Floor, Phase 1,<br />HiLITE Business Park,<br />Kozhikode, Kerala 673014, India
-            </address>
+            {OFFICES.map((o) => (
+              <div key={o.id} className="mt-3">
+                <p className="text-[13px] text-black/55">{o.id === "main" ? "المكتب المسجل" : "مساحة عمل إضافية"}</p>
+                <address dir="ltr" lang="en" className="not-italic text-end text-[14px] text-black/60 leading-relaxed">
+                  {o.lines.map((l) => <span key={l} className="block">{l}</span>)}
+                </address>
+              </div>
+            ))}
           </div>
         </div>
         <p className="border-t border-black/[0.07] pt-6 text-[14px] text-black/60">© {new Date().getFullYear()} <bdi>Ivoniz LLP</bdi>. جميع الحقوق محفوظة.</p>

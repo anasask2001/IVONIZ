@@ -22,7 +22,7 @@ const page = {
   title: "Website Development Company in Malappuram | Ivoniz LLP",
   ogTitle: "Website Development for Malappuram Businesses",
   description:
-    "Web design and development for Malappuram businesses by our Kozhikode team: a hospital, dental clinic, jewellery showroom and men's store in the district so far.",
+    "Websites for Malappuram businesses from our Kozhikode team. See the hospital, dental clinic, jewellery and menswear sites we built here.",
   schemaName: "Website Development for Malappuram Businesses",
   serviceType: "Website development",
   areaServed: [{ "@type": "AdministrativeArea", name: "Malappuram district" }, { "@type": "State", name: "Kerala" }],
@@ -36,7 +36,7 @@ const page = {
   intro: (
     <>
       We&apos;ve built websites for a hospital in Areekode, a dental clinic and a jewellery showroom in Kondotty, and a
-      men&apos;s store in Kooriyad. Our office is at HiLITE Business Park in Kozhikode, next door to Malappuram district.
+      men&apos;s store in Kooriyad. Our offices are in Kozhikode (Palazhi and HiLITE Business Park), next door to Malappuram district.
       We can meet you in person, or run the whole project on WhatsApp and calls.
     </>
   ),
@@ -71,7 +71,7 @@ const page = {
       ["Families and customers in the Gulf", "Many Malappuram businesses have owners, partners or customers in the Gulf. A site that works well on WhatsApp, with clear phone numbers including country codes, matters more than usual."],
       ["Google Maps decides a lot", "For hospitals, clinics and showrooms, most new customers find you in Maps. We set up your Google Business Profile alongside the website so the two match."],
       ["Malayalam where it helps", "A Malayalam version, or just Malayalam headings on key pages, can help with local customers. We'll tell you if it's worth it for your business."],
-      ["Meetings where you are", "Our office is in Kozhikode. We can come to you for the first meeting, or you can visit us at HiLITE Business Park."],
+      ["Meetings where you are", "Our office is in Kozhikode. We can come to you for the first meeting, or you can visit our main office in Palazhi."],
     ],
     footer: (
       <>
@@ -92,7 +92,7 @@ const page = {
   form: {
     heading: "Tell us about your business",
     text: "What you do, where you are in Malappuram, and what you want the website to do. We reply with questions and a fixed quote.",
-    aside: "Office: 7th Floor, HiLITE Business Park, Kozhikode. No separate Malappuram office.",
+    aside: "Offices: main office in Palazhi and a workspace at HiLITE Business Park, both in Kozhikode. No separate Malappuram office.",
     props: {
       idPrefix: "mlp",
       subject: "website",
@@ -110,7 +110,7 @@ const page = {
   },
   faqHeading: "Malappuram websites: questions",
   faqs: [
-    { q: "Do you have an office in Malappuram?", a: "No. Our office is at HiLITE Business Park in Kozhikode. We work with Malappuram businesses in person or online, and four of our clients are in the district: Rivaura Hospital in Areekode, Danthika Dental Zone and Nizra Gold and Diamonds in Kondotty, and Arlocks Gents Wear in Kooriyad." },
+    { q: "Do you have an office in Malappuram?", a: "No. Our offices are in Kozhikode: the main office in Palazhi and a workspace at HiLITE Business Park. We work with Malappuram businesses in person or online, and four of our clients are in the district: Rivaura Hospital in Areekode, Danthika Dental Zone and Nizra Gold and Diamonds in Kondotty, and Arlocks Gents Wear in Kooriyad." },
     { q: "How much does a website cost in Malappuram?", a: `The same as elsewhere in Kerala. Typical market ranges start from ${STATIC_PACKAGES[0].inr} for a small static site and ${WP_PACKAGES[0].inr} for a WordPress business site. We send a fixed written quote after a short meeting.` },
     { q: "Can you come to our shop or hospital for the meeting?", a: "Yes, for the first meeting we can come to you in Malappuram district. After that, most of the work runs on WhatsApp and a private review link." },
     { q: "Do you also set up Google Maps for our business?", a: "Yes. We check or set up your Google Business Profile so the name, address, phone and hours match the website." },

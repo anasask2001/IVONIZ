@@ -8,7 +8,7 @@ import { PAD, OPEN_SANS, Label, HeroTitle, Grid } from "@/components/site/SiteUI
 
 /* /blog — article index. Posts come from lib/blog.js (newest first). */
 
-const TITLE = "Blog: Websites, Online Stores and SEO for Kerala & the Gulf | Ivoniz LLP";
+const TITLE = "Blog: Websites, Online Stores and SEO | Ivoniz LLP";
 const DESCRIPTION =
   "Practical guides on website costs, choosing an agency, online stores and SEO for businesses in Kerala, the UAE and the GCC, from the Ivoniz team in Kozhikode.";
 

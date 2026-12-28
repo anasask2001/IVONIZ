@@ -17,10 +17,10 @@ import LandingPage, { landingMetadata, LINK, LINK_DARK } from "@/components/site
 const PAGE_URL = "https://ivoniz.com/website-development/arabic-website-development";
 const page = {
   url: PAGE_URL,
-  title: "Arabic & Bilingual Website Development (English + Arabic) | Ivoniz LLP",
+  title: "Arabic & English Website Development | Ivoniz LLP",
   ogTitle: "Arabic & Bilingual Website Development",
   description:
-    "English and Arabic websites for UAE, Saudi and GCC businesses: right-to-left layouts, Arabic fonts, language tags and bilingual SEO, built by our team in Kerala.",
+    "English and Arabic websites for UAE, Saudi and GCC businesses: right-to-left layouts, Arabic fonts and bilingual SEO, built in Kerala.",
   schemaName: "Arabic and Bilingual Website Development",
   serviceType: "Website development",
   areaServed: [

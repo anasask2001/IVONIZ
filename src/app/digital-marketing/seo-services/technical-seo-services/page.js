@@ -223,7 +223,7 @@ export default function TechnicalSeoServicesPage() {
                 Test this page in PageSpeed Insights<span className="sr-only"> (opens in a new tab)</span>
               </a>
             </li>
-            <li className="flex items-center gap-2"><FaMapMarkerAlt aria-hidden="true" className="text-white/55" /> Team at HiLITE Business Park, Kozhikode</li>
+            <li className="flex items-center gap-2"><FaMapMarkerAlt aria-hidden="true" className="text-white/55" /> Main office in Palazhi, Kozhikode</li>
           </ul>
         </div>
       </section>

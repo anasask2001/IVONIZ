@@ -155,12 +155,12 @@ inurl:resources "small business" Kerala
 ## 9. Standard business details (copy exactly)
 
 - **Name:** Ivoniz LLP
-- **Address:** 7th Floor, Phase 1, HiLITE Business Park, Kozhikode, Kerala 673014, India
+- **Address:** Puthoor, Payadimeethal, Puthoor, Palazhi, Kozhikode, Kerala 673019, India (registered and main office, same as Google; never list the HiLITE workspace)
 - **Phone:** +91 96457 60023
 - **Email:** info@ivoniz.com
 - **Website:** https://ivoniz.com/
 - **Short description (160 chars):** Web design, app development and digital marketing team in Kozhikode, Kerala, building websites and online stores for businesses in Kerala and the Gulf.
-- **Long description:** Ivoniz LLP designs and builds websites, online stores, web portals and mobile apps, and runs SEO and social media for businesses. The team works from HiLITE Business Park in Kozhikode, Kerala, with clients across Kerala and, remotely, in the UAE, Saudi Arabia and Qatar. Live client work is listed at ivoniz.com/works.
+- **Long description:** Ivoniz LLP designs and builds websites, online stores, web portals and mobile apps, and runs SEO and social media for businesses. The team works from its office in Palazhi, Kozhikode, Kerala, with clients across Kerala and, remotely, in the UAE, Saudi Arabia and Qatar. Live client work is listed at ivoniz.com/works.
 
 Never add a UAE address, invented years, staff counts or awards.
 

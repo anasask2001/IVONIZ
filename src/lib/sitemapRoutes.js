@@ -90,8 +90,13 @@ const routes = [
   { path: "/website-development/website-development-company-oman", priority: 0.85, changeFrequency: "monthly" },
   { path: "/website-development/website-redesign", priority: 0.8, changeFrequency: "monthly" },
   { path: "/blog", priority: 0.6, changeFrequency: "weekly", file: "src/lib/blog.js" },
+  { path: "/company-information", priority: 0.3, changeFrequency: "yearly" },
+  { path: "/cookie-policy", priority: 0.2, changeFrequency: "yearly" },
+  { path: "/data-protection", priority: 0.2, changeFrequency: "yearly" },
+  { path: "/disclaimer", priority: 0.2, changeFrequency: "yearly" },
   { path: "/privacy", priority: 0.2, changeFrequency: "yearly" },
   { path: "/sitemap", priority: 0.3, changeFrequency: "monthly" },
+  { path: "/refund-policy", priority: 0.2, changeFrequency: "yearly" },
   { path: "/terms", priority: 0.2, changeFrequency: "yearly" },
 ];
 

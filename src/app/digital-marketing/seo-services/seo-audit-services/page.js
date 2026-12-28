@@ -381,7 +381,7 @@ export default function SeoAuditServicesPage() {
               <Check>Readiness for India-wide and Gulf searches</Check>
             </ul>
             <p className="mt-8 text-[14px] text-white/60">
-              Ivoniz LLP, {ADDRESS.streetAddress}, {ADDRESS.addressLocality}, {ADDRESS.addressRegion}
+              Ivoniz LLP, {ADDRESS.streetAddress}, {ADDRESS.addressLocality}, {ADDRESS.addressRegion} {ADDRESS.postalCode}, India
             </p>
           </article>
           <article id="uae-gcc" className="p-6 sm:p-10 flex flex-col scroll-mt-24" style={GLASS}>

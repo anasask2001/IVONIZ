@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { track, waLink } from "@/components/comparison/Interactive";
 import { getRecaptchaToken, recaptchaEnabled } from "@/lib/recaptcha";
+import { OFFICES, PHONE, EMAIL } from "@/lib/offices";
 
 // Company brochure 2026 (public/pdf). Set to false to switch the download off while a new version is prepared.
 const BROCHURE_AVAILABLE = true;
@@ -139,15 +140,11 @@ export default function ContactPageClient() {
               </a>
             </div>
 
-            {/* Office address — local SEO signal + visible NAP on the page */}
-            <address
-              style={rise(0.2)}
-              className="hero-rise not-italic text-white/55 text-[13px] leading-relaxed mt-6"
-            >
-              7th Floor, Phase 1, HiLITE Business Park,<br />
-              Ivoniz LLP,<br />
-              Kozhikode (Calicut), Kerala 673014
-            </address>
+            {/* Short pointer; full addresses are in the Our Offices section below */}
+            <p style={rise(0.2)} className="hero-rise text-white/55 text-[13px] leading-relaxed mt-6">
+              Ivoniz LLP · Kozhikode (Calicut), Kerala ·{" "}
+              <a href="#offices" className="underline underline-offset-4 decoration-white/30 hover:text-white">Our offices</a>
+            </p>
 
             {/* Brochure download (tracked as GA4 "brochure_download"). BROCHURE_AVAILABLE = false shows "coming soon" instead. */}
             <a
@@ -324,6 +321,43 @@ export default function ContactPageClient() {
             )}
           </form>
 
+        </div>
+      </section>
+
+      {/* ── OUR OFFICES (src/lib/offices.js) ── */}
+      <section id="offices" aria-labelledby="offices-heading" className="relative px-4 sm:px-6 lg:px-10 xl:px-16 pb-20 sm:pb-24 scroll-mt-24">
+        <div className="mx-auto max-w-350">
+          <p className="text-[11px] font-semibold tracking-[0.3em] uppercase text-white/55 mb-4">Locations</p>
+          <h2 id="offices-heading" className="text-3xl sm:text-4xl font-bold mb-3">Our Offices</h2>
+          <p className="text-white/60 text-[15px] leading-relaxed max-w-2xl mb-10">
+            Ivoniz LLP operates from its registered office in Palazhi, Kozhikode, which is also our main office, with an additional workspace at HiLITE Business Park.
+            Please call or message us before visiting, so the right person is free to meet you.
+          </p>
+          <div className="grid md:grid-cols-2 gap-5">
+            {OFFICES.map((o) => (
+              <article key={o.id} className="flex flex-col rounded-2xl border border-white/10 bg-white/[0.03] p-6 sm:p-8">
+                <p className="text-[11px] font-semibold tracking-[0.2em] uppercase text-white/55">{o.type}</p>
+                <h3 className="mt-2 text-xl sm:text-2xl font-bold">{o.short}</h3>
+                <address className="mt-4 not-italic text-white/70 text-[15px] leading-relaxed">
+                  Ivoniz LLP<br />
+                  {o.lines.map((l) => <span key={l} className="block">{l}</span>)}
+                </address>
+                <ul className="mt-5 space-y-1 text-[14px] text-white/70">
+                  <li>Phone: <a href={PHONE.tel} className="text-white hover:underline underline-offset-4">{PHONE.display}</a></li>
+                  <li>Email: <a href={`mailto:${EMAIL}`} className="text-white hover:underline underline-offset-4">{EMAIL}</a></li>
+                </ul>
+                <a
+                  href={o.maps}
+                  target="_blank"
+                  rel="noreferrer"
+                  onClick={() => track("directions_click", { location: `contact_${o.id}` })}
+                  className="mt-6 self-start inline-flex items-center gap-2 h-11 px-5 rounded-full border border-white/20 text-[14px] font-medium hover:bg-white hover:text-black transition-colors"
+                >
+                  Get directions<span className="sr-only"> to our {o.type.toLowerCase()}</span> <FaArrowRight aria-hidden="true" className="text-[11px]" />
+                </a>
+              </article>
+            ))}
+          </div>
         </div>
       </section>
 

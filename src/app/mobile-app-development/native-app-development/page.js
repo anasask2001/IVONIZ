@@ -436,7 +436,7 @@ export default function NativeAppDevelopmentPage() {
             <Label>Why Ivoniz</Label>
             <Heading>Why Ivoniz for native app development</Heading>
             <p className="mt-6 text-[15px] text-white/60 leading-relaxed">
-              Based at HiLITE Business Park, Kozhikode (Calicut), working with clients across Kerala, India, the UAE and
+              Based in Kozhikode (Calicut), working with clients across Kerala, India, the UAE and
               the GCC.
             </p>
             <div className="mt-8 flex flex-col items-start gap-3">

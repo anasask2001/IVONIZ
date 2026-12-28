@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { FaArrowRight, FaInstagram, FaFacebook, FaLinkedin } from "react-icons/fa";
+import { OFFICES, REGISTRATION } from "@/lib/offices";
 
 const SOCIAL = [
   { label: "Instagram", href: "https://www.instagram.com/ivoniz.llp/", Icon: FaInstagram },
@@ -25,6 +26,7 @@ const SERVICES_COLS = [
     title: "Web Development",
     href: "/website-development",
     links: [
+      { label: "Website Development in Calicut", href: "/website-development/best-website-development-company-in-calicut" },
       { label: "E-Commerce Website",  href: "/website-development/ecommerce-website-development" },
       { label: "WooCommerce Website", href: "/website-development/ecommerce-website-development/woocommerce-website-development" },
       { label: "Catalogue Website",   href: "/website-development/catalogue-website-development" },
@@ -82,6 +84,7 @@ const COMPANY = [
   { label: "Clients",  href: "/clients" },
   { label: "Blog",     href: "/blog" },
   { label: "Contact",  href: "/contact" },
+  { label: "Company Information", href: "/company-information" },
 ];
 
 /* hideLocation: hides the office address, map and city names (used on location
@@ -106,17 +109,11 @@ export default function Footer({ hideLocation = false }) {
             <p className="text-black/60 text-[14px] leading-relaxed mb-4">
               Creating galaxies of possibilities for technological advancement — promoting young talents {hideLocation ? "across Kerala" : "in Calicut and Thrissur"}. Experts in Web Development, App Development, AI Integration, Digital Marketing, and more.
             </p>
-            {/* Name, address, phone: same wording and order as the Google Business Profile and src/lib/schema.js */}
-            <address className={`${hideLocation ? "" : "hidden sm:block "}not-italic text-[13px] text-black/60 leading-relaxed`}>
-              Ivoniz LLP,<br />
-              {!hideLocation && (
-                <>
-                  7th Floor, Phase 1, HiLITE Business Park,<br />
-                  Kozhikode, Kerala 673014<br />
-                </>
-              )}
+            {/* Name and phone; the office addresses are in the Offices column (src/lib/offices.js) */}
+            <p className="text-[13px] text-black/60 leading-relaxed">
+              Ivoniz LLP<br />
               <a href="tel:+919645760023" className="hover:text-black">+91 96457 60023</a>
-            </address>
+            </p>
           </div>
 
           {/* Company */}
@@ -133,20 +130,24 @@ export default function Footer({ hideLocation = false }) {
             </ul>
           </div>
 
-          {/* Office Address */}
+          {/* Offices (src/lib/offices.js) */}
           {!hideLocation && (
           <div className="lg:col-span-3">
-            <p className="text-[12px] sm:text-[11px] font-semibold tracking-[0.18em] uppercase text-black/55 mb-3 sm:mb-5">Office Address</p>
-            <address className="not-italic text-[13px] text-black/60 leading-relaxed">
-              Ivoniz LLP,<br />
-              7th Floor, Phase 1,<br />
-              HiLITE Business Park,<br />
-              Kozhikode, Kerala 673014
-            </address>
-            <a href="https://maps.app.goo.gl/q6C1CnZSwnbcX2R47" target="_blank" rel="noreferrer"
-              className="inline-flex items-center gap-1.5 mt-1 sm:mt-4 min-h-11 sm:min-h-0 text-[14px] sm:text-[12px] text-black/60 hover:text-black transition-colors">
-              View on Maps <FaArrowRight aria-hidden="true" className="text-[10px]" />
-            </a>
+            <p className="text-[12px] sm:text-[11px] font-semibold tracking-[0.18em] uppercase text-black/55 mb-3 sm:mb-5">Offices</p>
+            <ul className="space-y-4">
+              {OFFICES.map((o) => (
+                <li key={o.id}>
+                  <span className="text-[11px] sm:text-[10px] text-black/55 uppercase tracking-wider block mb-0.5">{o.type}</span>
+                  <address className="not-italic text-[13px] text-black/60 leading-relaxed">
+                    {o.lines.map((l) => <span key={l} className="block">{l}</span>)}
+                  </address>
+                  <a href={o.maps} target="_blank" rel="noreferrer"
+                    className="inline-flex items-center gap-1.5 min-h-11 sm:min-h-0 sm:mt-1 text-[14px] sm:text-[12px] text-black/60 hover:text-black transition-colors">
+                    Directions<span className="sr-only"> to our {o.type.toLowerCase()}</span> <FaArrowRight aria-hidden="true" className="text-[10px]" />
+                  </a>
+                </li>
+              ))}
+            </ul>
           </div>
           )}
 
@@ -244,13 +245,13 @@ export default function Footer({ hideLocation = false }) {
         {/* ── Google Maps ── */}
         {!hideLocation && (
         <div className="mb-10 sm:mb-12">
-          <p className="text-[12px] sm:text-[11px] font-semibold tracking-[0.18em] uppercase text-black/55 mb-4">Find Us</p>
+          <p className="text-[12px] sm:text-[11px] font-semibold tracking-[0.18em] uppercase text-black/55 mb-4">Registered Office on the Map</p>
           <div className="w-full h-[220px] sm:h-[280px] rounded-2xl overflow-hidden border border-black/[0.07] bg-black/[0.03]">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3913.1849838091516!2d75.83147697481216!3d11.247798588931074!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba65b57e1fbe7ef%3A0x6fbdbc4ed078a88!2sIvoniz%20Technologies%20LLP!5e0!3m2!1sen!2sin!4v1780247990377!5m2!1sen!2sin"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3913.1849838091516!2d75.8515881!3d11.2480232!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba65b57e1fbe7ef%3A0x6fbdbc4ed078a88!2sIvoniz%20LLP!5e0!3m2!1sen!2sin!4v1780247990377!5m2!1sen!2sin"
               width="100%" height="100%" style={{ border: 0 }}
               allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade"
-              title="Ivoniz LLP location"
+              title="Ivoniz LLP registered office location"
             />
           </div>
         </div>
@@ -260,10 +261,15 @@ export default function Footer({ hideLocation = false }) {
         <div className="border-t border-black/[0.07] pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-[13px] text-black/60">
             © {new Date().getFullYear()} Ivoniz LLP. All rights reserved.
+            <span className="block mt-1">{REGISTRATION.line}</span>
           </p>
-          <div className="flex gap-6 text-[13px] text-black/60">
-            <Link href="/privacy" className="py-3 -my-3 hover:text-black transition-colors">Privacy Policy</Link>
+          <div className="flex flex-wrap justify-center gap-x-6 gap-y-3 text-[13px] text-black/60">
+                        <Link href="/privacy" className="py-3 -my-3 hover:text-black transition-colors">Privacy Policy</Link>
             <Link href="/terms"   className="py-3 -my-3 hover:text-black transition-colors">Terms of Service</Link>
+            <Link href="/cookie-policy" className="py-3 -my-3 hover:text-black transition-colors">Cookie Policy</Link>
+            <Link href="/data-protection" className="py-3 -my-3 hover:text-black transition-colors">Data Protection</Link>
+            <Link href="/refund-policy" className="py-3 -my-3 hover:text-black transition-colors">Refund &amp; Cancellation</Link>
+            <Link href="/disclaimer" className="py-3 -my-3 hover:text-black transition-colors">Disclaimer</Link>
             <Link href="/sitemap" className="py-3 -my-3 hover:text-black transition-colors">Site Map</Link>
             <Link href="/ar" hrefLang="ar" lang="ar" dir="rtl" className="py-3 -my-3 hover:text-black transition-colors">العربية</Link>
           </div>

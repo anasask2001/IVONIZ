@@ -411,7 +411,7 @@ export default function ErpSoftwareDevelopmentPage() {
             <Label>Kerala</Label>
             <h2 className="text-white" style={h2Style}>ERP software development in Calicut, Kochi and across Kerala</h2>
             <p className="mt-6 text-[15.5px] leading-relaxed text-white/65">
-              Ivoniz is based at HiLITE Business Park, Kozhikode (Calicut). As an ERP software development company
+              Ivoniz is based in Kozhikode (Calicut). As an ERP software development company
               serving Kochi and the whole state, we deliver ERP projects across Kerala, including Malappuram, Thrissur
               and Kannur, with on-site requirement study and staff training. For businesses elsewhere in India, we work
               remotely with scheduled site visits.

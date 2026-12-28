@@ -20,7 +20,7 @@ const page = {
   title: "AI Chatbot & WhatsApp Automation for UAE | Ivoniz LLP",
   ogTitle: "AI Chatbots and WhatsApp Automation for UAE Businesses",
   description:
-    "AI chatbots and WhatsApp automation for UAE and Kerala businesses: answer common questions, qualify leads, book appointments and hand over to your team when needed.",
+    "AI chatbots and WhatsApp automation for UAE and Kerala businesses: answer questions, qualify leads, book visits and hand over to staff.",
   schemaName: "AI Chatbot and WhatsApp Automation",
   serviceType: "Chatbot development",
   areaServed: [{ "@type": "Country", name: "United Arab Emirates" }, { "@type": "State", name: "Kerala" }, { "@type": "Country", name: "India" }],

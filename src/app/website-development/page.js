@@ -279,7 +279,7 @@ export default function WebsiteDevelopmentPage() {
               [`${CLIENTS.length} live client websites`, `${KERALA_COUNT} in Kerala, ${GCC_COUNT} in the GCC`],
               ["WordPress + Custom", "Under one team"],
               ["English + Arabic", "RTL builds for the GCC"],
-              ["HiLITE Business Park", "Kozhikode, Kerala"],
+              ["Main office in Palazhi", "Kozhikode, Kerala"],
             ].map(([a, b]) => (
               <li key={a} className="px-5 py-6 text-center" style={GLASS}>
                 <p className="text-[15px] sm:text-[16px] font-semibold text-white">{a}</p>

@@ -75,7 +75,7 @@ export const POSTS = [
     title: "Product Page Checklist: What Buyers Need Before They Add to Cart",
     seoTitle: "Product Page Checklist for Online Stores",
     description:
-      "A practical product page checklist for online stores: photos, title and price, descriptions by product type, delivery and returns, reviews, the buy button and search details.",
+      "A practical product page checklist for online stores: photos, price, descriptions, delivery, returns, reviews and the buy button.",
     excerpt: "Everything a product page needs to replace the shop counter, as a checklist.",
     published: "2026-11-26",
     updated: "2026-11-26",
@@ -88,7 +88,7 @@ export const POSTS = [
     title: "Why Your Online Store Gets Visitors but No Sales",
     seoTitle: "Online Store Gets Visitors but No Sales?",
     description:
-      "Why an ecommerce website gets traffic but few orders: wrong visitors, weak product pages, trust, surprise costs, hard checkout and slow mobile pages, and what to fix first.",
+      "Why an online store gets traffic but few orders: weak product pages, low trust, surprise costs or slow checkout, and what to fix first.",
     excerpt: "Find the step where buyers stop, then fix that step first.",
     published: "2026-11-26",
     updated: "2026-11-26",
@@ -101,7 +101,7 @@ export const POSTS = [
     title: "Taking Your Website into Saudi Arabia, Qatar and the GCC",
     seoTitle: "Website for Saudi Arabia, Qatar and the GCC",
     description:
-      "What changes when your website expands into Saudi Arabia, Qatar and the GCC: Arabic, local currencies and VAT, Mada payments, ZATCA e-invoicing, delivery and site structure.",
+      "What changes when your website enters Saudi Arabia, Qatar and the GCC: Arabic, currencies, VAT, Mada, e-invoicing and delivery.",
     excerpt: "Arabic, Mada, VAT, e-invoicing and delivery: what to plan before selling across the border.",
     published: "2026-11-26",
     updated: "2026-12-14",
@@ -114,7 +114,7 @@ export const POSTS = [
     title: "Payment Gateways for UAE Online Stores: What to Compare",
     seoTitle: "Payment Gateways for UAE Online Stores",
     description:
-      "How to choose a payment gateway for a UAE online store: the options, what to compare, approval documents, pay-later options like Tabby and Tamara, and the order of steps.",
+      "How to choose a payment gateway for a UAE online store: what to compare, approval documents, pay-later options and the order of steps.",
     excerpt: "Approval, platform support, fees and settlement: what to compare, and why to apply early.",
     published: "2026-11-26",
     updated: "2026-11-26",
@@ -127,7 +127,7 @@ export const POSTS = [
     title: "Is Shopify Good in the UAE? Payments, Arabic and Delivery",
     seoTitle: "Is Shopify Good in the UAE?",
     description:
-      "Is Shopify a good choice for a UAE online store? Payments, cash on delivery, Arabic, delivery, VAT and running costs, and when Shopify is (and isn't) a good fit.",
+      "Is Shopify a good choice for a UAE online store? Payments, cash on delivery, Arabic, VAT and running costs, and when it doesn't fit.",
     excerpt: "Straight answers for UAE sellers: payments first, then COD, Arabic, delivery and costs.",
     published: "2026-11-26",
     updated: "2026-11-26",
@@ -140,7 +140,7 @@ export const POSTS = [
     title: "WhatsApp for Business Enquiries in the UAE: Button, App or API?",
     seoTitle: "WhatsApp for Business Enquiries in the UAE",
     description:
-      "How UAE and Kerala businesses can handle WhatsApp enquiries: website buttons, the free WhatsApp Business app, and the Business Platform (API), with costs and rules explained.",
+      "How UAE and Kerala businesses can handle WhatsApp enquiries: website buttons, the free app, the API, and the costs and rules.",
     excerpt: "Website button, Business app or API: which one you need, what it costs, and mistakes that lose enquiries.",
     published: "2026-11-26",
     updated: "2026-11-26",
@@ -153,7 +153,7 @@ export const POSTS = [
     title: "What Makes a Business Website Trustworthy to UAE Customers",
     seoTitle: "What Makes a Website Trustworthy in the UAE",
     description:
-      "The trust signals UAE customers look for before contacting or paying a business online: licence details, real proof, safe payments, language, and what destroys trust.",
+      "What UAE customers check before paying a business online: licence details, real proof, safe payments, language and warning signs.",
     excerpt: "What cautious UAE buyers check before they call or pay, and the checklist to pass it.",
     published: "2026-11-26",
     updated: "2026-11-26",
@@ -166,7 +166,7 @@ export const POSTS = [
     title: "How to Track Website Leads: Forms, WhatsApp and Calls in GA4",
     seoTitle: "How to Track Website Leads in GA4",
     description:
-      "How to track enquiries from your website in Google Analytics 4: form submissions, WhatsApp and phone clicks as key events, UTM tags, and what tracking can't tell you.",
+      "How to track website enquiries in GA4: forms, WhatsApp and phone clicks as key events, UTM tags, and what tracking cannot show.",
     excerpt: "Which pages and campaigns actually bring enquiries: what to track, how to set it up, and its limits.",
     published: "2026-11-26",
     updated: "2026-11-26",
@@ -179,7 +179,7 @@ export const POSTS = [
     title: "Website Redesign Without Losing Your Google Rankings",
     seoTitle: "Redesign Your Website Without Losing Rankings",
     description:
-      "How to redesign a website without losing Google rankings: list what ranks, map 301 redirects for every old URL, a launch-day checklist, and what to watch afterwards.",
+      "How to redesign a website and keep your Google rankings: list what ranks, map 301 redirects, use a launch checklist and monitor.",
     excerpt: "Why redesigns lose rankings, and the redirect plan and checks that prevent it.",
     published: "2026-11-26",
     updated: "2026-11-26",
@@ -217,7 +217,7 @@ export const POSTS = [
     title: "Local SEO for Kerala Businesses: A Practical Guide",
     seoTitle: "Local SEO for Kerala Businesses: A Guide",
     description:
-      "Local SEO for businesses in Kerala: Google Business Profile, website, consistent listings and reviews, plus Calicut/Kozhikode naming, Malayalam searches and a 30-day plan.",
+      "Local SEO for Kerala businesses: Google profile, listings, reviews, Calicut or Kozhikode naming, Malayalam searches and a 30-day plan.",
     excerpt: "Getting found by nearby customers in Kozhikode, Malappuram and across Kerala, with a 30-day plan.",
     published: "2026-11-26",
     updated: "2026-11-26",
@@ -230,7 +230,7 @@ export const POSTS = [
     title: "Website Maintenance: What It Includes and What It Costs",
     seoTitle: "Website Maintenance Cost: What's Included",
     description:
-      "What website maintenance includes, typical costs for static, WordPress and ecommerce sites in Kerala and the UAE, what happens if you skip it, and how to choose a plan.",
+      "What website maintenance includes, typical costs in Kerala and the UAE, what happens if you skip it, and how to choose a plan.",
     excerpt: "The cost everyone forgets: what's in a plan, why it varies by site type, and what to ask for.",
     published: "2026-11-26",
     updated: "2026-11-26",
@@ -243,7 +243,7 @@ export const POSTS = [
     title: "How to Make a Website That Turns Visitors into Enquiries",
     seoTitle: "How to Get More Enquiries From Your Website",
     description:
-      "Practical ways to get more enquiries from a website: one action per page, button placement and wording, pre-filled WhatsApp links, shorter forms and answering doubts.",
+      "Practical ways to get more website enquiries: one action per page, better buttons, pre-filled WhatsApp links and shorter forms.",
     excerpt: "One clear action per page, WhatsApp in one tap, shorter forms, and doubts answered next to the button.",
     published: "2026-11-26",
     updated: "2026-11-26",
@@ -320,7 +320,7 @@ export const POSTS = [
     title: "Google Business Profile Not Showing? Causes and Fixes",
     seoTitle: "Google Business Profile Not Showing? Fixes",
     description:
-      "Why your Google Business Profile isn't showing on Google Maps or search: verification, suspension, duplicates, and why it shows by name but not for your service.",
+      "Why your Google Business Profile isn't showing: verification, suspension, duplicates, or appearing by name but not for your service.",
     excerpt: "Not showing at all, or showing but not ranking? How to tell, and what to fix for each.",
     published: "2026-11-26",
     updated: "2026-11-26",
@@ -333,7 +333,7 @@ export const POSTS = [
     title: "Why Your Website Isn't Showing on Google (and How to Check)",
     seoTitle: "Why Your Website Isn't Showing on Google",
     description:
-      "Why your website isn't showing on Google: indexing vs ranking, the 2-minute check, settings that block Google on WordPress, Shopify and Wix, and how long it takes.",
+      "Why your website isn't on Google: indexing or ranking, a 2-minute check, settings that block Google, and how long it takes.",
     excerpt: "Not indexed or not ranking? A 2-minute check, then the causes and fixes for each.",
     published: "2026-11-26",
     updated: "2026-11-26",
@@ -346,7 +346,7 @@ export const POSTS = [
     title: "Why Your Website Isn't Generating Leads (and What to Fix First)",
     seoTitle: "Why Your Website Isn't Generating Leads",
     description:
-      "Why a business website gets visitors but no enquiries: broken forms, unclear offers, thin service pages, missing trust, hard-to-reach WhatsApp, and what to fix first.",
+      "Why a website gets visitors but no enquiries: broken forms, unclear offers, thin pages, missing trust, and what to fix first.",
     excerpt: "Traffic problem or conversion problem? How to tell, and the order to fix things in.",
     published: "2026-11-26",
     updated: "2026-11-26",
@@ -358,7 +358,7 @@ export const POSTS = [
     slug: "arabic-english-bilingual-website-guide",
     title: "Arabic + English Websites: A Practical Guide",
     description:
-      "How to build an English and Arabic website properly: page planning, URLs, language tags, right-to-left layout, mixed text, Arabic fonts, Arabic SEO and a launch checklist.",
+      "How to build an English and Arabic website: page planning, URLs, language tags, right-to-left layout, fonts, SEO and a launch checklist.",
     excerpt: "URLs, language tags, right-to-left layout, fonts and Arabic SEO, in the order we deal with them on real projects.",
     published: "2026-11-26",
     updated: "2026-11-26",
@@ -384,7 +384,7 @@ export const POSTS = [
     title: "Ecommerce Website Cost in the UAE: Build + Running Costs",
     seoTitle: "Ecommerce Website Cost in the UAE (2026)",
     description:
-      "Ecommerce website price in Dubai and the UAE: typical AED build ranges, monthly fees, payment and delivery charges per order, VAT, and a first-year budget worksheet.",
+      "Ecommerce website costs in Dubai and the UAE: AED build ranges, monthly fees, payment and delivery charges, VAT and a budget sheet.",
     excerpt: "Build cost is only the start. Monthly fees, per-order charges and VAT, with a worksheet to fill in.",
     published: "2026-11-26",
     updated: "2026-11-26",
@@ -397,7 +397,7 @@ export const POSTS = [
     title: "Website Development Cost in Dubai & the UAE (2026 Guide)",
     seoTitle: "Website Development Cost in Dubai & UAE (2026)",
     description:
-      "Website design price in Dubai and website development cost in the UAE for 2026: typical AED ranges for business sites, stores and portals, and the running costs.",
+      "Website development cost in Dubai and the UAE for 2026: typical AED ranges for business sites, stores and portals, plus running costs.",
     excerpt: "Typical AED ranges by website type, what pushes a quote up, and the yearly costs most quotes leave out.",
     published: "2026-11-26",
     updated: "2026-11-26",
@@ -410,7 +410,7 @@ export const POSTS = [
     title: "How to Choose a Web Design Company in Dubai: 12 Checks",
     seoTitle: "How to Choose a Web Design Company in Dubai",
     description:
-      "How to choose a web design company in Dubai: what to check in the portfolio, the quote and the contract, the questions to ask, and when a remote team makes sense.",
+      "How to choose a web design company in Dubai: what to check in the portfolio, quote and contract, and when a remote team makes sense.",
     excerpt: "What to check in the portfolio, the quote and the contract, and the questions that show who you're really hiring.",
     published: "2026-11-26",
     updated: "2026-11-26",

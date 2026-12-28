@@ -24,7 +24,7 @@ const page = {
   title: "Real Estate Website Development for Dubai | Ivoniz LLP",
   ogTitle: "Real Estate Website Design & Development for Dubai and the UAE",
   description:
-    "Real estate web design and development for Dubai brokers and developers: property listings, off-plan project pages, commercial real estate, lead capture and Arabic.",
+    "Real estate websites for Dubai brokers and developers: property listings, off-plan project pages, lead capture and Arabic.",
   schemaName: "Real Estate Website Design and Development",
   serviceType: "Real estate website development",
   areaServed: [{ "@type": "City", name: "Dubai" }, { "@type": "Country", name: "United Arab Emirates" }],

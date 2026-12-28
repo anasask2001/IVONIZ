@@ -66,6 +66,12 @@ AddType application/xml .xml
   # author/category archives) answer 410 Gone, so Google drops them for good.
   RewriteRule ^(?:casino|vavada-casino-2|hello-world|careers)/?$ - [G,L]
   RewriteRule ^(?:wp-json|wp-admin|wp-content|wp-includes|author|category)(?:/.*)?$ - [G,L]
+  # Other WordPress leftovers (core PHP files, feeds, tag/page archives, readme,
+  # Yoast/WP sitemaps) also answer 410. The site has no PHP pages named wp-*.
+  RewriteRule ^(?:wp-[a-z-]+\.php|xmlrpc\.php|readme\.html|license\.txt|wp-sitemap[^/]*\.xml|sitemap_index\.xml|(?:post|page|category|author|post_tag)-sitemap\d*\.xml|(?:comments/)?feed|tag(?:/.*)?|page/\d+)/?$ - [G,L]
+  # Old WordPress post/page/category links on the home page (?p=12, ?page_id=5 …)
+  RewriteCond %{QUERY_STRING} (?:^|&)(?:p|page_id|cat|attachment_id)=\d+
+  RewriteRule ^$ - [G,L]
 
   # ── Clean-URL routing for the static export ──
   # Next.js writes each page as a sibling "<route>.html" file (e.g.

@@ -438,7 +438,7 @@ export default function EcommerceSeoServicesPage() {
               <Check>Affordable ecommerce SEO services for Indian stores</Check>
             </ul>
             <p className="mt-8 text-[14px] text-white/60">
-              Ivoniz LLP, {ADDRESS.streetAddress}, {ADDRESS.addressLocality}, {ADDRESS.addressRegion}
+              Ivoniz LLP, {ADDRESS.streetAddress}, {ADDRESS.addressLocality}, {ADDRESS.addressRegion} {ADDRESS.postalCode}, India
             </p>
           </article>
           <article id="uae-gcc" className="p-6 sm:p-10 flex flex-col scroll-mt-24" style={GLASS}>

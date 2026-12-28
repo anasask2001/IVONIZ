@@ -7,7 +7,7 @@ Recommendations only — none of this can be applied from the codebase. Everythi
 Google weighs consistency between your website and your GBP listing heavily. Use these exact strings, matching what's now in `src/lib/schema.js` and the site footer:
 
 - **Business name:** `Ivoniz LLP` (don't add keywords like "| Web Development Calicut" into the GBP name field — this violates Google's guidelines and risks suspension)
-- **Address:** `7th Floor, Phase 1, HiLITE Business Park, Kozhikode, Kerala 673001, India`
+- **Address:** `Puthoor, Payadimeethal, Puthoor, Palazhi, Kozhikode, Kerala 673019, India` (main office only; never add the HiLITE workspace to this field)
 - **Phone:** `+91 96457 60023` (primary) — list `+91 81138 47950` (sales) only as an additional phone number, not primary
 - **Website:** `https://ivoniz.com`
 
@@ -28,7 +28,7 @@ Your own docs (`docs/ivoniz-ai-assistant-knowledge-base.md`) note hours aren't c
 
 Google Business Profiles with photos get significantly more direction requests and website clicks than those without. Upload, in priority order:
 1. **Logo** (square, used as your profile photo)
-2. **Cover photo** — office exterior/interior at HiLITE Business Park (helps people recognize the building on arrival)
+2. **Cover photo** — exterior and interior of the main office in Palazhi (helps people recognize the building on arrival)
 3. **Team photos** — at least 3-5, builds trust for a service business
 4. **Work samples** — screenshots of shipped websites/apps (you can reuse assets from the `works` page)
 5. Re-upload/refresh photos every 1-3 months — GBP's algorithm favors profiles with recent photo activity.
@@ -63,7 +63,7 @@ List services as individual line items (GBP supports this natively, separate fro
 
 Use the full 750-character limit. Lead with the two things people actually search: location + service. e.g.:
 
-> Ivoniz LLP is a web development, mobile app development, and digital marketing company based in Kozhikode (Calicut), Kerala. We've delivered 1000+ websites and 100+ apps for clients across India, backed by a 4.9-star client rating. Services include custom website development, iOS/Android app development, SEO, Google Ads, social media marketing, and AI-powered business tools. Based at HiLITE Business Park — serving Kozhikode, Kochi, and businesses across Kerala and beyond.
+> Ivoniz LLP designs, builds and markets websites, online stores, mobile apps and custom software for businesses. Our team works from Kozhikode (Calicut) with clients across Kerala and the Gulf. We help with website development, e-commerce stores, mobile apps, UI/UX design, custom CRM, ERP and billing software, SEO, social media marketing and digital marketing. One team handles the design, the build and the marketing, so you do not have to coordinate several suppliers. Before work starts, we ask about your business and send a fixed written quote. You can see live client websites on our site and judge the work yourself. Send us a message or call to talk about your project. Design. Build. Market.
 
 ## 10. Website link UTM tracking
 

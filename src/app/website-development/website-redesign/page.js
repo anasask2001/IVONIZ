@@ -34,7 +34,7 @@ const page = {
     <>
       Your website looks dated, loads slowly on phones, or simply doesn&apos;t bring enquiries any more. A redesign fixes
       that, but done carelessly it can also wipe out the Google traffic you already have. We redesign websites for
-      businesses in Kerala and the UAE with both in mind, from our team at HiLITE Business Park, Kozhikode.
+      businesses in Kerala and the UAE with both in mind, from our team in Kozhikode.
     </>
   ),
   cta: "Get a Redesign Review",
@@ -109,7 +109,7 @@ const page = {
   form: {
     heading: "Send us your current website",
     text: "Share the address and what you don't like about it. We reply with a short review, what we'd change, and a fixed quote.",
-    aside: "Office: 7th Floor, HiLITE Business Park, Kozhikode. We work with UAE clients remotely, in Gulf time.",
+    aside: "Offices: main office in Palazhi and a workspace at HiLITE Business Park, both in Kozhikode. We work with UAE clients remotely, in Gulf time.",
     props: {
       idPrefix: "redesign",
       subject: "website redesign",

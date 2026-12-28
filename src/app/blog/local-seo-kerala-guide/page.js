@@ -40,7 +40,7 @@ export default function Page() {
       faqs={FAQS}
       related={[
         { label: "Local SEO services", href: "/digital-marketing/seo-services/local-seo-services", note: "Profile, listings, reviews and local pages, handled for you." },
-        { label: "Website development in Calicut", href: "/website-development/best-website-development-company-in-calicut", note: "Our team at HiLITE Business Park, Kozhikode." },
+        { label: "Website development in Calicut", href: "/website-development/best-website-development-company-in-calicut", note: "Our own team in Kozhikode." },
       ]}
       sources={[["Google Business Profile Help: How to improve your local ranking", "https://support.google.com/business/answer/7091"]]}
       cta={{

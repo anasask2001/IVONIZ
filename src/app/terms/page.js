@@ -9,7 +9,7 @@ const PAGE_URL = "https://ivoniz.com/terms";
 const TITLE = "Terms of Service";
 const DESCRIPTION =
   "The terms for using ivoniz.com, the website of Ivoniz LLP, Kozhikode, Kerala: content, quotes, third-party links and liability.";
-const UPDATED = { iso: "2026-11-23", label: "23 November 2026" };
+const UPDATED = { iso: "2026-12-28", label: "28 December 2026" };
 
 export const metadata = {
   title: TITLE,
@@ -52,7 +52,8 @@ const sections = [
       <p>
         Any website, app, software or marketing work we do for you is governed by the proposal or agreement we
         both accept, including its scope, payment schedule, delivery dates and ownership terms. If that agreement
-        and these terms differ, the agreement applies.
+        and these terms differ, the agreement applies. Advance payments, cancellations and refunds are explained
+        in our <Link href="/refund-policy">Refund &amp; Cancellation Policy</Link>.
       </p>
     ),
   },

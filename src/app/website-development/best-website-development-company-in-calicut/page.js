@@ -26,7 +26,7 @@ import ProjectQuoteForm from "@/components/site/ProjectQuoteForm";
 const PAGE_URL = "https://ivoniz.com/website-development/best-website-development-company-in-calicut";
 const TITLE = "Web Design & Website Development Company in Calicut | Ivoniz LLP";
 const DESCRIPTION =
-  "Web design and development in Calicut from our team at HiLITE Business Park. Business, catalogue and ecommerce websites, with live client sites to check.";
+  "Web design and development in Calicut from our team in Palazhi, Kozhikode. Business, catalogue and ecommerce websites, with live client sites to check.";
 
 export const metadata = {
   title: { absolute: TITLE },
@@ -108,7 +108,7 @@ const CHECKLIST = [
   {
     t: "Meet the team in person",
     d: "For a first website, sitting down to go through the design is often faster than long email threads.",
-    us: "You can meet us at HiLITE Business Park, Kozhikode.",
+    us: "You can meet us in person in Kozhikode.",
   },
 ];
 
@@ -123,7 +123,7 @@ const PROCESS = [
 const FAQS = [
   {
     q: "Where is your office in Calicut?",
-    a: "Ivoniz LLP, 7th Floor, Phase 1, HiLITE Business Park, Kozhikode, Kerala 673014. Message us on WhatsApp or call +91 96457 60023 before visiting, so the right person is free to meet you.",
+    a: "Our registered office, which is also our main office, is at Puthoor, Payadimeethal, Puthoor, Palazhi, Kozhikode, Kerala 673019, and we also work from our additional workspace at 7th Floor, Phase 1, HiLITE Business Park, Kozhikode, Kerala 673014. Message us on WhatsApp or call +91 96457 60023 before visiting, so the right person is free to meet you.",
   },
   {
     q: "How much does a website cost in Calicut?",
@@ -216,7 +216,7 @@ export default function CalicutWebsiteDevelopmentPage() {
 
           <div className="mt-10 grid lg:grid-cols-[1fr_auto] gap-8 lg:gap-16 items-end">
             <p className="text-white/60 text-[16px] sm:text-[18px] leading-relaxed max-w-[680px]">
-              We design and build websites from our office at HiLITE Business Park, Kozhikode. Calicut businesses can
+              We design and build websites from our main office in Palazhi, Kozhikode. Calicut businesses can
               meet us in person, see live websites we&apos;ve built for other Kerala businesses, and get a written quote
               before committing to anything.
             </p>
@@ -238,7 +238,7 @@ export default function CalicutWebsiteDevelopmentPage() {
               [`${KERALA.length} Kerala client sites`, "Live, linked below"],
               [`${CALICUT.length} in Calicut city`, CALICUT.map((c) => c.title.replace(/ LLP$/, "")).join(", ")],
               ["Next.js, WordPress, Shopify", "Chosen per project"],
-              ["HiLITE Business Park", "7th Floor, Phase 1"],
+              ["Main office in Palazhi", "Workspace at HiLITE Business Park"],
             ].map(([a, b]) => (
               <li key={a} className="px-5 py-6 text-center" style={GLASS}>
                 <p className="text-[15px] sm:text-[16px] font-semibold text-white">{a}</p>
@@ -406,7 +406,8 @@ export default function CalicutWebsiteDevelopmentPage() {
             </p>
             <div className="mt-8 p-6 text-[14.5px] text-white/65 leading-relaxed" style={GLASS}>
               <p className="text-white font-medium">Prefer to visit?</p>
-              <p className="mt-2">Ivoniz LLP, 7th Floor, Phase 1, HiLITE Business Park, Kozhikode, Kerala 673014</p>
+              <p className="mt-2">Ivoniz LLP, Registered Office: Puthoor, Payadimeethal, Puthoor, Palazhi, Kozhikode, Kerala 673019</p>
+              <p className="mt-1">Additional Workspace: 7th Floor, Phase 1, HiLITE Business Park, Kozhikode, Kerala 673014</p>
               <p className="mt-3">
                 <a href="tel:+919645760023" className={LINK}>+91 96457 60023</a>
                 <span className="mx-2 text-white/30" aria-hidden="true">·</span>

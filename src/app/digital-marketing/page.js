@@ -202,7 +202,7 @@ export default function DigitalMarketingPage() {
               </a>
             </li>
             <li className="flex items-center gap-2"><FaCheck aria-hidden="true" className="text-white/55" /> Monthly reports on leads and cost per lead</li>
-            <li className="flex items-center gap-2"><FaMapMarkerAlt aria-hidden="true" className="text-white/55" /> Team at HiLITE Business Park, Kozhikode</li>
+            <li className="flex items-center gap-2"><FaMapMarkerAlt aria-hidden="true" className="text-white/55" /> Main office in Palazhi, Kozhikode</li>
           </ul>
         </div>
       </section>
@@ -388,7 +388,7 @@ export default function DigitalMarketingPage() {
             {[
               "Leads, not vanity metrics: we report enquiries and cost per lead",
               "Marketing and development in one team: we fix your website and landing pages ourselves, with no waiting on another agency",
-              "Local team in Calicut: meet us at HiLITE Business Park, Kozhikode",
+              "Local team in Calicut: main office in Palazhi and a workspace at HiLITE Business Park",
               "Malayalam and English content for Kerala audiences",
             ].map((t, i) => (
               <li key={t} className="flex items-baseline gap-6 border-b border-white/10 py-6">

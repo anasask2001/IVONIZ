@@ -264,7 +264,7 @@ export default function AndroidAppDevelopmentPage() {
           <ul className="mt-10 flex flex-wrap gap-x-8 gap-y-3 text-[13.5px] text-white/60">
             <li className="flex items-center gap-2"><FaCheck aria-hidden="true" className="text-white/55" /> Test builds on your own phone every sprint</li>
             <li className="flex items-center gap-2"><FaCheck aria-hidden="true" className="text-white/55" /> Google Play publishing handled for you</li>
-            <li className="flex items-center gap-2"><FaMapMarkerAlt aria-hidden="true" className="text-white/55" /> Office at HiLITE Business Park, Kozhikode</li>
+            <li className="flex items-center gap-2"><FaMapMarkerAlt aria-hidden="true" className="text-white/55" /> Main office in Palazhi, Kozhikode</li>
           </ul>
         </div>
       </section>
@@ -487,7 +487,7 @@ export default function AndroidAppDevelopmentPage() {
             <Label>Kerala</Label>
             <h2 className="text-white" style={h2Style}>Android app development company in Kerala</h2>
             <p className="mt-6 text-[15.5px] leading-relaxed text-white/65">
-              Our Android developers work from HiLITE Business Park, Kozhikode (Calicut), and build apps for businesses
+              Our Android developers work from our main office in Palazhi and a workspace at HiLITE Business Park, Kozhikode (Calicut), and build apps for businesses
               across Kerala, including Kochi, Kollam, Thrissur and Malappuram. Meet us in person for planning, or work
               fully online. Malayalam-language apps are available on request. See the{" "}
               <Link href="/clients" className={LINK}>Kerala businesses we work with</Link>.

@@ -209,7 +209,7 @@ export default function OnPageSeoServicesPage() {
           <ul className="mt-10 sm:mt-12 flex flex-wrap gap-x-8 gap-y-3 text-[13.5px] text-white/60">
             <li className="flex items-center gap-2"><FaPenNib aria-hidden="true" className="text-white/55" /> Content written for your approval</li>
             <li className="flex items-center gap-2"><FaTools aria-hidden="true" className="text-white/55" /> Changes published by our developers</li>
-            <li className="flex items-center gap-2"><FaMapMarkerAlt aria-hidden="true" className="text-white/55" /> Team at HiLITE Business Park, Kozhikode</li>
+            <li className="flex items-center gap-2"><FaMapMarkerAlt aria-hidden="true" className="text-white/55" /> Main office in Palazhi, Kozhikode</li>
           </ul>
         </div>
       </section>

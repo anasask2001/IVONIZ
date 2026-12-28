@@ -432,7 +432,7 @@ export default function BillingSoftwarePage() {
             <Label>Kerala</Label>
             <h2 className="text-white" style={h2Style}>Billing software in Kozhikode, Kochi and across Kerala</h2>
             <p className="mt-6 text-[15.5px] leading-relaxed text-white/65">
-              Our team works from HiLITE Business Park, Kozhikode (Calicut), and supports shops and businesses across
+              Our team works from our main office in Palazhi and a workspace at HiLITE Business Park, Kozhikode (Calicut), and supports shops and businesses across
               Kerala, including Kochi, Malappuram, Thrissur, Kannur and Wayanad, with on-site installation where possible
               and remote support everywhere. Looking for billing software in Kozhikode or billing software in Kochi?
               Visit us, or we&apos;ll come to your shop. Want more walk-ins too? Our <Link href="/digital-marketing/seo-services/local-seo-services" className={LINK}>local SEO services</Link> help shops get found on Google Maps.

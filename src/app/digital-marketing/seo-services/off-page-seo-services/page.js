@@ -395,7 +395,7 @@ export default function OffPageSeoServicesPage() {
               <Check>Regional news and association mentions</Check>
             </ul>
             <p className="mt-8 text-[14px] text-white/60">
-              Ivoniz LLP, {ADDRESS.streetAddress}, {ADDRESS.addressLocality}, {ADDRESS.addressRegion}
+              Ivoniz LLP, {ADDRESS.streetAddress}, {ADDRESS.addressLocality}, {ADDRESS.addressRegion} {ADDRESS.postalCode}, India
             </p>
           </article>
           <article id="uae-gcc" className="p-6 sm:p-10 flex flex-col scroll-mt-24" style={GLASS}>
@@ -518,7 +518,7 @@ export default function OffPageSeoServicesPage() {
             <p className="mt-6 text-[14px] text-white/60">
               Or <Link href="/contact" className="text-white/80 hover:text-white underline underline-offset-4 decoration-white/20">get a quote</Link> directly. Need a full-site check too? See our{" "}
               <Link href="/digital-marketing/seo-services/seo-audit-services" className="text-white/80 hover:text-white underline underline-offset-4 decoration-white/20">SEO audit services</Link>.
-              Ivoniz · HiLITE Business Park, Kozhikode · serving India, UAE and GCC.
+              Ivoniz LLP · Palazhi, Kozhikode · serving India, UAE and GCC.
             </p>
           </div>
           <BacklinkGapForm />

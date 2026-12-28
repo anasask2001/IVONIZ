@@ -245,7 +245,7 @@ export default function WordPressWebsiteDevelopmentPage() {
 
           {/* Trust strip — verifiable facts only */}
           <ul className="mt-10 flex flex-wrap gap-x-8 gap-y-3 text-[13.5px] text-white/55">
-            <li className="flex items-center gap-2"><FaMapMarkerAlt aria-hidden="true" className="text-white/55" /> Office at HiLITE Business Park, Kozhikode</li>
+            <li className="flex items-center gap-2"><FaMapMarkerAlt aria-hidden="true" className="text-white/55" /> Main office in Palazhi, Kozhikode</li>
             <li className="flex items-center gap-2"><FaCheck aria-hidden="true" className="text-white/55" /> <Link href="/clients" className="hover:text-white underline underline-offset-4 decoration-white/20">Live client websites in India, UAE, Saudi Arabia and Qatar</Link></li>
             <li className="flex items-center gap-2"><FaCheck aria-hidden="true" className="text-white/55" /> Fixed quotes, one point of contact</li>
           </ul>
@@ -456,7 +456,7 @@ export default function WordPressWebsiteDevelopmentPage() {
               WordPress developers in Kerala
             </h2>
             <p className="mt-6 text-[15.5px] leading-relaxed text-white/65">
-              Our WordPress developers work from HiLITE Business Park, Kozhikode (Calicut), and build websites for
+              Our WordPress developers work from our main office in Palazhi and a workspace at HiLITE Business Park, Kozhikode (Calicut), and build websites for
               businesses across Kerala, including Kochi, Malappuram and Thrissur. Meet us at the office or work fully
               online.
             </p>

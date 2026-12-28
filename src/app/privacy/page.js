@@ -1,6 +1,7 @@
+import Link from "next/link";
 import LegalPage from "@/components/site/LegalPage";
 
-/* Describes only what the site really does: GTM + GA4, Meta Pixel, a Google
+/* Describes only what the site really does: GA4 (gtag.js), Meta Pixel, a Google
    Maps embed, a contact form that opens the visitor's email app (mailto),
    WhatsApp links, and a chat assistant that runs in the browser and sends
    nothing to a server. Update this page if any of that changes. */
@@ -9,7 +10,7 @@ const PAGE_URL = "https://ivoniz.com/privacy";
 const TITLE = "Privacy Policy";
 const DESCRIPTION =
   "How Ivoniz LLP collects and uses information on ivoniz.com: enquiries, analytics and advertising cookies, and your choices.";
-const UPDATED = { iso: "2026-11-23", label: "23 November 2026" };
+const UPDATED = { iso: "2026-12-28", label: "28 December 2026" };
 
 export const metadata = {
   title: TITLE,
@@ -31,7 +32,7 @@ const sections = [
     h: "Who we are",
     body: (
       <p>
-        This website is run by Ivoniz LLP, 7th Floor, Phase 1, HiLITE Business Park, Kozhikode, Kerala 673014,
+        This website is run by Ivoniz LLP, whose registered office is at Puthoor, Payadimeethal, Puthoor, Palazhi, Kozhikode, Kerala 673019,
         India. For any privacy question, email <a href="mailto:info@ivoniz.com">info@ivoniz.com</a> or call{" "}
         <a href="tel:+919645760023">+91 96457 60023</a>.
       </p>
@@ -44,8 +45,11 @@ const sections = [
         <p>We only receive personal details when you choose to contact us:</p>
         <ul>
           <li>
-            <strong>Contact form.</strong> Submitting the form opens your own email app with your message addressed
-            to info@ivoniz.com. Nothing is stored on this website; we receive it only if you send the email.
+            <strong>Contact form and enquiry pop-up.</strong> When you send one, the details you enter (such as name,
+            phone, email, location, service and message) and the page you sent it from are emailed to
+            info@ivoniz.com. The website does not keep a database of enquiries. To stop spam, the form is checked
+            with Google reCAPTCHA, and a coded (hashed) version of your IP address is kept briefly on our server to
+            limit repeat sending. If the form cannot send, it opens WhatsApp or your email app instead.
           </li>
           <li>
             <strong>WhatsApp, phone and email.</strong> If you message or call us, we receive your number or
@@ -71,7 +75,7 @@ const sections = [
         <p>To understand how the site is used and to measure our advertising, we use:</p>
         <ul>
           <li>
-            <strong>Google Analytics 4 and Google Tag Manager</strong>, which record pages visited, device and
+            <strong>Google Analytics 4</strong>, loaded with the Google tag (gtag.js), which records pages visited, device and
             browser type, approximate location and actions such as button clicks.
           </li>
           <li>
@@ -89,7 +93,8 @@ const sections = [
           </li>
         </ul>
         <p>
-          These services set cookies or similar identifiers and process the data under their own policies:{" "}
+          Our <Link href="/cookie-policy">Cookie Policy</Link> lists these cookies and the small items the site
+          keeps in your browser. These services process the data under their own policies:{" "}
           <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google</a> and{" "}
           <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta</a>.
         </p>
@@ -144,7 +149,9 @@ const sections = [
     h: "Changes to this policy",
     body: (
       <p>
-        If we change how we handle information, we will update this page and the date at the top.
+        If we change how we handle information, we will update this page and the date at the top. Our{" "}
+        <Link href="/data-protection">Data Protection Policy</Link> explains how we protect personal data and
+        how to use your rights.
       </p>
     ),
   },

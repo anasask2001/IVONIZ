@@ -192,7 +192,7 @@ export default function SeoServicesPage() {
                 Ivoniz is an SEO company in Calicut (Kozhikode), Kerala, that helps businesses get found on Google, Google
                 Maps and AI search, and turns that visibility into calls, WhatsApp enquiries and sales. As an SEO agency
                 in Kerala we handle the full job: technical fixes on your website, local SEO, content, links and monthly
-                reporting on leads, not just rankings. Our team works from HiLITE Business Park, Kozhikode, and serves
+                reporting on leads, not just rankings. Our team works from our main office in Palazhi and a workspace at HiLITE Business Park, Kozhikode, and serves
                 businesses across Kerala and India.
               </p>
               <p className="mt-6 inline-flex flex-wrap items-baseline gap-x-3 gap-y-1 rounded-full border border-white/15 px-5 py-2.5">
@@ -214,7 +214,7 @@ export default function SeoServicesPage() {
               </a>
             </li>
             <li className="flex items-center gap-2"><FaCheck aria-hidden="true" className="text-white/55" /> Technical fixes by our own developers</li>
-            <li className="flex items-center gap-2"><FaMapMarkerAlt aria-hidden="true" className="text-white/55" /> Real office at HiLITE Business Park, Kozhikode</li>
+            <li className="flex items-center gap-2"><FaMapMarkerAlt aria-hidden="true" className="text-white/55" /> Main office in Palazhi, Kozhikode</li>
           </ul>
         </div>
       </section>
@@ -426,7 +426,7 @@ export default function SeoServicesPage() {
             {[
               "Developers in-house: technical SEO issues get fixed, not just reported",
               "Lead-focused reporting: calls and enquiries, not just rankings",
-              "Real Calicut office: meet us at HiLITE Business Park, Kozhikode",
+              "Based in Calicut: main office in Palazhi and a workspace at HiLITE Business Park",
               "Ethical SEO only: no spam links or shortcuts that risk penalties",
               "AI search ready: content built for Google AI Overviews and ChatGPT",
             ].map((t, i) => (

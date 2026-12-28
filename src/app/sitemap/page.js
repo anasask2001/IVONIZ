@@ -135,10 +135,15 @@ const SECTIONS = [
   { title: "Contact", href: "/contact", links: [] },
   {
     title: "Legal",
-    href: "/privacy",
+    href: "/company-information",
     links: [
+      ["Company Information", "/company-information"],
       ["Privacy Policy", "/privacy"],
       ["Terms of Service", "/terms"],
+      ["Cookie Policy", "/cookie-policy"],
+      ["Data Protection Policy", "/data-protection"],
+      ["Refund & Cancellation Policy", "/refund-policy"],
+      ["Disclaimer", "/disclaimer"],
     ],
   },
 ];

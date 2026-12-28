@@ -27,7 +27,7 @@ import AppQuoteForm from "@/components/app/AppQuoteForm";
    ════════════════════════════════════════════════════════════════ */
 
 const PAGE_URL = "https://ivoniz.com/mobile-app-development";
-const TITLE = "Mobile App Development Company in Kerala, India & UAE | Ivoniz LLP";
+const TITLE = "Mobile App Development Company in Kerala, India | Ivoniz LLP";
 const DESCRIPTION =
   "Mobile app development company in Kerala building Android, iOS and Flutter apps for businesses in India and the GCC. See typical app costs and get an estimate.";
 
@@ -231,7 +231,7 @@ export default function MobileAppDevelopmentPage() {
 
           {/* Trust strip — verifiable promises only (no unconfirmed app counts) */}
           <ul className="mt-10 sm:mt-12 flex flex-wrap gap-x-8 gap-y-3 text-[13.5px] text-white/60">
-            <li className="flex items-center gap-2"><FaMapMarkerAlt aria-hidden="true" className="text-white/55" /> Office at HiLITE Business Park, Kozhikode</li>
+            <li className="flex items-center gap-2"><FaMapMarkerAlt aria-hidden="true" className="text-white/55" /> Main office in Palazhi, Kozhikode</li>
             <li className="flex items-center gap-2"><FaCheck aria-hidden="true" className="text-white/55" /> See your app as a clickable prototype before development</li>
             <li className="flex items-center gap-2"><FaCheck aria-hidden="true" className="text-white/55" /> You own the source code, store accounts and data</li>
           </ul>
@@ -487,7 +487,7 @@ export default function MobileAppDevelopmentPage() {
             <Label>Kerala</Label>
             <h2 className="text-white" style={h2Style}>App development company in Kerala</h2>
             <p className="mt-6 text-[15.5px] leading-relaxed text-white/65">
-              Our app developers work from HiLITE Business Park, Kozhikode (Calicut). If you&apos;re in Kerala, you can
+              Our app developers work from our main office in Palazhi and a workspace at HiLITE Business Park, Kozhikode (Calicut). If you&apos;re in Kerala, you can
               sit with us to plan the app screen by screen, then review test builds on your phone as they&apos;re
               ready. Kerala projects are quoted in INR using the cost ranges above.
             </p>

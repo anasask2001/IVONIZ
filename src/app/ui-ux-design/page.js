@@ -21,7 +21,7 @@ const page = {
   title: "UI/UX Design Company in Kerala | Ivoniz LLP",
   ogTitle: "UI/UX Design for Websites and Apps",
   description:
-    "UI/UX design for websites, apps and dashboards: wireframes, Figma designs and clickable prototypes, by a Kozhikode team that also builds what it designs. Kerala and the Gulf.",
+    "UI/UX design for websites, apps and dashboards: wireframes, Figma designs and clickable prototypes from a Kozhikode team that also builds.",
   schemaName: "UI/UX Design for Websites and Apps",
   serviceType: "UI/UX design",
   areaServed: [{ "@type": "State", name: "Kerala" }, { "@type": "Country", name: "India" }, { "@type": "Country", name: "United Arab Emirates" }],
@@ -32,7 +32,7 @@ const page = {
   intro: (
     <>
       We design the screens people use: websites, mobile apps and dashboards, from user flows and wireframes to finished
-      designs and clickable prototypes in Figma. Our team at HiLITE Business Park, Kozhikode, also builds what it
+      designs and clickable prototypes in Figma. Our team in Kozhikode also builds what it
       designs, so the design you approve is the one that ships.
     </>
   ),
@@ -93,7 +93,7 @@ const page = {
   form: {
     heading: "Tell us what you want designed",
     text: "A website, an app, a dashboard or a redesign. Share what you have so far, even a sketch, and we'll reply with questions and a written quote.",
-    aside: "Office: 7th Floor, HiLITE Business Park, Kozhikode. We work with Gulf clients remotely, in Gulf time.",
+    aside: "Offices: main office in Palazhi and a workspace at HiLITE Business Park, both in Kozhikode. We work with Gulf clients remotely, in Gulf time.",
     props: {
       idPrefix: "uiux",
       subject: "UI/UX design project",
