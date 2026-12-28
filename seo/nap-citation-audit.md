@@ -34,10 +34,10 @@ Rules:
 |---|---|---|---|
 | 1 | LinkedIn company page | Name "Ivoniz Pvt Ltd", URL linkedin.com/company/ivoniz-pvt-ltd. The site links to /company/ivoniz-llp, which is 404 | Edit page: name "Ivoniz LLP", public URL "ivoniz-llp", address = Palazhi. Then the site link works as is |
 | 2 | Facebook page (facebook.com/ivonizllp) | Name "Ivoniz Technology LLP"; address "7th floor, Phase 1, HiLITE Business Park, Calicut, 673001"; phone "096457 60023"; LinkedIn link to ivoniz-pvt-ltd | Name "Ivoniz LLP"; address = Palazhi; phone +91 96457 60023; LinkedIn link to the new URL |
-| 3 | Instagram @ivoniz.llp | Name OK; bio address "7th floor, Phase 1, HiLITE Business Park, Calicut" | Change the address line to "Palazhi, Kozhikode" or the full Palazhi address |
+| 3 | Instagram @ivoniz.llp | Name OK; bio address "7th floor, Phase 1, HiLITE Business Park, Calicut" | No longer the main account. Fix the bio address to Palazhi and add "Official account: @ivoniz.official", or archive it |
 | 4 | Google Business Profile | Address correct; "Located in: HiLITE Business Park"; owner replies signed "IVONIZ Pvt Ltd" (at least 3) | Remove "Located in"; edit replies to "Ivoniz LLP"; check the "women-owned" attribute is true |
 | 5 | IndiaOnline (indiaonline.in, Kozhikode software list) | "Ivoniz Pvt Ltd", Palayam, HiLITE address with "Ivoniz Technologies…" | Claim the listing and correct it, or ask IndiaOnline to update it to the NAP above |
-| 6 | Instagram @ivoniz.media, @ivoniz.official | Not checked | Use the same name, address and website |
+| 6 | Instagram @ivoniz.official (main account, 28 Dec 2026) | Name "Ivoniz LLP \| Web & App Development Company"; 5,067 followers | This is the Instagram to link everywhere: website, Google Business Profile, Facebook, LinkedIn and every directory. Bio: Palazhi address, ivoniz.com, +91 96457 60023. @ivoniz.media: point its bio to @ivoniz.official |
 
 ## Order of work
 

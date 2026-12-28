@@ -4,6 +4,7 @@ import { FaWhatsapp, FaGoogle, FaInstagram } from "react-icons/fa";
 import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import ClientsWall from "@/components/clients/ClientsWall";
+import DeviceShots from "@/components/clients/DeviceShots";
 import { PillLink } from "@/components/comparison/Interactive";
 import { PAD, OPEN_SANS, waLink, Label, Heading, Grid } from "@/components/site/SiteUI";
 import { CLIENTS, INDUSTRY_GROUPS } from "@/lib/clients";
@@ -36,6 +37,9 @@ const FEATURED = {
   showcase: "/clients/rivaura-hospital-instagram-showcase.webp",
   work: ["Hospital website", "Instagram content and design"],
 };
+
+/* Other clients with a video review on their case-study page (clients.js). */
+const MORE_REVIEWS = CLIENTS.filter((c) => c.review && c.slug !== "rivaura-hospital");
 
 const WA_MSG ="Hi Ivoniz, I saw your clients page and would like to discuss a project for my business.";
 
@@ -129,10 +133,11 @@ export default function ClientsPage() {
                 <video
                   className="block w-full rounded-[20px] bg-black"
                   style={{ aspectRatio: "9/16" }}
-                  src={`${FEATURED.video}#t=0.5`}
+                  src={FEATURED.video}
+                  poster="/video/clients-review/rivaura-hospital-client-review-poster.webp"
                   controls
                   playsInline
-                  preload="metadata"
+                  preload="none"
                   aria-label={`Video review from ${FEATURED.name}, ${FEATURED.org}`}
                 />
               </div>
@@ -169,6 +174,55 @@ export default function ClientsPage() {
           </div>
         </div>
       </section>
+
+      {/* ── MORE CLIENT REVIEWS ── */}
+      {MORE_REVIEWS.length > 0 && (
+        <section className={`relative py-12 sm:py-20 ${PAD}`} style={{ background: "#0a0a0a" }} aria-labelledby="more-reviews-heading">
+          <div className="mx-auto max-w-[1400px]">
+            <Label>Client Reviews</Label>
+            <Heading className="mb-8 sm:mb-12"><span id="more-reviews-heading">More from our clients</span></Heading>
+            <ul className="flex flex-col gap-14 sm:gap-20">
+              {MORE_REVIEWS.map((c) => (
+                <li key={c.slug} className="grid md:grid-cols-[minmax(0,320px)_1fr] gap-6 lg:gap-10 items-start">
+                  <figure className="m-0">
+                    <div className="mx-auto md:mx-0 w-full max-w-[320px] rounded-[28px] border border-white/15 bg-white/4 p-2.5">
+                      <video
+                        className="block w-full rounded-[20px] bg-black"
+                        style={{ aspectRatio: "9/16" }}
+                        src={c.review.video}
+                        poster={c.review.poster}
+                        controls
+                        playsInline
+                        preload="none"
+                        aria-label={`Video review from ${[c.review.name, c.review.role, c.review.org].filter(Boolean).join(", ")}`}
+                      />
+                    </div>
+                    <figcaption className="mt-5 text-center md:text-left">
+                      {c.review.name && <span className="block text-white text-[16px]">{c.review.name}</span>}
+                      <span className={c.review.name ? "block text-[13px] text-white/55" : "block text-white text-[16px]"}>{[c.review.role, c.review.org].filter(Boolean).join(", ")}</span>
+                    </figcaption>
+                  </figure>
+                  <div className="flex flex-col gap-6 md:pt-4">
+                    <div>
+                      <p className="text-[11px] font-bold tracking-[0.2em] uppercase text-white/45">{[c.category, c.location].filter(Boolean).join(" · ")}</p>
+                      <h3 className="mt-2 text-white" style={{ fontFamily: OPEN_SANS, fontWeight: 300, fontSize: "clamp(24px,2.4vw,32px)", letterSpacing: "-0.02em" }}>{c.title}</h3>
+                      <p className="mt-3 text-white/65 text-[16px] leading-relaxed max-w-[640px]">
+                        We designed and built the {c.title} website.{c.review.name && <> In the video, {c.review.name}{c.review.role ? `, ${c.review.role.toLowerCase()} of ${c.review.org},` : ","} talks about working with Ivoniz.</>}
+                      </p>
+                    </div>
+                    <div className="flex flex-wrap gap-3">
+                      <PillLink href={`/works/${c.slug}`} solid label="Read the case study" location="client_reviews" />
+                      <PillLink href={c.url} external label="Visit website" location="client_reviews" event="outbound_click" />
+                      {c.instagram && <PillLink href={c.instagram.url} external label={c.instagram.handle} location="client_reviews" event="outbound_click" icon={<FaInstagram aria-hidden="true" />} />}
+                    </div>
+                    {c.devices && <DeviceShots devices={c.devices} title={c.title} />}
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       {/* ── CLIENT WALL ── */}
       <section className={`relative py-12 sm:py-24 ${PAD} bg-black`} aria-labelledby="clients-heading">

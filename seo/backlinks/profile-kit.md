@@ -12,6 +12,7 @@ Fields marked **[YOU]** need a real fact only you know (don't guess, don't round
 |---|---|
 | Company name | Ivoniz LLP |
 | Website | https://ivoniz.com/ |
+| Instagram | https://www.instagram.com/ivoniz.official/ (@ivoniz.official, the only Instagram to list) |
 | Address | Puthoor, Payadimeethal, Puthoor, Palazhi, Kozhikode, Kerala 673019, India (registered and main office; same as the Google Business Profile. Never use the HiLITE workspace address in a listing) |
 | Phone | +91 96457 60023 |
 | Email | info@ivoniz.com |

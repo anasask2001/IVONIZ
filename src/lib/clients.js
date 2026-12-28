@@ -6,7 +6,11 @@
    slug → case-study page /works/<slug>. about: what the business does (from
    the client's own site); tech: platform detected on the live site (null if
    unknown); services: what Ivoniz delivered. Optional extras per project:
-   review { name, video }, showcase { image, alt, instagram, handle }.
+   review { name?, role?, org, video, poster, duration (ISO 8601), uploadDate, quote? },
+   showcase { image, alt, instagram, handle },
+   devices { laptop, tablet, mobile: { src, w, h } }, instagram { url, handle },
+   caseStudy { intro, features: [{ title, text }] } — only features seen on
+   the live site.
    ════════════════════════════════════════════════════════════════ */
 
 export const CLIENTS = [
@@ -50,7 +54,7 @@ export const CLIENTS = [
     url: "https://www.rivaurahospital.com/",
     gradient: "linear-gradient(135deg, #0e7490 0%, #083344 100%)",
     image: "/Portfolios/RIVAURA_HOSPITAL.webp",
-    review: { name: "Dr. Affan A Akbar", org: "Rivaura Multispeciality Hospital", video: "/video/clients-review/ivoniz-client-review-rivaurahospital-Dr-Sanjeev-Thomas.mp4" },
+    review: { name: "Dr. Affan A Akbar", org: "Rivaura Multispeciality Hospital", video: "/video/clients-review/ivoniz-client-review-rivaurahospital-Dr-Sanjeev-Thomas.mp4", poster: "/video/clients-review/rivaura-hospital-client-review-poster.webp", duration: "PT25S", uploadDate: "2026-11-23" },
     showcase: { image: "/clients/rivaura-hospital-instagram-showcase.webp", alt: "Rivaura Hospital Instagram profile and posts designed by Ivoniz, shown on a phone", instagram: "https://www.instagram.com/rivaura.hospital/", handle: "@rivaura.hospital" },
     type: "semi-dynamic",
   },
@@ -66,6 +70,26 @@ export const CLIENTS = [
     url: "https://www.edugems.in/",
     gradient: "linear-gradient(135deg, #9333ea 0%, #3b0764 100%)",
     image: "/Portfolios/EDUGEMS.webp",
+    /* Speaker confirmed by the owner, 28 Dec 2026. */
+    review: { name: "Kalamandalam Aswathi Prakash", role: "Co-founder", org: "EduGems", video: "/video/clients-review/edugems/ivoniz-client-review-edugems.mp4", poster: "/video/clients-review/edugems/edugems-client-review-poster.webp", duration: "PT1M31S", uploadDate: "2026-12-28" },
+    instagram: { url: "https://www.instagram.com/edugems.ai/", handle: "@edugems.ai" },
+    /* Screenshots of the live site on each screen size (owner-supplied PNGs, saved as WebP). */
+    devices: {
+      laptop: { src: "/video/clients-review/edugems/edugems-laptopview.webp", w: 1878, h: 863 },
+      tablet: { src: "/video/clients-review/edugems/edugems-tabletview.webp", w: 665, h: 413 },
+      mobile: { src: "/video/clients-review/edugems/edugems-mobileview.webp", w: 332, h: 723 },
+    },
+    caseStudy: {
+      intro: "EduGems, part of Classical Gems Academy of Arts, teaches art and music to children and adults. The website is built around one step: every course starts with a free trial class, so each page leads visitors to book one, call or send a WhatsApp message.",
+      features: [
+        { title: "Course finder", text: "Visitors filter courses by who they are for (children or adults) and by art or music, then book a free trial from the course they pick." },
+        { title: "Free-trial booking", text: "A dedicated booking page, with a Book Free Trial button in the site header." },
+        { title: "Brochure download", text: "The academy brochure downloads as a PDF from the header and the home page." },
+        { title: "Call and WhatsApp", text: "Two click-to-call numbers and a WhatsApp chat button, so parents can ask questions straight away." },
+        { title: "Parent and student reviews", text: "Reviews from parents and students are shown on the home page next to the academy's Google rating." },
+        { title: "Gallery and directions", text: "A gallery of student work and classes, and a contact page with Google Maps directions to the academy." },
+      ],
+    },
     type: "semi-dynamic",
   },
   {

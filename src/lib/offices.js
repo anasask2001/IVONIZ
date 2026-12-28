@@ -24,6 +24,8 @@ export const MAIN_OFFICE = {
   // The Google Business Profile listing: opens the verified place with its Directions button.
   maps: "https://maps.app.goo.gl/q6C1CnZSwnbcX2R47",
   geo: { latitude: 11.2480232, longitude: 75.8515881 },
+  // Confirmed by the owner on 28 Dec 2026. Keep the same as the Google Business Profile.
+  hours: { label: "Monday to Friday, 9:30 AM to 6:00 PM", days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "09:30", closes: "18:00" },
 };
 
 export const WORKSPACE = {

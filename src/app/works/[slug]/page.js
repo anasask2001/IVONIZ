@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { PillLink } from "@/components/comparison/Interactive";
 import { PAD, OPEN_SANS, GLASS, waLink, Label, Heading, HeroTitle, Grid, PetalSketch } from "@/components/site/SiteUI";
+import DeviceShots from "@/components/clients/DeviceShots";
 import { CLIENTS, TYPE_LABEL, clientBySlug, domainOf } from "@/lib/clients";
 import { WEBSITE_ID, ORG_ID } from "@/lib/schema";
 
@@ -14,7 +15,8 @@ import { WEBSITE_ID, ORG_ID } from "@/lib/schema";
    /works/[slug] — one case-study page per portfolio project, generated
    from src/lib/clients.js. Only verifiable facts: client, industry,
    location, live URL, platform detected on the live site, build type,
-   services, plus a review / showcase where one exists. No invented results.
+   services, plus a review / showcase / feature list where one exists.
+   No invented results.
    ════════════════════════════════════════════════════════════════ */
 
 export const dynamicParams = false;
@@ -24,6 +26,9 @@ export function generateStaticParams() {
 }
 
 const BASE = "https://ivoniz.com";
+
+/* "Name, Role, Org" for a review, skipping missing parts. */
+const who = (r) => [r.name, r.role && r.name ? `${r.role.toLowerCase()} of ${r.org}` : r.role ? `${r.role}, ${r.org}` : r.org].filter(Boolean).join(", ");
 
 /* The Ivoniz service page closest to each project. */
 function relatedService(c) {
@@ -101,7 +106,21 @@ export default async function ProjectPage({ params }) {
         publisher: { "@id": ORG_ID },
         breadcrumb: { "@id": `${url}#breadcrumb` },
         primaryImageOfPage: `${BASE}${c.image}`,
+        ...(c.review?.poster ? { video: { "@id": `${url}#review-video` } } : {}),
       },
+      ...(c.review?.poster
+        ? [{
+            "@type": "VideoObject",
+            "@id": `${url}#review-video`,
+            name: `${c.title} client review for Ivoniz LLP`,
+            description: `${who(c.review)}${c.review.name ? "," : ""} talks about working with Ivoniz LLP on the ${c.title} website.`,
+            thumbnailUrl: `${BASE}${c.review.poster}`,
+            contentUrl: `${BASE}${c.review.video}`,
+            uploadDate: c.review.uploadDate,
+            duration: c.review.duration,
+            publisher: { "@id": ORG_ID },
+          }]
+        : []),
       {
         "@type": "WebSite",
         "@id": `${url}#project`,
@@ -114,6 +133,7 @@ export default async function ProjectPage({ params }) {
           name: c.title,
           url: c.url,
           description: c.about,
+          ...(c.instagram ? { sameAs: [c.instagram.url] } : {}),
           ...(c.location ? { address: { "@type": "PostalAddress", addressLocality: c.location } } : {}),
         },
       },
@@ -223,6 +243,26 @@ export default async function ProjectPage({ params }) {
         </div>
       </section>
 
+      {/* ── HOW THE WEBSITE WORKS (case-study detail, where available) ── */}
+      {c.caseStudy && (
+        <section className={`relative py-12 sm:py-24 ${PAD}`} style={{ background: "#060606" }} aria-labelledby="features-heading">
+          <div className="mx-auto max-w-[1400px]">
+            <Label>Case Study</Label>
+            <Heading><span id="features-heading">How the {c.title} website works</span></Heading>
+            <p className="mt-6 max-w-[860px] text-[16px] sm:text-[17px] text-white/70 leading-relaxed">{c.caseStudy.intro}</p>
+            <ul className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {c.caseStudy.features.map((f, i) => (
+                <li key={f.title} className="p-6 sm:p-7" style={GLASS}>
+                  <span className="block text-[12px] text-white/45 tabular-nums">{String(i + 1).padStart(2, "0")}</span>
+                  <h3 className="mt-3 text-white text-[18px] sm:text-[19px]" style={{ fontFamily: OPEN_SANS, fontWeight: 400, letterSpacing: "-0.01em" }}>{f.title}</h3>
+                  <p className="mt-2 text-[15px] text-white/65 leading-relaxed">{f.text}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
       {/* ── CLIENT REVIEW + SHOWCASE (where available) ── */}
       {(c.review || c.showcase) && (
         <section className={`relative py-12 sm:py-24 ${PAD} bg-black`} aria-labelledby="review-heading">
@@ -237,18 +277,38 @@ export default async function ProjectPage({ params }) {
                     <video
                       className="block w-full rounded-[20px] bg-black"
                       style={{ aspectRatio: "9/16" }}
-                      src={`${c.review.video}#t=0.5`}
+                      src={c.review.poster ? c.review.video : `${c.review.video}#t=0.5`}
+                      poster={c.review.poster}
                       controls
                       playsInline
-                      preload="metadata"
-                      aria-label={`Video review from ${c.review.name}, ${c.review.org}`}
+                      preload={c.review.poster ? "none" : "metadata"}
+                      aria-label={`Video review from ${who(c.review)}`}
                     />
                   </div>
                   <figcaption className="mt-5 text-center md:text-left">
-                    <span className="block text-white text-[16px]">{c.review.name}</span>
-                    <span className="block text-[13px] text-white/55">{c.review.org}</span>
+                    {c.review.name && <span className="block text-white text-[16px]">{c.review.name}</span>}
+                    <span className={c.review.name ? "block text-[13px] text-white/55" : "block text-white text-[16px]"}>{[c.review.role, c.review.org].filter(Boolean).join(", ")}</span>
                   </figcaption>
                 </figure>
+              )}
+              {c.review && !c.showcase && (
+                <div className="flex flex-col gap-6 md:pt-4">
+                  {c.review.quote && (
+                    <blockquote className="m-0 text-white text-[20px] sm:text-[24px] leading-snug" style={{ fontFamily: OPEN_SANS, fontWeight: 300, letterSpacing: "-0.01em" }}>
+                      &ldquo;{c.review.quote}&rdquo;
+                    </blockquote>
+                  )}
+                  <p className="text-white/65 text-[16px] sm:text-[17px] leading-relaxed max-w-[620px]">
+                    We designed and built the {c.title} website. In this video, {c.review.name ? `${who(c.review)},` : `the team at ${c.title}`} talks about
+                    working with Ivoniz.
+                  </p>
+                  <div className="flex flex-wrap gap-3">
+                    <PillLink href={c.url} external solid label="Visit live website" location="project_review" event="outbound_click" />
+                    {c.instagram && <PillLink href={c.instagram.url} external label={c.instagram.handle} location="project_review" event="outbound_click" icon={<FaInstagram aria-hidden="true" />} />}
+                    <PillLink href="/clients" label="More client reviews" location="project_review" />
+                  </div>
+                  {c.devices && <div className="mt-4 sm:mt-6"><DeviceShots devices={c.devices} title={c.title} /></div>}
+                </div>
               )}
               {c.showcase && (
                 <div className="flex flex-col gap-5">

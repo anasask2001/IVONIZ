@@ -4,7 +4,7 @@ import { FaArrowRight, FaInstagram, FaFacebook, FaLinkedin } from "react-icons/f
 import { OFFICES, REGISTRATION } from "@/lib/offices";
 
 const SOCIAL = [
-  { label: "Instagram", href: "https://www.instagram.com/ivoniz.llp/", Icon: FaInstagram },
+  { label: "Instagram", href: "https://www.instagram.com/ivoniz.official/", Icon: FaInstagram },
   { label: "Facebook",  href: "https://www.facebook.com/profile.php?id=61579264607681", Icon: FaFacebook },
   { label: "LinkedIn",  href: "https://www.linkedin.com/company/ivoniz-llp/", Icon: FaLinkedin },
 ];

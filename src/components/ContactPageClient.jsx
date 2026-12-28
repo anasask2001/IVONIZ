@@ -9,7 +9,7 @@ import { track, waLink } from "@/components/comparison/Interactive";
 import { getRecaptchaToken, recaptchaEnabled } from "@/lib/recaptcha";
 import { OFFICES, PHONE, EMAIL } from "@/lib/offices";
 
-// Company brochure 2026 (public/pdf). Set to false to switch the download off while a new version is prepared.
+// Company brochure (public/pdf/Ivoniz-LLP-Brochure.pdf, updated 28 Dec 2026). Set to false to switch the download off while a new version is prepared.
 const BROCHURE_AVAILABLE = true;
 
 const FIELD_BASE =
@@ -150,7 +150,7 @@ export default function ContactPageClient() {
             <a
               style={rise(0.22)}
               {...(BROCHURE_AVAILABLE
-                ? { href: "/pdf/Ivoniz_Brochure_2026.pdf", download: "Ivoniz-LLP-Brochure-2026.pdf", onClick: () => track("brochure_download", { location: "contact_page" }) }
+                ? { href: "/pdf/Ivoniz-LLP-Brochure.pdf", download: "Ivoniz-LLP-Brochure.pdf", onClick: () => track("brochure_download", { location: "contact_page" }) }
                 : { "aria-disabled": true, role: "link", title: "Updated brochure coming soon" })}
               className={`hero-rise group mt-6 flex items-center gap-4 bg-white/3 border border-white/10 rounded-xl p-3 max-w-sm transition-colors ${
                 BROCHURE_AVAILABLE ? "hover:border-white/25 hover:bg-white/5" : "cursor-default"
@@ -345,6 +345,7 @@ export default function ContactPageClient() {
                 <ul className="mt-5 space-y-1 text-[14px] text-white/70">
                   <li>Phone: <a href={PHONE.tel} className="text-white hover:underline underline-offset-4">{PHONE.display}</a></li>
                   <li>Email: <a href={`mailto:${EMAIL}`} className="text-white hover:underline underline-offset-4">{EMAIL}</a></li>
+                  {o.hours && <li>Hours: {o.hours.label}</li>}
                 </ul>
                 <a
                   href={o.maps}

@@ -111,7 +111,7 @@ const CANNED_REPLIES = [
   },
   {
     match: /\b(business hours|working hours|open now|work on weekends)\b/,
-    reply: `I don't have exact hours on hand — the fastest way to check is WhatsApp at ${MAIN_PHONE}.`,
+    reply: `Our Palazhi office is open Monday to Friday, 9:30 AM to 6:00 PM, and closed on Saturday and Sunday. Please message us on WhatsApp at ${MAIN_PHONE} before you visit.`,
   },
   {
     match: /\b(hiring|job opening|career|apply for a job|internship)\b/,

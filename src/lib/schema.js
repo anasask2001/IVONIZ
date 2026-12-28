@@ -74,7 +74,12 @@ export const organizationSchema = {
   },
   // Registered office (also the main office): the same address and pin as the Google Business Profile, because Google matches the website to
   // the profile with them. The HiLITE workspace is not on the profile, so it is not listed here (src/lib/offices.js).
-  // TODO: add openingHoursSpecification once the profile's hours are confirmed.
+  openingHoursSpecification: {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: MAIN_OFFICE.hours.days,
+    opens: MAIN_OFFICE.hours.opens,
+    closes: MAIN_OFFICE.hours.closes,
+  },
   address: {
     "@type": "PostalAddress",
     streetAddress: MAIN_OFFICE.street,
@@ -100,8 +105,8 @@ export const organizationSchema = {
   hasMap: "https://maps.app.goo.gl/q6C1CnZSwnbcX2R47",
   sameAs: [
     "https://maps.app.goo.gl/q6C1CnZSwnbcX2R47",
-    "https://www.instagram.com/ivoniz.llp/",
-    "https://www.instagram.com/ivoniz.media/",
+    // Main Instagram account (owner's choice, 28 Dec 2026). @ivoniz.llp and
+    // @ivoniz.media are left out so every profile points to one account.
     "https://www.instagram.com/ivoniz.official/",
     "https://www.facebook.com/profile.php?id=61579264607681",
     "https://www.linkedin.com/company/ivoniz-llp/",
