@@ -243,7 +243,7 @@ export default function ShopifyUaePage() {
             <Heading>Tell us about your store</Heading>
             <p className="mt-6 text-[16px] text-white/60 leading-relaxed">
               What you sell, roughly how many products, and whether you&apos;re starting fresh or moving from another
-              platform. We reply with questions and a fixed quote in AED.
+              platform. We reply with questions and a written quote in AED.
             </p>
             <p className="mt-6 text-[15px] text-white/55">
               Store already live? See <Link href="/digital-marketing/seo-services/ecommerce-seo-services" className={LINK}>ecommerce SEO</Link>.

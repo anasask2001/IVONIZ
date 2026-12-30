@@ -85,8 +85,8 @@ export const metadata = {
   other: {
     "geo.region": "IN-KL",
     "geo.placename": "Kozhikode (Calicut), Kerala",
-    "geo.position": "11.247798588931074;75.83147697481216",
-    ICBM: "11.247798588931074, 75.83147697481216",
+    "geo.position": "11.2480232;75.8515881",
+    ICBM: "11.2480232, 75.8515881",
   },
 };
 

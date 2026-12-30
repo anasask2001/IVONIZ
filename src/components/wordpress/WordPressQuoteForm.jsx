@@ -141,7 +141,7 @@ export default function WordPressQuoteForm() {
           </button>
         </div>
         <p className="mt-4 text-[13px] text-white/55">
-          Your details go straight to our team on WhatsApp or email. We reply with a fixed quote and timeline.
+          Your details go straight to our team on WhatsApp or email. We reply with a written quote and timeline.
         </p>
       </div>
     </form>

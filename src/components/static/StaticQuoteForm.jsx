@@ -103,7 +103,7 @@ export default function StaticQuoteForm() {
             <FaEnvelope aria-hidden="true" /> Send by email
           </button>
         </div>
-        <p className="mt-4 text-[13px] text-white/55">We reply on WhatsApp with a fixed price and delivery date.</p>
+        <p className="mt-4 text-[13px] text-white/55">We reply on WhatsApp with a quote and delivery date.</p>
       </div>
     </form>
   );

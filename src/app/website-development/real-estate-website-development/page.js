@@ -107,7 +107,7 @@ const page = {
   },
   form: {
     heading: "Tell us about your property business",
-    text: "Brokerage, developer or commercial property? Roughly how many listings, and do you need Arabic? We reply with questions and a fixed quote in AED.",
+    text: "Brokerage, developer or commercial property? Roughly how many listings, and do you need Arabic? We reply with questions and a written quote in AED.",
     aside: "Our team is in Kozhikode, Kerala. We have no office in Dubai; calls and WhatsApp in Gulf time.",
     props: {
       idPrefix: "re",
@@ -131,7 +131,7 @@ const page = {
     { q: "Do you design commercial real estate websites?", a: "Yes. Commercial property sites list offices, retail and warehouse space by size, location and fit-out, with enquiry forms that capture what a tenant or investor needs." },
     { q: "Can listings come from our existing system?", a: "If your listing or CRM system offers a feed or API, we can connect it so listings update automatically. Otherwise your team manages listings from the website's admin." },
     { q: "Have you built real estate websites before?", a: "Not yet for a real estate client; this page shows our Gulf work for trading, consulting and ecommerce businesses instead. We'll walk you through how we'd approach your project before you commit." },
-    { q: "How much does a real estate website cost in Dubai?", a: `As typical UAE market ranges, a project microsite or small brokerage site costs about ${WP_DUBAI_RANGE}, and a brokerage site with listing search starts around ${low(PORTAL_PACKAGES[0].aed)}. We send a fixed quote after understanding your listings and integrations.` },
+    { q: "How much does a real estate website cost in Dubai?", a: `As typical UAE market ranges, a project microsite or small brokerage site costs about ${WP_DUBAI_RANGE}, and a brokerage site with listing search starts around ${low(PORTAL_PACKAGES[0].aed)}. We send a written quote after understanding your listings and integrations.` },
     { q: "Do you have an office in Dubai?", a: "No. Our team is in Kozhikode, Kerala, India, and works with UAE property businesses remotely, in Gulf time." },
   ],
   relatedSlugs: ["trustworthy-website-uae", "whatsapp-business-uae", "how-to-make-a-website-that-gets-enquiries"],

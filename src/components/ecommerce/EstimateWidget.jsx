@@ -80,7 +80,7 @@ export default function EstimateWidget() {
           </p>
           <p className="mt-2 text-[13px] text-white/50">
             {upper ? "A large catalogue or extra integrations usually puts you at the upper end. " : ""}
-            Market range, not a quote. We&apos;ll send a fixed price after a short call.
+            Market range, not a quote. We&apos;ll send a quote after a short call.
           </p>
         </div>
         <a

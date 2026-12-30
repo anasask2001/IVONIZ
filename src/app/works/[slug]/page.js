@@ -335,7 +335,7 @@ export default async function ProjectPage({ params }) {
             </h2>
             <p className="mt-3 text-[15.5px] text-white/65 leading-relaxed">
               See our <Link href={service.href} className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-white">{service.label}</Link> services,
-              or tell us about your project and we&apos;ll send a fixed quote.
+              or tell us about your project and we&apos;ll send a written quote.
             </p>
           </div>
           <div className="flex flex-col sm:flex-row gap-3">

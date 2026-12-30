@@ -100,7 +100,7 @@ const PHASES = [
 
 const PROCESS = [
   { title: "On-site requirement study", text: "We visit your office, shop floor or warehouse and map every workflow." },
-  { title: "Module plan and quote", text: "Phased plan, user roles, reports and a fixed price." },
+  { title: "Module plan and quote", text: "Phased plan, user roles, reports and a quote." },
   { title: "Prototype", text: "Clickable screens approved by your team." },
   { title: "Phased development", text: "Priority modules first, with a test system for your staff." },
   { title: "Data migration", text: "Import masters and opening stock from Excel, Tally or old software." },
@@ -532,7 +532,7 @@ export default function ErpSoftwareDevelopmentPage() {
             </h2>
             <p className="mt-7 text-white/60 text-[16px] sm:text-[17px] leading-relaxed">
               We&apos;ll visit your business (Kerala) or meet online, map your workflows and send a phased ERP plan with
-              a fixed estimate.
+              a written estimate.
             </p>
             <div className="mt-8 flex flex-col sm:flex-row lg:flex-col xl:flex-row gap-3">
               <PillLink href={waLink(WA.talk)} external event="whatsapp_click" label="WhatsApp" location="closing" icon={<FaWhatsapp aria-hidden="true" />} />

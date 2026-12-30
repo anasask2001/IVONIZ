@@ -32,7 +32,7 @@ const PAGE_URL = "https://ivoniz.com/digital-marketing/seo-services/seo-audit-se
 const SEO = "/digital-marketing/seo-services";
 const TITLE = "SEO Audit Services in Kerala & Dubai | Ivoniz LLP";
 const DESCRIPTION =
-  "Professional SEO audit services in Calicut, Kerala and Dubai. A manual website audit with a prioritised fix plan and a fixed price. Get a free mini-audit.";
+  "Professional SEO audit services in Calicut, Kerala and Dubai. A manual website audit with a prioritised fix plan and a clear quote. Get a free mini-audit.";
 
 export const metadata = {
   title: { absolute: TITLE },
@@ -116,7 +116,7 @@ const WHO = [
 
 const FAQS = [
   { q: "What is included in an SEO audit?", a: "Our SEO audit covers technical SEO, on-page SEO, content, backlinks, local SEO, competitors, keyword opportunities and AI search visibility, with a prioritised action plan." },
-  { q: "How much does an SEO audit cost?", a: "The cost depends on the size of your website and the depth of the audit. Ivoniz offers fixed-price audits in rupees for India and in AED for UAE and GCC businesses, plus a free mini-audit to start." },
+  { q: "How much does an SEO audit cost?", a: "The cost depends on the size of your website and the depth of the audit. Ivoniz quotes audits in rupees for India and in AED for UAE and GCC businesses, plus a free mini-audit to start." },
   { q: "How long does an SEO audit take?", a: "A standard audit takes about 5 to 10 working days, depending on the size of the website. Large ecommerce websites can take longer." },
   { q: "Are SEO audits worth it?", a: "Yes. An audit shows exactly what is holding your website back, so you spend your SEO budget on the fixes that matter most instead of guessing." },
   { q: "Do you also fix the issues you find?", a: "Yes. Our developers and SEO team can fix the issues for you, or you can hand the report to your own team." },
@@ -229,7 +229,7 @@ export default function SeoAuditServicesPage() {
                 impact, so you know exactly what to fix first.
               </p>
               <p className="mt-6 inline-flex flex-wrap items-baseline gap-x-3 gap-y-1 rounded-full border border-white/15 px-5 py-2.5">
-                <span className="text-[14px] text-white/75">Free mini-audit · fixed-price full audits in ₹ and AED · no retainer required</span>
+                <span className="text-[14px] text-white/75">Free mini-audit · full audits quoted in ₹ and AED · no retainer required</span>
               </p>
             </div>
             <div className="order-first lg:order-none flex flex-col sm:flex-row lg:flex-col gap-3">
@@ -391,13 +391,13 @@ export default function SeoAuditServicesPage() {
               We audit websites for businesses in Dubai, Abu Dhabi, Sharjah, Saudi Arabia, Qatar and the wider GCC. That
               includes UAE search terms, local listings, multi-country targeting and, where needed, a{" "}
               <Link href={`${SEO}/technical-seo-services`} className={LINK}>technical SEO audit</Link> for large or
-              multilingual sites. You get an affordable, fixed-price audit in AED, with no retainer required, delivered by
+              multilingual sites. You get an affordable audit, quoted in AED, with no retainer required, delivered by
               our team in Calicut. We work with Gulf clients remotely from our office in Kozhikode, with calls in Gulf time; we have no office in the UAE. For SEO focused on the UAE, see <Link href="/digital-marketing/seo-services/seo-services-dubai" className="underline underline-offset-4">SEO services for Dubai businesses</Link>.
             </p>
             <ul className="mt-6 grid gap-3 text-[15px] text-white/80 flex-1">
               <Check>UAE and GCC search terms and listings</Check>
               <Check>Multi-country and multilingual targeting</Check>
-              <Check>Fixed AED price, no retainer</Check>
+              <Check>Clear AED price, no retainer</Check>
             </ul>
             <div className="mt-8">
               <PillLink href={waLink(WA.uae)} external event="whatsapp_click" label="Get an AED quote" location="uae_block" icon={<FaWhatsapp aria-hidden="true" />} />
@@ -437,8 +437,8 @@ export default function SeoAuditServicesPage() {
           <Label>Pricing</Label>
           <Heading className="max-w-[760px]">SEO audit pricing</Heading>
           <p className="mt-5 max-w-[760px] text-white/60 text-[16px] leading-relaxed">
-            SEO audit cost depends on the size of your website and the depth of the audit. Every audit is a one-time,
-            fixed price, in rupees for India and in AED for the UAE and GCC.
+            SEO audit cost depends on the size of your website and the depth of the audit. Every audit is a one-time
+            fee, quoted in rupees for India and in AED for the UAE and GCC.
           </p>
           <div className="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
             {SEO_AUDIT_TIERS.map((t) => (
@@ -466,7 +466,7 @@ export default function SeoAuditServicesPage() {
             ))}
           </div>
           <p className="mt-4 text-[13px] text-white/55 leading-relaxed">
-            All prices are one-time and fixed.
+            All prices are one-time fees.
             {AUDIT_FEE_CREDIT ? " If you hire us to fix the issues, the audit fee is adjusted against the work." : " If you'd like us to fix the issues, we quote that separately after the walkthrough."}
           </p>
         </div>

@@ -102,7 +102,7 @@ export default function ErpQuoteForm() {
             <FaEnvelope aria-hidden="true" /> Send by email
           </button>
         </div>
-        <p className="mt-4 text-[13px] text-white/55">We visit you in Kerala or meet online, then send a phased ERP plan with a fixed estimate.</p>
+        <p className="mt-4 text-[13px] text-white/55">We visit you in Kerala or meet online, then send a phased ERP plan with a written estimate.</p>
       </div>
     </form>
   );

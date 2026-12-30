@@ -26,7 +26,7 @@ const page = {
   title: "Web Development Company for UAE Businesses | Ivoniz LLP",
   ogTitle: "Web Development Services for UAE Businesses",
   description:
-    "Web development services for UAE companies in Sharjah, Ajman, Ras Al Khaimah and every emirate: websites, stores and portals with a fixed quote in AED.",
+    "Web development services for UAE companies in Sharjah, Ajman, Ras Al Khaimah and every emirate: websites, stores and portals with a written quote in AED.",
   schemaName: "Web Development Services for UAE Businesses",
   serviceType: "Web development",
   areaServed: [{ "@type": "Country", name: "United Arab Emirates" }, { "@type": "City", name: "Sharjah" }, { "@type": "City", name: "Ajman" }, { "@type": "City", name: "Ras Al Khaimah" }],
@@ -41,7 +41,7 @@ const page = {
     <>
       Plenty of UAE companies trade from Sharjah, Ajman or a free zone and sell well beyond it. Their website should say
       exactly where they work. We build websites, online stores and portals for UAE businesses from our office in
-      Kozhikode, Kerala. We don&apos;t have a UAE office. You get a fixed quote in AED and live UAE sites to check first.
+      Kozhikode, Kerala. We don&apos;t have a UAE office. You get a written quote in AED and live UAE sites to check first.
     </>
   ),
   cta: "Get a Quote in AED",
@@ -134,7 +134,7 @@ const page = {
   form: {
     label: "Quote in AED",
     heading: "Tell us what you need",
-    text: "Where you're based, which emirates you serve and what the site should do. We reply with questions, then a fixed quote in AED.",
+    text: "Where you're based, which emirates you serve and what the site should do. We reply with questions, then a written quote in AED.",
     aside: "Team in Kozhikode, Kerala. No office in the UAE.",
     props: {
       idPrefix: "uae",
@@ -159,13 +159,13 @@ const page = {
   faqHeading: "Web development in the UAE: questions",
   faqs: [
     { q: "Are you a web development company based in the UAE?", a: "No. We're a web development company in Kozhikode, Kerala, India, with no UAE office. We work with UAE companies by video call and WhatsApp in Gulf time, and you can open the live UAE sites we've built on this page." },
-    { q: "How much does website development cost in the UAE?", a: `By our estimate of the market, a business website costs ${WP_DUBAI_RANGE}, a starter online store ${WOO_PACKAGES[0].aed} and a basic portal ${PORTAL_PACKAGES[0].aed}. We send a fixed AED quote once we know your pages and features.` },
+    { q: "How much does website development cost in the UAE?", a: `By our estimate of the market, a business website costs ${WP_DUBAI_RANGE}, a starter online store ${WOO_PACKAGES[0].aed} and a basic portal ${PORTAL_PACKAGES[0].aed}. We send a written AED quote once we know your pages and features.` },
     { q: "Do you do web design for companies in Sharjah and Ajman?", a: "Yes, remotely. One of our clients, Sky Pure Water, supplies customers in Dubai, Sharjah and Ajman, and its website is linked on this page." },
     { q: "Can you build a website for a free zone company?", a: "Yes. The website work is the same. We show the trade name and licence details your company holds, and you confirm that the activities and areas described match your licence before launch." },
     { q: "Is responsive design included?", a: "Yes, on every site. Pages are designed for phones first and tested on real devices before launch." },
-    { q: "Why choose a company in Kerala over one in the UAE?", a: "Choose a local agency if you need regular meetings in person. Choose us if you're comfortable working by call and WhatsApp and want to deal directly with the people building the site, with a fixed written scope." },
+    { q: "Why choose a company in Kerala over one in the UAE?", a: "Choose a local agency if you need regular meetings in person. Choose us if you're comfortable working by call and WhatsApp and want to deal directly with the people building the site, with a written scope." },
   ],
-  relatedSlugs: ["website-development-cost-dubai-uae", "trustworthy-website-uae", "whatsapp-business-uae"],
+  relatedSlugs: ["best-web-development-company-uae", "website-development-uae-rules", "website-development-cost-dubai-uae", "dubai-company-website-checklist", "trustworthy-website-uae", "whatsapp-business-uae"],
 };
 
 export const metadata = landingMetadata(page);

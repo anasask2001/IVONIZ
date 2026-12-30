@@ -86,7 +86,7 @@ const PROCESS = [
 
 const FAQS = [
   { q: "Do you have an office in Dubai?", a: "No. Our team is in Kozhikode, Kerala, India, and we work with UAE businesses remotely, with calls and WhatsApp in Gulf time." },
-  { q: "How much does an ecommerce website cost in Dubai?", a: `As typical UAE market ranges, a starter WooCommerce store costs ${STORE_TYPES[0].aed}, an advanced store ${STORE_TYPES[1].aed}, and a custom platform ${STORE_TYPES[2].aed}. We send a fixed quote in AED after we see your product list and features.` },
+  { q: "How much does an ecommerce website cost in Dubai?", a: `As typical UAE market ranges, a starter WooCommerce store costs ${STORE_TYPES[0].aed}, an advanced store ${STORE_TYPES[1].aed}, and a custom platform ${STORE_TYPES[2].aed}. We send a written quote in AED after we see your product list and features.` },
   { q: "Which ecommerce platform is best in the UAE?", a: "There isn't one best platform. Shopify is quick to launch and needs no hosting; WooCommerce gives more control and lower monthly fees; a custom build suits unusual features or large catalogues. The right one depends on your products, team and budget." },
   { q: "Which payment gateway should a UAE online store use?", a: "It depends on your trade licence, your products and the fees you're offered. Common options for UAE stores include Telr, Network International, PayTabs, Checkout.com, Stripe, and Tabby or Tamara for pay-later. Each provider approves merchants itself, so apply early." },
   { q: "Have you built an online store in the Gulf?", a: `Yes. We built ${STORE?.title}, a Shopify store in Qatar for gaming consoles, accessories and digital vouchers. The live store is linked on this page.` },
@@ -291,7 +291,7 @@ export default function EcommerceDubaiPage() {
             <Heading>Tell us what you sell</Heading>
             <p className="mt-6 text-[16px] text-white/60 leading-relaxed">
               Roughly how many products, where you deliver, and whether you need Arabic. We reply with questions, a
-              platform recommendation and a fixed quote in AED.
+              platform recommendation and a written quote in AED.
             </p>
             <p className="mt-6 text-[15px] text-white/55">
               Already have a store? We also do <Link href="/digital-marketing/seo-services/ecommerce-seo-services" className={LINK}>ecommerce SEO</Link>.

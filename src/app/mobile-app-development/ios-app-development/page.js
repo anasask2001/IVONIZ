@@ -90,7 +90,7 @@ const WHY_NATIVE = [
 
 /* TODO before launch: confirm engagement models and add rates. */
 const ENGAGEMENTS = [
-  { model: "Fixed-price project", best: "A defined iPhone or iPad app" },
+  { model: "Project-based quote", best: "A defined iPhone or iPad app" },
   { model: "Dedicated iOS developer (monthly)", best: "Ongoing product development" },
   { model: "Team extension", best: "Agencies and startups needing Swift capacity" },
 ];
@@ -129,7 +129,7 @@ const FAQS = [
   { q: "Will you publish my app on the App Store?", a: "Yes. We prepare the listing, screenshots and privacy details, follow Apple's review guidelines and handle submission and approval." },
   { q: "Do I need an Apple Developer account?", a: "Yes. The app is published under your own Apple Developer account so you own it; we help you set it up." },
   { q: "Can you build iPad and Apple Watch apps too?", a: "Yes. We build iPad-optimised apps and can add Apple Watch apps and home-screen widgets." },
-  { q: "Can I hire a dedicated iOS developer?", a: "Yes. You can hire Ivoniz iOS developers for a fixed project, monthly, or as an extension of your team." },
+  { q: "Can I hire a dedicated iOS developer?", a: "Yes. You can hire Ivoniz iOS developers for a single project, monthly, or as an extension of your team." },
   { q: "Can you build an Arabic iPhone app?", a: "Yes. We build bilingual English and Arabic iOS apps with full right-to-left support for UAE and GCC users." },
 ];
 
@@ -406,7 +406,8 @@ export default function IosAppDevelopmentPage() {
             <Label>App Store</Label>
             <Heading>App Store launch, handled</Heading>
             <p className="mt-6 text-[15.5px] text-white/60 leading-relaxed">
-              Getting through Apple&apos;s review is where many first apps stall. We publish under your own Apple
+              Getting through{" "}
+              <a href="https://developer.apple.com/app-store/review/guidelines/" target="_blank" rel="noopener noreferrer" className={LINK}>Apple&apos;s App Review Guidelines</a> is where many first apps stall. We publish under your own Apple
               Developer account and prepare everything Apple checks:
             </p>
             <dl className="mt-6 border-t border-white/10">

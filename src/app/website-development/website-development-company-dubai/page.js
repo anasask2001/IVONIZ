@@ -26,16 +26,16 @@ import { WP_DUBAI_RANGE, CATALOGUE_PACKAGES, STORE_TYPES, PORTAL_PACKAGES } from
    ════════════════════════════════════════════════════════════════ */
 
 const PAGE_URL = "https://ivoniz.com/website-development/website-development-company-dubai";
-const TITLE = "Web Design & Web Development Agency for Dubai | Ivoniz LLP";
+const TITLE = "Web Development Company for Dubai Businesses | Ivoniz LLP";
 const DESCRIPTION =
-  "Web design and development agency for Dubai businesses: English and Arabic sites, online stores and SEO built in. Team in Kerala, quoted in AED.";
+  "Web development company for Dubai businesses: web design, English and Arabic websites, online stores and SEO built in. Quotes in AED, team in Kerala.";
 
 export const metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: PAGE_URL },
-  openGraph: { siteName: "Ivoniz LLP", title: "Web Design & Web Development Agency for Dubai Businesses", description: DESCRIPTION, url: PAGE_URL, type: "website", images: [{ url: "/ivoniz-og-image.webp", width: 1734, height: 907, alt: "Website development for Dubai and UAE businesses by Ivoniz" }] },
-  twitter: { card: "summary_large_image", title: "Web Design & Web Development Agency for Dubai Businesses", description: DESCRIPTION, images: ["/ivoniz-og-image.webp"] },
+  openGraph: { siteName: "Ivoniz LLP", title: "Web Development Company for Dubai Businesses", description: DESCRIPTION, url: PAGE_URL, type: "website", images: [{ url: "/ivoniz-og-image.webp", width: 1734, height: 907, alt: "Website development for Dubai and UAE businesses by Ivoniz" }] },
+  twitter: { card: "summary_large_image", title: "Web Development Company for Dubai Businesses", description: DESCRIPTION, images: ["/ivoniz-og-image.webp"] },
   robots: { index: true, follow: true },
 };
 
@@ -46,10 +46,11 @@ const GCC = CLIENTS.filter((c) => c.region === "gcc");
 const low = (r) => r.split("–")[0].trim();
 
 const BUILD = [
-  { t: "Business websites", d: "Services, about, team, locations and enquiry pages, with WhatsApp and call buttons that track every lead.", from: WP_DUBAI_RANGE, href: `${W}/wordpress-website-development` },
+  { t: "Business websites", d: "Services, about, team, locations and enquiry pages, with WhatsApp and call buttons that track every lead.", from: WP_DUBAI_RANGE, href: `${W}/wordpress-development-dubai` },
   { t: "Online stores", d: "AED pricing, card and wallet payments, delivery zones and VAT on invoices, on Shopify, WooCommerce or a custom build.", from: `from ${low(STORE_TYPES[0].aed)}`, href: `${E}/ecommerce-website-development-dubai` },
   { t: "Product catalogues", d: "For suppliers and showrooms: buyers browse, filter and send an enquiry, with no checkout to manage.", from: `from ${low(CATALOGUE_PACKAGES[0].aed)}`, href: `${W}/catalogue-website-development` },
   { t: "Portals and web apps", d: "Logins for customers, dealers or staff, with dashboards, approvals and integrations, often built in phases.", from: `from ${low(PORTAL_PACKAGES[0].aed)}`, href: `${W}/web-portal-development` },
+  { t: "Website redesign", d: "A faster, mobile-first rebuild of your current site, Arabic fixed properly, with every old URL redirected so you keep your Google visibility.", from: WP_DUBAI_RANGE, href: `${W}/website-redesign-dubai` },
 ];
 
 const UAE_NOTES = [
@@ -78,7 +79,7 @@ const CHOOSE = [
 const FAQS = [
   { q: "What does a web development agency do?", a: "A web development agency plans, designs, builds and maintains websites and web applications. A full-service agency covers UI/UX design, front-end and back-end development, ecommerce, integrations, SEO setup at launch and ongoing support, so you deal with one team rather than several." },
   { q: "Do you have an office in Dubai?", a: "No. Our team is in Kozhikode, Kerala, India. We work with UAE businesses remotely: video calls and WhatsApp in Gulf time, and a private link where you review the site as it's built." },
-  { q: "How much does a website development company in Dubai charge?", a: `It depends on the type. As a guide, a bilingual English and Arabic business website on WordPress typically costs ${WP_DUBAI_RANGE}, and an online store starts around ${low(STORE_TYPES[0].aed)}. These are typical market ranges; we send a fixed quote in AED once we know your pages and features.` },
+  { q: "How much does a website development company in Dubai charge?", a: `It depends on the type. As a guide, a bilingual English and Arabic business website on WordPress typically costs ${WP_DUBAI_RANGE}, and an online store starts around ${low(STORE_TYPES[0].aed)}. These are typical market ranges; we send a written quote in AED once we know your pages and features.` },
   { q: "Have you built websites for UAE businesses?", a: "Yes. This page lists the websites we've built for businesses in the UAE, Saudi Arabia and Qatar, with links to each live site so you can judge the work yourself." },
   { q: "Can you build an Arabic website?", a: "Yes, we build English and Arabic websites with right-to-left layouts, Arabic fonts and the language tags Google uses. The Arabic text itself should be written or checked by a native speaker, either your team or a translator you choose." },
   { q: "How long does a website take?", a: "A business website usually takes a few weeks from approved content; a bilingual site or an online store takes longer. We give you a timeline in the written scope, and the biggest factor is how quickly content and approvals come in." },
@@ -106,7 +107,7 @@ const schema = {
       "@type": "WebPage",
       "@id": `${PAGE_URL}#webpage`,
       url: PAGE_URL,
-      name: "Web Design & Web Development Agency for Dubai Businesses",
+      name: "Web Development Company for Dubai Businesses",
       description: DESCRIPTION,
       inLanguage: "en",
       isPartOf: { "@id": WEBSITE_ID },
@@ -141,12 +142,12 @@ export default function WebsiteDubaiPage() {
             <LanguageLink url={PAGE_URL} />
           </div>
           <div className="mt-8"><Label>Dubai · UAE · Remote team in Kerala</Label></div>
-          <HeroTitle outline="for Dubai Businesses">Web Design and Web Development Agency</HeroTitle>
+          <HeroTitle outline="for Dubai Businesses">Web Development Company</HeroTitle>
           <div className="mt-10 grid lg:grid-cols-[1fr_auto] gap-8 lg:gap-16 items-end">
             <p className="text-white/60 text-[16px] sm:text-[18px] leading-relaxed max-w-[720px]">
               We&apos;re a web development agency that designs and builds websites, online stores and web apps for UAE
               businesses, in English and Arabic. Our team is in Kozhikode, Kerala, and we don&apos;t have an office in
-              Dubai: projects run on video calls and WhatsApp in Gulf time, with a fixed quote in AED.
+              Dubai: projects run on video calls and WhatsApp in Gulf time, with a written quote in AED.
             </p>
             <div className="flex flex-col sm:flex-row lg:flex-col gap-3">
               <PillLink href="#quote" solid label="Get a Quote in AED" location="hero" />
@@ -166,7 +167,7 @@ export default function WebsiteDubaiPage() {
               Prices are typical UAE market ranges, as a guide. Each links to the full detail.
             </p>
           </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 border-t border-l border-white/10">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 border-t border-l border-white/10">
             {BUILD.map((s) => (
               <Link key={s.t} href={s.href} className="group border-r border-b border-white/10 p-6 sm:p-8 flex flex-col hover:bg-white/[0.03] transition-colors">
                 <h3 className="text-[20px] text-white leading-snug" style={{ fontFamily: OPEN_SANS, fontWeight: 400, letterSpacing: "-0.02em" }}>{s.t}</h3>
@@ -269,7 +270,9 @@ export default function WebsiteDubaiPage() {
             </table>
           </div>
           <p className="mt-6 text-[15px] text-black/60 leading-relaxed">
-            The agency that answers all six clearly is usually the right partner, whatever its place on a list. More detail:{" "}
+            The agency that answers all six clearly is usually the right partner, whatever its place on a list. Our guide to the{" "}
+            <Link href="/blog/best-website-development-company-dubai" className="text-black font-medium underline underline-offset-4 decoration-black/25 hover:decoration-black">best website development company in Dubai for your project</Link>{" "}
+            compares freelancers, studios, agencies and remote teams. More detail:{" "}
             <Link href="/blog/how-to-choose-web-design-company-dubai" className="text-black font-medium underline underline-offset-4 decoration-black/25 hover:decoration-black">12 checks before you sign</Link>.
           </p>
         </div>
@@ -305,7 +308,7 @@ export default function WebsiteDubaiPage() {
             <Heading>Tell us about your website</Heading>
             <p className="mt-6 text-[16px] text-white/60 leading-relaxed">
               The type of site, the languages and a site you like. We reply with questions, then a written scope and a
-              fixed quote in AED.
+              written quote in AED.
             </p>
             <div className="mt-8 p-5" style={GLASS}>
               <p className="text-[14.5px] text-white/70 leading-relaxed">
@@ -343,7 +346,7 @@ export default function WebsiteDubaiPage() {
         </div>
       </section>
 
-      <RelatedReading slugs={["trustworthy-website-uae","whatsapp-business-uae","how-to-choose-web-design-company-dubai"]} />
+      <RelatedReading slugs={["top-web-development-companies-dubai","web-development-company-dubai-reviews","website-design-dubai-process","website-development-cost-dubai-uae","dubai-company-website-checklist","web-development-company-dubai-contact"]} />
 
       <Footer />
       <StickyMobileCTA dark estimateLabel="Quote in AED" message="Hi Ivoniz, I need a website for my business in Dubai / UAE." />

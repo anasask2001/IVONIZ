@@ -64,7 +64,7 @@ const page = {
     ],
     footer: (
       <>
-        More detail: <Link href="/blog/signs-you-need-a-new-website" className={LINK_DARK}>signs you need a new website</Link>.
+        More detail: <Link href="/blog/signs-you-need-a-new-website" className={LINK_DARK}>signs you need a new website</Link>. Based in the UAE? See <Link href={`${W}/website-redesign-dubai`} className={LINK_DARK}>website redesign in Dubai</Link>.
       </>
     ),
   },
@@ -108,7 +108,7 @@ const page = {
   },
   form: {
     heading: "Send us your current website",
-    text: "Share the address and what you don't like about it. We reply with a short review, what we'd change, and a fixed quote.",
+    text: "Share the address and what you don't like about it. We reply with a short review, what we'd change, and a written quote.",
     aside: "Offices: main office in Palazhi and a workspace at HiLITE Business Park, both in Kozhikode. We work with UAE clients remotely, in Gulf time.",
     props: {
       idPrefix: "redesign",
@@ -130,11 +130,11 @@ const page = {
   faqHeading: "Website redesign: questions",
   faqs: [
     { q: "Will a redesign hurt my Google rankings?", a: "It can if URLs change without redirects or content is removed. We map every old URL to a new one, keep the content that ranks, and monitor Search Console after launch. No one can guarantee rankings, but these steps avoid the common losses." },
-    { q: "How much does a website redesign cost?", a: `As typical market ranges, a small business site costs ${WP_PACKAGES[0].inr} in Kerala and about ${WP_DUBAI_RANGE} in the UAE. Larger corporate sites cost more. We send a fixed quote after reviewing your current site.` },
+    { q: "How much does a website redesign cost?", a: `As typical market ranges, a small business site costs ${WP_PACKAGES[0].inr} in Kerala and about ${WP_DUBAI_RANGE} in the UAE. Larger corporate sites cost more. We send a written quote after reviewing your current site.` },
     { q: "How long does a redesign take?", a: `A small business site usually takes ${WP_PACKAGES[0].time}, and a corporate site ${WP_PACKAGES[1].time}, depending on how quickly content and feedback come in.` },
     { q: "Can you redesign a site another company built?", a: "Yes. Most redesigns we do are of sites built elsewhere. We'll need access to the domain, hosting and current admin, or at least the domain." },
     { q: "Should I redesign or rebuild from scratch?", a: "If the platform is sound, a redesign of design and content may be enough. If it's outdated, insecure or very slow, a rebuild is often cheaper over time. We'll tell you which after the review." },
-    { q: "Do you redesign websites for UAE businesses?", a: "Yes, remotely from Kerala, in English and Arabic, with calls in Gulf time. We don't have a UAE office." },
+    { q: "Do you redesign websites for UAE businesses?", a: "Yes, remotely from Kerala, in English and Arabic, with calls in Gulf time. We don't have a UAE office. See website redesign in Dubai for costs in AED and what a Dubai redesign should fix." },
   ],
   relatedSlugs: ["website-redesign-without-losing-rankings", "signs-you-need-a-new-website", "why-website-not-generating-leads"],
 };

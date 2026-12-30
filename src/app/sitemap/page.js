@@ -53,6 +53,8 @@ const SECTIONS = [
       ["Real Estate Websites", `${W}/real-estate-website-development`],
       ["Website Maintenance", `${W}/website-maintenance-services`],
       ["Website Redesign", `${W}/website-redesign`],
+      ["Website Redesign in Dubai", `${W}/website-redesign-dubai`],
+      ["WordPress Development for Dubai", `${W}/wordpress-development-dubai`],
       ["Web Apps for Dubai", `${W}/web-application-development-dubai`],
       ["Websites for Qatar", `${W}/website-development-company-qatar`],
       ["Web Development for the UAE", `${W}/web-development-company-uae`],

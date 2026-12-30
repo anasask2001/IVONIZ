@@ -115,7 +115,7 @@ export default function AppCostKeralaPage() {
               and delivery apps cost more. The biggest factors are the number of user types, payments and live features.
             </p>
             <p className="mt-4 text-[14px] text-white/55 leading-relaxed">
-              These are typical market ranges we use as a guide, not a quote. A fixed price needs your feature list.
+              These are typical market ranges we use as a guide, not a quote. An exact quote needs your feature list.
             </p>
           </div>
         </div>
@@ -228,7 +228,7 @@ export default function AppCostKeralaPage() {
             <Heading>Want a price for your app idea?</Heading>
             <p className="mt-6 text-[16px] text-white/60 leading-relaxed">
               Tell us what the app should do and who will use it. We reply with questions, suggest what to build first,
-              and send a fixed written quote.
+              and send a written quote.
             </p>
             <div className="mt-8">
               <PillLink href={waLink("Hi Ivoniz, I read your app cost guide and want a price for my app idea.")} external event="whatsapp_click" label="Ask on WhatsApp" location="cost_guide" icon={<FaWhatsapp aria-hidden="true" />} />

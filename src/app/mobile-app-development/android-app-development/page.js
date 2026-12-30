@@ -93,7 +93,7 @@ const WHY_ANDROID = [
 
 /* TODO before launch: confirm engagement models and add rates. */
 const ENGAGEMENTS = [
-  { model: "Fixed-price project", best: "A defined Android app or MVP" },
+  { model: "Project-based quote", best: "A defined Android app or MVP" },
   { model: "Dedicated Android developer (monthly)", best: "Ongoing product development" },
   { model: "Team extension", best: "Agencies and startups needing Kotlin capacity" },
 ];
@@ -142,7 +142,7 @@ const FAQS = [
   { q: "Will you publish my app on Google Play?", a: "Yes. We set up the store listing, screenshots and policy details and handle the release under your own Google Play developer account." },
   { q: "Will my app work on low-cost Android phones?", a: "Yes. We test on a range of budget and mid-range devices and optimise app size and performance for them." },
   { q: "Can you build a Malayalam or Arabic Android app?", a: "Yes. We build multilingual Android apps, including Malayalam and right-to-left Arabic." },
-  { q: "Can I hire a dedicated Android developer?", a: "Yes. You can hire Ivoniz Android developers for a fixed project, monthly, or as an extension of your team." },
+  { q: "Can I hire a dedicated Android developer?", a: "Yes. You can hire Ivoniz Android developers for a single project, monthly, or as an extension of your team." },
   { q: "Can you update or fix an existing Android app?", a: "Yes. We review the code, fix issues, update it for the latest Android version and continue development." },
 ];
 

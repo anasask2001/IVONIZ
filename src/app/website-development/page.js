@@ -83,7 +83,7 @@ const INCLUDES = [
 
 const PROCESS = [
   { title: "Discovery call", text: "Your goals, audience, markets and must-have features." },
-  { title: "Proposal and estimate", text: "Scope, platform recommendation, timeline and fixed price." },
+  { title: "Proposal and estimate", text: "Scope, platform recommendation, timeline and quote." },
   { title: "Design", text: "Wireframes and visual design for your approval." },
   { title: "Development", text: "Build, content entry and integrations, with a staging link to review." },
   { title: "Testing and SEO checks", text: "Devices, browsers, speed, forms, redirects and tracking." },
@@ -165,7 +165,7 @@ const PROJECTS = [
 ];
 
 const FAQS = [
-  { q: "How much does website development cost?", a: "It depends on pages, features and integrations. WordPress business websites are the most affordable option, while custom websites, ecommerce stores and web applications cost more. Share your requirements and we'll send a fixed estimate." },
+  { q: "How much does website development cost?", a: "It depends on pages, features and integrations. WordPress business websites are the most affordable option, while custom websites, ecommerce stores and web applications cost more. Share your requirements and we'll send a written estimate." },
   { q: "How long does it take to develop a website?", a: "A WordPress business website usually takes 2 to 6 weeks; custom websites and ecommerce stores usually take 6 to 16 weeks." },
   { q: "Can a Kerala company build a website for my business in Dubai or Saudi Arabia?", a: "Yes. Our live client sites include businesses in Dubai, Sharjah, Al Khobar and Qatar. We don't have an office in the Gulf: we work remotely from Kozhikode, with video calls and WhatsApp scheduled in Gulf time, and you review progress on a private link before launch." },
   { q: "Should I hire a website company in Kerala or one near me?", a: "A local team is easier to meet in person. A remote team can work well if you get a written scope, regular check-ins and a staging link to review. If you're in or near Kozhikode, you can do both with us: see our Calicut website development page." },
@@ -428,7 +428,7 @@ export default function WebsiteDevelopmentPage() {
             <p className="mt-6 text-[16px] sm:text-[17px] leading-relaxed text-black/60">
               Price depends on pages, design, features, integrations, languages and content. As a guide, WordPress
               business websites cost less to launch, while custom sites and web applications cost more upfront but are
-              built around your exact needs. You get a clear, fixed estimate before any work starts.
+              built around your exact needs. You get a clear written estimate before any work starts.
             </p>
             <Link href="/website-development/custom-website-vs-wordpress#cost" className="mt-5 inline-flex items-center gap-1.5 text-[15px] font-medium text-black underline underline-offset-4 decoration-black/25 hover:decoration-black">
               See the full cost comparison in custom website vs WordPress <FiArrowUpRight aria-hidden="true" />
@@ -439,7 +439,7 @@ export default function WebsiteDevelopmentPage() {
           </div>
           <div className="rounded-2xl bg-black text-white p-7 sm:p-9 relative overflow-hidden">
             <PetalSketch className="absolute -right-10 -top-10 w-[180px]" />
-            <p className="relative text-[22px]" style={{ fontFamily: OPEN_SANS, fontWeight: 300, letterSpacing: "-0.02em" }}>Get a fixed estimate</p>
+            <p className="relative text-[22px]" style={{ fontFamily: OPEN_SANS, fontWeight: 300, letterSpacing: "-0.02em" }}>Get an estimate</p>
             <p className="relative mt-2 text-[14.5px] text-white/60 leading-relaxed">
               Tell us your pages, features and target market. We&apos;ll recommend a platform and send a clear price.
             </p>
@@ -561,7 +561,7 @@ export default function WebsiteDevelopmentPage() {
               "WordPress, custom and ecommerce under one team, so the advice isn't tied to one platform",
               "Modern stack: React, Next.js, Node.js and the MERN stack",
               <>SEO and speed built in from day one, with ongoing <Link key="seo" href="/digital-marketing/seo-services" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-white">SEO services</Link> after launch</>,
-              "Clear fixed quotes and a single point of contact",
+              "Clear written quotes and a single point of contact",
               "You own your domain, content and code",
               <>Websites and <Link key="app" href="/mobile-app-development" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-white">Android and iOS app development</Link> from the same team</>,
             ].map((t, i) => (
@@ -582,7 +582,7 @@ export default function WebsiteDevelopmentPage() {
             <Heading>Tell us what you need</Heading>
             <p className="mt-6 text-[16px] text-white/60 leading-relaxed">
               A few questions, sent on WhatsApp or email. We reply with questions about scope, a platform
-              recommendation and a fixed written quote.
+              recommendation and a written quote.
             </p>
           </div>
           <ProjectQuoteForm

@@ -94,7 +94,7 @@ const PAYMENTS = [
 
 const PROCESS = [
   { title: "Discovery", text: "Products, customers, markets, payments and shipping needs." },
-  { title: "Platform and scope", text: "WooCommerce, Shopify or custom, with a fixed quote and timeline." },
+  { title: "Platform and scope", text: "WooCommerce, Shopify or custom, with a written quote and timeline." },
   { title: "UX and design", text: "Home, category, product, cart and checkout designs for approval." },
   { title: "Development and integrations", text: "Store build, payments, shipping, ERP and tracking." },
   { title: "Product upload and testing", text: "Catalogue import, test orders, speed and device checks." },
@@ -440,7 +440,7 @@ export default function EcommerceWebsiteDevelopmentPage() {
               </table>
             </div>
           </div>
-          <p className="mt-3 text-[13px] text-white/55">Indicative market ranges. Your fixed estimate depends on scope.</p>
+          <p className="mt-3 text-[13px] text-white/55">Indicative market ranges. Your estimate depends on scope.</p>
 
           <div className="mt-14">
             <p className="text-white mb-5" style={{ fontFamily: OPEN_SANS, fontWeight: 300, fontSize: "clamp(22px,2.4vw,30px)", letterSpacing: "-0.02em" }}>
@@ -563,7 +563,7 @@ export default function EcommerceWebsiteDevelopmentPage() {
               "WooCommerce, Shopify and custom builds under one team, so we recommend what fits",
               "Checkout and mobile speed treated as revenue, not design details",
               "Local payment, tax and language experience for India and the GCC",
-              "Clear fixed quotes and a single point of contact",
+              "Clear written quotes and a single point of contact",
               "You own your store, data and code",
             ].map((t, i) => (
               <li key={t} className="flex items-baseline gap-6 border-b border-white/10 py-6">
@@ -583,7 +583,7 @@ export default function EcommerceWebsiteDevelopmentPage() {
             <Heading>Tell us about your store</Heading>
             <p className="mt-6 text-[16px] text-white/60 leading-relaxed">
               What you sell, roughly how many products, and where your customers are. We reply with a platform
-              recommendation and a fixed written quote.
+              recommendation and a written quote.
             </p>
           </div>
           <ProjectQuoteForm

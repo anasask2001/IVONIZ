@@ -95,7 +95,7 @@ const page = {
   form: {
     label: "Quote in AED",
     heading: "Tell us about your bilingual site",
-    text: "How many pages, which ones need Arabic, and whether you already have Arabic text. We reply with questions and a fixed quote.",
+    text: "How many pages, which ones need Arabic, and whether you already have Arabic text. We reply with questions and a written quote.",
     aside: "Our team is in Kozhikode, Kerala. We have no office in the Gulf; calls and WhatsApp are scheduled in Gulf time.",
     props: {
       idPrefix: "ar",

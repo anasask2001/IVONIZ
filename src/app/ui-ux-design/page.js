@@ -58,7 +58,7 @@ const page = {
       ["Designed and built by one team", "The people designing your screens work next to the developers building them. Fewer surprises between the design and the finished product, and no 'that can't be built' at the end."],
       ["Mobile first", "Most of your users are on phones. We design the mobile layout first, then adapt it for larger screens."],
       ["Built around the action", "Every screen has one main thing the user should do next: enquire, book, buy, approve. Design decisions start from that."],
-      ["Readable and usable", "Text sizes, contrast and tap targets chosen so people can actually read and use the screens, including older users and people on small phones."],
+      ["Readable and usable", <>Text sizes, contrast and tap targets chosen so people can actually read and use the screens, including older users and people on small phones. The <a href="https://www.w3.org/WAI/standards-guidelines/wcag/" target="_blank" rel="noopener noreferrer" className={LINK_DARK}>W3C accessibility guidelines (WCAG)</a> are a useful benchmark.</>],
       ["English and Arabic layouts", "For Gulf products, right-to-left layouts designed properly, not just mirrored. See Arabic website development."],
       ["You own the files", "Figma files are shared with you and stay yours, whether or not we build the product."],
     ],

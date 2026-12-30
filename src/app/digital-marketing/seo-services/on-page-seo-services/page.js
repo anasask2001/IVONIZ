@@ -278,7 +278,8 @@ export default function OnPageSeoServicesPage() {
           <Heading className="max-w-[760px]">What an on-page rewrite looks like</Heading>
           <p className="mt-5 max-w-[760px] text-white/60 text-[16px] leading-relaxed">
             An illustration for a dental clinic in Kozhikode (not a client page). The same page, before and after
-            on-page SEO content optimisation.
+            on-page SEO content optimisation. The new title follows{" "}
+            <a href="https://developers.google.com/search/docs/appearance/title-link" target="_blank" rel="noopener noreferrer" className={LINK}>Google&apos;s title link best practices</a>.
           </p>
           <div className="mt-10 grid gap-3">
             {EXAMPLE.map(([field, before, after]) => (

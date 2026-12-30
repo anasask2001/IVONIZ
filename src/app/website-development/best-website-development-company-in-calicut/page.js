@@ -127,7 +127,7 @@ const FAQS = [
   },
   {
     q: "How much does a website cost in Calicut?",
-    a: "It depends on the number of pages, features such as online payment or logins, and who writes the content. A small business website costs much less than an online store or portal. After a short call we send a fixed written quote. Our custom website vs WordPress guide explains what drives the price.",
+    a: "It depends on the number of pages, features such as online payment or logins, and who writes the content. A small business website costs much less than an online store or portal. After a short call we send a written quote. Our custom website vs WordPress guide explains what drives the price.",
   },
   {
     q: "How long does it take to build a website?",
@@ -402,7 +402,7 @@ export default function CalicutWebsiteDevelopmentPage() {
             <Heading>Tell us about your website</Heading>
             <p className="mt-6 text-[16px] text-white/60 leading-relaxed">
               Answer a few questions and send them on WhatsApp or email. We&apos;ll come back with questions about scope,
-              then a fixed written quote.
+              then a written quote.
             </p>
             <div className="mt-8 p-6 text-[14.5px] text-white/65 leading-relaxed" style={GLASS}>
               <p className="text-white font-medium">Prefer to visit?</p>

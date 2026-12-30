@@ -53,7 +53,7 @@ export default function Page() {
       faqs={FAQS}
       related={RELATED}
       cta={{
-        title: "Want a fixed price in AED?",
+        title: "Want a quote in AED?",
         text: "Send your page list, the features you need and a site you like. Our team in Kozhikode replies with questions, then a written quote in AED. We have no office in the UAE; calls are scheduled in Gulf time.",
         button: "Get a quote",
         href: `${W}/website-development-company-dubai#quote`,

@@ -124,7 +124,7 @@ const PROCESS = [
 
 const FAQS = [
   { q: "How much does mobile app development cost in India?", a: "Most business apps in India cost ₹2 lakh to ₹15 lakh. A simple app or MVP starts around ₹1.5 lakh, while ecommerce, on-demand and enterprise apps cost more." },
-  { q: "How much does app development cost in Kerala?", a: "Kerala projects are priced in INR on the same basis as the ranges on this page: most business apps cost ₹2 lakh to ₹15 lakh, and a simple MVP starts around ₹1.5 lakh. The biggest cost drivers are the number of user roles, payments, live tracking and the admin panel. You get a fixed quote once the feature list is agreed." },
+  { q: "How much does app development cost in Kerala?", a: "Kerala projects are priced in INR on the same basis as the ranges on this page: most business apps cost ₹2 lakh to ₹15 lakh, and a simple MVP starts around ₹1.5 lakh. The biggest cost drivers are the number of user roles, payments, live tracking and the admin panel. You get a written quote once the feature list is agreed." },
   { q: "How much does it cost to develop an app in the UAE?", a: "Business apps for UAE companies typically start around AED 25,000 for an MVP, with full-featured apps ranging from AED 60,000 to 200,000 or more." },
   { q: "How long does it take to develop a mobile app?", a: "A simple app or MVP takes 6 to 10 weeks, a business app 10 to 16 weeks, and complex apps 5 months or more." },
   { q: "Should I build a native app or a cross-platform app?", a: "For most business apps, cross-platform (Flutter or React Native) is the better choice: one codebase for Android and iOS, lower cost and faster launch. Native suits apps needing advanced device features or the highest performance." },

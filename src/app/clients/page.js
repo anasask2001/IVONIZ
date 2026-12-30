@@ -270,7 +270,7 @@ export default function ClientsPage() {
             <Heading>Your business could be next on this page.</Heading>
             <p className="mt-6 text-white/60 text-[16px] leading-relaxed max-w-[560px]">
               Tell us what you sell and who you sell to. We&apos;ll suggest the right kind of website and give you
-              a fixed quote. See more on our <Link href="/works" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-white">works page</Link>.
+              a written quote. See more on our <Link href="/works" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-white">works page</Link>.
             </p>
           </div>
           <div className="flex flex-col sm:flex-row lg:flex-col gap-3 lg:items-end">

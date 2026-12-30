@@ -94,7 +94,7 @@ const SECURITY = ["Encrypted connections", "Hashed passwords", "Role-based permi
 
 const PROCESS = [
   { title: "Discovery workshop", text: "User groups, workflows, data sources and success measures." },
-  { title: "Requirements and scope", text: "Feature list, user roles, integrations, phased plan and fixed quote." },
+  { title: "Requirements and scope", text: "Feature list, user roles, integrations, phased plan and written quote." },
   { title: "UX design and prototype", text: "Clickable prototype tested with real users before development." },
   { title: "Agile development", text: "Two-week sprints with a demo at the end of each." },
   { title: "Testing and security review", text: "Functional, performance and security testing; user acceptance testing." },

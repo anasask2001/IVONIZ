@@ -483,7 +483,7 @@ export default function CustomWebsiteVsWordPressPage() {
             <CostTable flag="INR" caption="Typical ranges in India (including Kerala)" rows={COST_INDIA} />
             <CostTable flag="AED" caption="Typical ranges in the UAE, Saudi Arabia, Qatar and Oman" rows={COST_GCC} />
             <p className="text-[13px] text-black/60 -mt-2 mb-6">
-              Indicative market ranges. Your fixed estimate depends on scope, and we&apos;ll send one after a short call.
+              Indicative market ranges. Your estimate depends on scope, and we&apos;ll send one after a short call.
             </p>
             <div className="flex gap-4 rounded-2xl border border-black/8 p-5 mb-6">
               <FaGlobeAsia aria-hidden="true" className="shrink-0 text-[22px] text-black/70 mt-0.5" />
@@ -502,7 +502,7 @@ export default function CustomWebsiteVsWordPressPage() {
             <InlineCTA
               location="cost_section"
               title="Request a Website Development Quote"
-              text="Tell us your pages, features and target market and we'll send a fixed estimate."
+              text="Tell us your pages, features and target market and we'll send a written estimate."
               waMessage="Hi Ivoniz, I'd like a website development quote. Here are my pages, features and target market:"
             />
 
@@ -624,7 +624,7 @@ export default function CustomWebsiteVsWordPressPage() {
                 "Both WordPress and custom (React, Next.js, Node.js, MERN) under one team",
                 "SEO, speed and mobile performance built in at launch",
                 "English and Arabic (RTL) builds for GCC businesses",
-                "Clear fixed estimates and a named project contact",
+                "Clear written estimates and a named project contact",
                 "Remote delivery for international clients, with calls in your time zone",
               ]}
             />

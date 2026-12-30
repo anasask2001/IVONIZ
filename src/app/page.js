@@ -431,7 +431,7 @@ export default function Home() {
             </h2>
             <p className="mt-6 text-white/60 text-[16px] leading-relaxed max-w-[440px]">
               A website, an app, software or marketing. Answer a few questions and send them on WhatsApp or email.
-              We reply with questions, then a fixed written quote.
+              We reply with questions, then a written quote.
             </p>
             {/* Direct contact, so the column beside the form isn't empty */}
             <ul className="mt-10 max-w-[440px] border-t border-white/10">

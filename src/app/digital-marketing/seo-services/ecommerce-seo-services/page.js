@@ -314,7 +314,8 @@ export default function EcommerceSeoServicesPage() {
               <span className="w-11 h-11 rounded-full border border-white/15 flex items-center justify-center text-white/80"><FaWordpress aria-hidden="true" /></span>
               <h3 className="mt-6 text-[22px] text-white" style={{ fontFamily: OPEN_SANS, fontWeight: 400, letterSpacing: "-0.02em" }}>WooCommerce SEO</h3>
               <p className="mt-4 text-[15px] leading-relaxed text-white/65 flex-1">
-                We optimise WooCommerce stores on WordPress: category and attribute pages, product schema, SEO plugin
+                We optimise WooCommerce stores on WordPress: category and attribute pages,{" "}
+                <a href="https://developers.google.com/search/docs/appearance/structured-data/product" target="_blank" rel="noopener noreferrer" className={LINK}>product schema</a>, SEO plugin
                 setup, caching and hosting speed. As a{" "}
                 <Link href="/website-development/ecommerce-website-development/woocommerce-website-development" className={LINK}>WooCommerce development</Link>{" "}
                 team, we can also fix templates and code directly.

@@ -61,7 +61,7 @@ export default function AppCostEstimator() {
           <p className="mt-2 text-white tabular-nums" style={{ fontFamily: OPEN_SANS, fontWeight: 300, fontSize: "clamp(30px,3.6vw,46px)", letterSpacing: "-0.03em", lineHeight: 1.1 }}>
             {range}
           </p>
-          <p className="mt-2 text-[13px] text-white/55">Typical timeline: {pkg.time}. Market range, not a quote; we send a fixed estimate after a short call.</p>
+          <p className="mt-2 text-[13px] text-white/55">Typical timeline: {pkg.time}. Market range, not a quote; we send a written estimate after a short call.</p>
         </div>
         <a
           href={waLink(message)}

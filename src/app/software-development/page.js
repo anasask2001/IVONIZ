@@ -92,7 +92,7 @@ const COMPARE = [
 
 const PROCESS = [
   { title: "Requirement study", text: "We visit or call your team and map how work actually flows." },
-  { title: "Scope and quote", text: "Modules, user roles, reports and a fixed price." },
+  { title: "Scope and quote", text: "Modules, user roles, reports and a quote." },
   { title: "Prototype", text: "Screens you can click through before development." },
   { title: "Development", text: "Sprints with a test link to review progress." },
   { title: "Data migration and training", text: "Import from Excel, Tally or old software; train your staff." },
@@ -525,7 +525,7 @@ export default function SoftwareDevelopmentPage() {
             </h2>
             <p className="mt-7 text-white/60 text-[16px] sm:text-[17px] leading-relaxed">
               Share what you use today and what slows your team down. We&apos;ll suggest the right modules and send a
-              scope and fixed quote.
+              scope and written quote.
             </p>
             <div className="mt-8 flex flex-col sm:flex-row lg:flex-col xl:flex-row gap-3">
               <PillLink href={waLink(WA.talk)} external event="whatsapp_click" label="WhatsApp" location="closing" icon={<FaWhatsapp aria-hidden="true" />} />

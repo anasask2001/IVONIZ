@@ -85,7 +85,7 @@ const page = {
   title: "Web Development Company for Abu Dhabi | Ivoniz LLP",
   ogTitle: "Web Development Company for Abu Dhabi Businesses",
   description:
-    "Web design and development for Abu Dhabi businesses: custom websites, ecommerce, Arabic sites and web apps. Fixed, itemised AED quotes. Team in Kerala.",
+    "Web design and development for Abu Dhabi businesses: custom websites, ecommerce, Arabic sites and web apps. Itemised AED quotes. Team in Kerala.",
   schemaName: "Web Design and Development for Abu Dhabi Businesses",
   serviceType: "Website development",
   areaServed: [{ "@type": "City", name: "Abu Dhabi" }, { "@type": "Country", name: "United Arab Emirates" }],
@@ -104,7 +104,7 @@ const page = {
       have an Abu Dhabi office: we work remotely, in hours that overlap almost completely with yours.
     </>
   ),
-  cta: "Get a Fixed AED Quote",
+  cta: "Get an AED Quote",
   waMessage: "Hi Ivoniz, I need a website for my business in Abu Dhabi. Can we talk?",
   cards: {
     label: "Services",
@@ -126,7 +126,7 @@ const page = {
       ["Designers and developers in one team", "The people who design your site work alongside the developers who build it, so what you approve is what goes live."],
       ["Modern technology", "React, Next.js and Node.js rather than heavy page builders, so the site stays fast, secure and easy to extend."],
       ["Working hours that suit the UAE", "The UAE is 1.5 hours behind India, so our working days overlap almost entirely. We talk on WhatsApp and video calls."],
-      ["Fixed, itemised AED quotes", "A written scope with every page, feature and running cost before work starts, and whether VAT is included."],
+      ["Itemised AED quotes", "A written scope with every page, feature and running cost before work starts, and whether VAT is included."],
       ["You own everything", "Domain, hosting, code and design files are in your company's name, with every login handed over at launch."],
       ["SEO-ready from launch", "Page titles, structured data, fast loading, a sitemap and Search Console setup, so the site starts well on Google."],
     ],
@@ -146,7 +146,7 @@ const page = {
   costs: {
     label: "Cost",
     heading: "Website development cost in Abu Dhabi",
-    intro: "What a website development company in Abu Dhabi charges depends on pages, features, languages and integrations. These are typical UAE market ranges as a guide, not quotes; every Ivoniz quote is fixed and itemised.",
+    intro: "What a website development company in Abu Dhabi charges depends on pages, features, languages and integrations. These are typical UAE market ranges as a guide, not quotes; every Ivoniz quote is written and itemised.",
     cols: ["Project", "Typical range (AED)", "Typical scope"],
     rows: [
       ["Business website, English + Arabic", WP_DUBAI_RANGE, "Services, about, contact, CMS"],
@@ -165,7 +165,7 @@ const page = {
     heading: "Our website design process, brief to launch",
     aside: "A business website typically takes a few weeks from approved content; online stores and web apps take longer. The written scope gives your timeline.",
     steps: [
-      ["Discovery", "Your business, customers, competitors in Abu Dhabi and what the site must achieve, then a written scope and fixed quote."],
+      ["Discovery", "Your business, customers, competitors in Abu Dhabi and what the site must achieve, then a written scope and written quote."],
       ["Sitemap and wireframes", "Every page and how visitors move between them, planned before any visual design."],
       ["UI design", "Desktop and mobile designs, in English and Arabic if needed, for your review and approval."],
       ["Development", "The site built, with forms, payments and integrations connected and an easy content editor."],
@@ -174,9 +174,9 @@ const page = {
     ],
   },
   form: {
-    label: "Fixed AED Quote",
+    label: "AED Quote",
     heading: "Start your website project",
-    text: "Tell us what you need. We reply with questions, then a written scope and a fixed, itemised quote in AED. No obligation.",
+    text: "Tell us what you need. We reply with questions, then a written scope and an itemised quote in AED. No obligation.",
     aside: "Our team is in Kozhikode, Kerala. We have no office in Abu Dhabi; calls and WhatsApp in UAE working hours.",
     props: {
       idPrefix: "auh",
@@ -195,7 +195,7 @@ const page = {
   },
   faqHeading: "Abu Dhabi websites: questions",
   faqs: [
-    { q: "How much does a website development company in Abu Dhabi charge?", a: `As typical UAE market ranges, a bilingual business website costs about ${WP_DUBAI_RANGE}, and an ecommerce store ${STORE_TYPES[0].aed}. Web apps and larger stores cost more. We give a fixed, itemised quote after a short discovery call.` },
+    { q: "How much does a website development company in Abu Dhabi charge?", a: `As typical UAE market ranges, a bilingual business website costs about ${WP_DUBAI_RANGE}, and an ecommerce store ${STORE_TYPES[0].aed}. Web apps and larger stores cost more. We give an itemised quote after a short discovery call.` },
     { q: "Do I need a web design agency in Abu Dhabi, or can a remote team do the job?", a: "A local agency suits you if you want to meet in person often. A remote team can deliver the same work, usually for less, if it takes calls in UAE hours, shows live Gulf work you can open, and puts every account in your name. Ask any agency, local or remote, the seven questions on this page." },
   { q: "Do you have an office in Abu Dhabi?", a: "No. Our team is in Kozhikode, Kerala, India. We work with UAE businesses remotely; the UAE is 1.5 hours behind India, so our working hours overlap almost completely." },
     { q: "How long does it take to build a website?", a: "A business website usually takes a few weeks from approved content; ecommerce stores and web applications take longer depending on features. Your written scope includes the timeline." },
@@ -205,7 +205,7 @@ const page = {
     { q: "Do I own my website after launch?", a: "Yes. The domain, hosting, code and design files are in your company's name, and we hand over every login at launch." },
     { q: "Is your website designing company SEO-ready?", a: "Every site launches with page titles and descriptions, structured data, fast mobile pages, a sitemap and Search Console set up. Ongoing SEO for competitive Abu Dhabi searches is a separate monthly service." },
   ],
-  relatedSlugs: ["how-to-choose-web-design-company-dubai", "trustworthy-website-uae", "website-development-cost-dubai-uae"],
+  relatedSlugs: ["best-web-development-company-uae", "website-development-uae-rules", "how-to-choose-web-design-company-dubai", "website-development-cost-dubai-uae", "trustworthy-website-uae", "web-development-company-dubai-reviews"],
 };
 
 export const metadata = landingMetadata(page);

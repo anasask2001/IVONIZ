@@ -299,7 +299,8 @@ export default function OffPageSeoServicesPage() {
             <Label>Our Approach</Label>
             <h2 className="text-white" style={h2Style}>White-hat link building services</h2>
             <p className="mt-6 text-[15.5px] leading-relaxed text-white/65">
-              Some cheap link packages can do more harm than good. Bulk links from spam sites can trigger a Google
+              Some cheap link packages can do more harm than good. Bulk links from spam sites break{" "}
+              <a href="https://developers.google.com/search/docs/essentials/spam-policies" target="_blank" rel="noopener noreferrer" className={LINK}>Google&apos;s spam policies</a> and can trigger a
               penalty that takes months to undo. Every link we build is one you&apos;d be happy for a customer to click,
               and every one is listed in your monthly report so you can check it yourself.
             </p>

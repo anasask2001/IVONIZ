@@ -96,7 +96,7 @@ const SERVICES = [
 
 /* TODO before launch: confirm engagement models and add rates. */
 const ENGAGEMENTS = [
-  { model: "Fixed-price project", best: "A defined app or MVP" },
+  { model: "Project-based quote", best: "A defined app or MVP" },
   { model: "Dedicated Flutter developer (monthly)", best: "Ongoing product development" },
   { model: "Team extension", best: "Agencies and startups needing extra Flutter capacity" },
 ];
@@ -137,7 +137,7 @@ const FAQS = [
   { q: "Is Flutter cheaper than native app development?", a: "Usually, yes. Because Android and iOS share most of the code, a Flutter app typically needs less development and maintenance effort than two separate native apps." },
   { q: "Is Flutter better than React Native?", a: "Both are strong. Flutter is often preferred for design-heavy apps and consistent UI across devices, while React Native suits teams already working in JavaScript. We recommend based on your app and team." },
   { q: "Are Flutter apps fast?", a: "Yes. Flutter compiles to native ARM code and draws its own interface, so well-built Flutter apps run smoothly on both Android and iOS." },
-  { q: "Can I hire a dedicated Flutter developer?", a: "Yes. You can hire Ivoniz Flutter developers for a fixed project, monthly, or as an extension of your team." },
+  { q: "Can I hire a dedicated Flutter developer?", a: "Yes. You can hire Ivoniz Flutter developers for a single project, monthly, or as an extension of your team." },
   { q: "Can you convert my existing app to Flutter?", a: "Yes. We assess your current app, then rebuild it in Flutter so you maintain one codebase instead of two." },
   { q: "Can Flutter apps support Arabic?", a: "Yes. Flutter has built-in right-to-left support, and we build bilingual English and Arabic apps for UAE and GCC users." },
 ];
@@ -269,7 +269,8 @@ export default function FlutterAppDevelopmentPage() {
             <Label dark={false}>Why Flutter</Label>
             <Heading dark={false}>Why choose Flutter for your app?</Heading>
             <p className="mt-6 text-[16px] text-black/65 leading-relaxed">
-              Flutter is Google&apos;s open-source framework for building apps for Android, iOS, web and desktop from one
+              Flutter is{" "}
+              <a href="https://docs.flutter.dev/" target="_blank" rel="noopener noreferrer" className={LINK_DARK}>Google&apos;s open-source framework</a> for building apps for Android, iOS, web and desktop from one
               Dart codebase. For most business apps it is the fastest route to a polished app on both phones.
             </p>
           </div>

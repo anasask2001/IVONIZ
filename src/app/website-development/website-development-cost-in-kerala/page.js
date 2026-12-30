@@ -99,7 +99,7 @@ const FAQS = [
   { q: "What costs come after the website is built?", a: `Domain renewal and hosting are paid every year. Most businesses also pay for maintenance: for example ${STATIC_SUPPORT.inr} for a static site, or ${WP_PACKAGES.find((p) => p.id === "care")?.inr} for WordPress care that covers updates, backups and security.` },
   { q: "Is it cheaper to hire a freelancer?", a: "Often, yes, for a small site. The risk is what happens later: who fixes it if the freelancer is busy, and whether the domain and hosting are in your name. Whoever you hire, make sure you own the domain, hosting account and content." },
   { q: "Does a website in Dubai cost more than in Kerala?", a: `Usually yes. GCC websites often need English and Arabic, local payment gateways and VAT invoices. As a guide, a bilingual WordPress business site in Dubai typically costs ${WP_DUBAI_RANGE}.` },
-  { q: "How do I get an exact price?", a: "Send a list of the pages you want, the features you need (payments, booking, logins), examples of websites you like, and whether you have content and photos ready. With that, an agency can give a fixed written quote." },
+  { q: "How do I get an exact price?", a: "Send a list of the pages you want, the features you need (payments, booking, logins), examples of websites you like, and whether you have content and photos ready. With that, an agency can give a written quote." },
 ];
 
 const schema = {
@@ -176,7 +176,7 @@ export default function WebsiteCostKeralaPage() {
               {STORE_TYPES[0].inr}. The price depends mostly on pages, features and who writes the content.
             </p>
             <p className="mt-4 text-[14px] text-white/55 leading-relaxed">
-              These are typical market ranges we use as a guide, not a quote. A fixed price needs your page list and features.
+              These are typical market ranges we use as a guide, not a quote. An exact quote needs your page list and features.
             </p>
           </div>
           <nav aria-label="On this page" className="mt-8 flex flex-wrap gap-2">
@@ -266,9 +266,9 @@ export default function WebsiteCostKeralaPage() {
         <div className="mx-auto max-w-[1200px] grid lg:grid-cols-[1fr_1.4fr] gap-10 lg:gap-16 items-start">
           <div>
             <Label>Get an Exact Price</Label>
-            <Heading>Want a fixed price for your website?</Heading>
+            <Heading>Want a quote for your website?</Heading>
             <p className="mt-6 text-[16px] text-white/60 leading-relaxed">
-              Tell us the type of website and roughly what it needs. We reply with questions, then a fixed written quote
+              Tell us the type of website and roughly what it needs. We reply with questions, then a written quote
               from our team in Kozhikode.
             </p>
             <div className="mt-8">

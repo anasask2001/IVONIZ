@@ -102,7 +102,7 @@ const SPEED_FIXES = [
 
 const PROCESS = [
   { title: "Requirements", text: "Products, payments, shipping, taxes, markets and integrations." },
-  { title: "Proposal", text: "Theme approach, extensions, custom work, fixed quote and timeline." },
+  { title: "Proposal", text: "Theme approach, extensions, custom work, written quote and timeline." },
   { title: "Design", text: "Home, category, product, cart and checkout designs." },
   { title: "Build and configure", text: "WooCommerce setup, theme, extensions and custom code on a staging site." },
   { title: "Products and testing", text: "Catalogue import, test orders, payment and shipping checks, speed tests." },
@@ -243,7 +243,7 @@ export default function WooCommerceDevelopmentPage() {
             <div className="p-7 sm:p-8 flex flex-col" style={GLASS}>
               <p className="text-[11px] font-bold tracking-[0.22em] uppercase text-white/55">Starting out</p>
               <p className="mt-3 text-[24px] text-white" style={{ fontFamily: OPEN_SANS, fontWeight: 300, letterSpacing: "-0.02em" }}>Build a new WooCommerce store</p>
-              <p className="mt-2 text-[14.5px] text-white/55 leading-relaxed flex-1">Design, setup, payments, shipping and launch, with a fixed quote.</p>
+              <p className="mt-2 text-[14.5px] text-white/55 leading-relaxed flex-1">Design, setup, payments, shipping and launch, with a written quote.</p>
               <div className="mt-6 flex flex-wrap gap-3">
                 <PillLink href="#quote" solid label="Request a WooCommerce Quote" location="hero_new_store" />
                 <PillLink
@@ -423,7 +423,7 @@ export default function WooCommerceDevelopmentPage() {
             Indicative market ranges. Ongoing costs also include hosting, premium extension licences and payment gateway fees.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row gap-3">
-            <PillLink href="#quote" solid label="Get a Fixed WooCommerce Quote" location="pricing" />
+            <PillLink href="#quote" solid label="Get a WooCommerce Quote" location="pricing" />
             <PillLink href={waLink("Hi Ivoniz, I'd like to know about your WooCommerce maintenance plans.")} external event="whatsapp_click" label="Ask about maintenance plans" location="pricing_maintenance" icon={<FaWhatsapp aria-hidden="true" />} />
           </div>
         </div>
@@ -494,7 +494,7 @@ export default function WooCommerceDevelopmentPage() {
               "WordPress and WooCommerce specialists who also build custom ecommerce, so we tell you honestly when WooCommerce isn't the right fit",
               "Lightweight builds: few plugins, clean code, fast checkout",
               "Custom plugin development when off-the-shelf extensions fall short",
-              "Clear fixed quotes and a single point of contact",
+              "Clear written quotes and a single point of contact",
               "You own your store, data and code",
             ].map((t, i) => (
               <li key={t} className="flex items-baseline gap-6 border-b border-white/10 py-6">
@@ -514,7 +514,7 @@ export default function WooCommerceDevelopmentPage() {
             <Heading>New store or a fix for your current one?</Heading>
             <p className="mt-6 text-[16px] text-white/60 leading-relaxed">
               Tell us what you need. For an existing store, include its address so we can look at it before we reply
-              with a fixed written quote.
+              with a written quote.
             </p>
           </div>
           <ProjectQuoteForm
@@ -555,7 +555,7 @@ export default function WooCommerceDevelopmentPage() {
             Need a WooCommerce store <span style={OUTLINE}>built, fixed or extended?</span>
           </h2>
           <p className="mt-7 text-white/60 text-[16px] sm:text-[18px] leading-relaxed max-w-[680px] mx-auto">
-            Tell us what you sell and what your store needs. We&apos;ll suggest the right setup and send a fixed quote.
+            Tell us what you sell and what your store needs. We&apos;ll suggest the right setup and send a written quote.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row justify-center gap-3">
             <PillLink href="#quote" solid label="Request a WooCommerce Quote" location="closing" />

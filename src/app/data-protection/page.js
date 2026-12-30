@@ -36,7 +36,8 @@ const sections = [
           <Link href="/cookie-policy">Cookie Policy</Link>.
         </p>
         <p>
-          We aim to follow India&apos;s Digital Personal Data Protection Act, 2023, and its rules as they come into
+          We aim to follow India&apos;s{" "}
+          <a href="https://www.trai.gov.in/sites/default/files/2024-09/DPDT_11082024.pdf" target="_blank" rel="noopener noreferrer">Digital Personal Data Protection Act, 2023</a>, and its rules as they come into
           force.
         </p>
       </>

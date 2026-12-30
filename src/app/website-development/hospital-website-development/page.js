@@ -92,7 +92,7 @@ const page = {
   },
   form: {
     heading: "Tell us about your hospital or clinic",
-    text: "Your departments, roughly how many doctors, and whether you need appointment booking. We reply with questions and a fixed quote.",
+    text: "Your departments, roughly how many doctors, and whether you need appointment booking. We reply with questions and a written quote.",
     props: {
       idPrefix: "hosp",
       subject: "healthcare website",
@@ -114,7 +114,7 @@ const page = {
     { q: "Can our staff update doctors and OP timings themselves?", a: "Yes. Doctors, timings and notices are edited from an admin panel, so your front office can change them the same day without contacting us." },
     { q: "Can patients book appointments online?", a: "Yes, in the way that suits your hospital: a form that reaches the front desk, a WhatsApp booking button, click-to-call, or a full booking system if you already use hospital software that supports it." },
     { q: "Have you built hospital websites before?", a: "Yes. We built the website for Rivaura Multispeciality Hospital in Areekode, Malappuram, and for Danthika Dental Zone in Kondotty. Both are linked on this page." },
-    { q: "How much does a hospital website cost?", a: "It depends on the number of departments and doctors, booking features and languages. We send a fixed quote after a short call. Typical Kerala website price ranges are on our cost guide." },
+    { q: "How much does a hospital website cost?", a: "It depends on the number of departments and doctors, booking features and languages. We send a written quote after a short call. Typical Kerala website price ranges are on our cost guide." },
     { q: "Do you build clinic websites for the UAE?", a: "Yes, remotely from Kozhikode. UAE healthcare advertising has its own rules, so medical wording should be approved by your clinic before it goes live." },
   ],
   relatedSlugs: ["google-business-profile-not-showing","local-seo-kerala-guide"],

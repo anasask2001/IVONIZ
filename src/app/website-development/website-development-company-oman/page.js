@@ -1,6 +1,7 @@
+import Link from "next/link";
 import LandingPage, { landingMetadata, LINK_DARK } from "@/components/site/LandingPage";
 import MarketTable from "@/components/site/MarketTable";
-import { WP_DUBAI_RANGE, WOO_PACKAGES, CATALOGUE_PACKAGES } from "@/components/ecommerce/costs";
+import { WP_DUBAI_RANGE, WP_PACKAGES, WOO_PACKAGES, CATALOGUE_PACKAGES } from "@/components/ecommerce/costs";
 
 /* ════════════════════════════════════════════════════════════════
    /website-development/website-development-company-oman
@@ -22,11 +23,11 @@ const PATH = `${W}/website-development-company-oman`;
 
 const page = {
   url: `https://ivoniz.com${PATH}`,
-  title: "Website Development Company for Oman | Ivoniz LLP",
-  ogTitle: "Website Design and Development for Oman Businesses",
+  title: "Website Development Company for Oman & Muscat | Ivoniz LLP",
+  ogTitle: "Website Development Company for Oman Businesses",
   description:
-    "Website design and development for businesses in Muscat and across Oman: company sites, catalogues and online stores priced in OMR, in English and Arabic.",
-  schemaName: "Website Design and Development for Oman Businesses",
+    "Website development company for businesses in Muscat, Sohar, Salalah and across Oman: web design, company sites, catalogues and online stores in English and Arabic. Quotes in OMR or USD.",
+  schemaName: "Website Development Company for Oman Businesses",
   serviceType: "Website development",
   areaServed: [{ "@type": "City", name: "Muscat" }, { "@type": "Country", name: "Oman" }],
   crumbs: [
@@ -34,7 +35,7 @@ const page = {
     { label: "Websites for Oman", href: PATH },
   ],
   label: "Company Sites · Online Stores · Muscat and Oman",
-  h1: "Website Development",
+  h1: "Website Development Company",
   h1Outline: "for Businesses in Oman",
   intro: (
     <>
@@ -44,7 +45,7 @@ const page = {
       and WhatsApp in Oman time.
     </>
   ),
-  cta: "Get a Fixed Quote",
+  cta: "Get a Quote",
   waMessage: "Hi Ivoniz, I need a website for my business in Oman. Can we talk?",
   cards: {
     label: "What We Build",
@@ -85,6 +86,22 @@ const page = {
     slugs: ["elnyca-solutions", "technical-trade-co", "gaming-qatar"],
   },
   extra: (
+    <>
+    <MarketTable
+      label="Industries"
+      heading="Websites for the industries that drive Oman"
+      intro="The best website for an Oman business depends on how its customers buy. This is what each kind of site needs to do."
+      cols={["Industry", "What the website must do"]}
+      rows={[
+        ["Contracting and engineering", "Completed projects with photos, certificates and approvals, a company profile buyers can download, and a contact for tenders."],
+        ["Trading and industrial supply", "A product catalogue with specifications and brands, quotation requests and WhatsApp, so buyers can ask for a price without a checkout."],
+        ["Logistics and port services", "Services by port, route or cargo type, a quote request form, and clear contact details for each branch."],
+        ["Tourism and hotels", "Rooms or tours with real photos, booking or enquiry, English and Arabic, and maps for visitors arriving in Muscat or Salalah."],
+        ["Clinics and pharmacies", "Doctors and departments, opening times, appointment requests and licence details patients can check."],
+        ["Food producers and exporters", "Product ranges such as dates or seafood, certifications, and export and distributor enquiries."],
+      ]}
+      footer={<>Working in more than one Gulf country? See our pages for <Link href={`${W}/website-development-company-dubai`} className={LINK_DARK}>Dubai</Link>, <Link href={`${W}/web-development-company-abu-dhabi`} className={LINK_DARK}>Abu Dhabi</Link>, <Link href={`${W}/website-development-company-qatar`} className={LINK_DARK}>Qatar</Link> and <Link href={`${W}/website-development-company-saudi-arabia`} className={LINK_DARK}>Saudi Arabia</Link>.</>}
+    />
     <MarketTable
       label="Choosing a Company"
       heading="How to compare website development companies in Oman"
@@ -97,13 +114,14 @@ const page = {
         ["Who owns the domain and logins?", "Get it in writing", "Your company"],
         ["Who writes the Arabic?", "Ask for the translator's name", "Your team or a native-speaking translator you choose; we don't write it ourselves"],
       ]}
-      footer="If you want someone at your office every week, choose a local agency. If you care more about the build and a fixed written price, talk to us."
+      footer="If you want someone at your office every week, choose a local agency. If you care more about the build and a clear written quote, talk to us."
     />
+    </>
   ),
   costs: {
     label: "Cost",
     heading: "What a website costs for an Oman business",
-    intro: "We don't publish Oman averages because we have no reliable source for them. These are our own estimates of UAE market prices, not published figures or quotes, as a guide to scale. Your fixed quote can be in OMR or USD.",
+    intro: "We don't publish Oman averages because we have no reliable source for them. These are our own estimates of UAE market prices, not published figures or quotes, as a guide to scale. Your written quote can be in OMR or USD.",
     cols: ["Website", "UAE estimate", "Covers"],
     rows: [
       ["Company website", WP_DUBAI_RANGE, "Business pages, enquiry form, WhatsApp, basic SEO"],
@@ -117,7 +135,7 @@ const page = {
     heading: "How an Oman project runs",
     steps: [
       ["A short call", "Your business, your customers and what the site must bring in. Oman is 1.5 hours behind India, so our working days overlap."],
-      ["Written scope and fixed price", "Pages, languages, features, dates and yearly costs, before you pay anything."],
+      ["Written scope and quote", "Pages, languages, features, dates and yearly costs, before you pay anything."],
       ["Design you can comment on", "Phone and desktop screens on a private link."],
       ["Build and test", "OMR prices, forms, payments and Arabic pages checked on real phones."],
       ["Launch in your name", "Domain, hosting and admin belong to your company, with Google Search Console connected."],
@@ -126,7 +144,7 @@ const page = {
   form: {
     label: "Quote in OMR or USD",
     heading: "Tell us about your business in Oman",
-    text: "What you sell, who buys it, and whether you need Arabic or online payment. We reply with questions, then a fixed written quote.",
+    text: "What you sell, who buys it, and whether you need Arabic or online payment. We reply with questions, then a written quote.",
     aside: "Team in Kozhikode, Kerala. No office in Oman.",
     props: {
       idPrefix: "om",
@@ -149,14 +167,16 @@ const page = {
   },
   faqHeading: "Websites in Oman: questions",
   faqs: [
-    { q: "How much does website development cost in Oman?", a: `We have no reliable published average for Oman. As a guide to scale, we estimate a company website in the UAE market at ${WP_DUBAI_RANGE} and a starter online store at ${WOO_PACKAGES[0].aed}. We send a fixed quote in OMR or USD after a short call.` },
+    { q: "How much does website development cost in Oman?", a: `We have no reliable published average for Oman. As a guide to scale, we estimate a company website in the UAE market at ${WP_DUBAI_RANGE} and a starter online store at ${WOO_PACKAGES[0].aed}. We send a written quote in OMR or USD after a short call.` },
     { q: "Are you a website development company in Oman?", a: "No, we work for Oman businesses from India. Our office is in Kozhikode, Kerala, we have none in Muscat, and projects run by video call and WhatsApp." },
     { q: "Have you built websites for Omani companies?", a: "Not yet. Our live Gulf work is for businesses in the UAE, Saudi Arabia and Qatar, and it's linked on this page." },
     { q: "Do I need a licence to sell online in Oman?", a: "Yes, according to the Ministry of Commerce, Industry and Investment Promotion: online sellers need an e-commerce licence, and the rules cover social media accounts as well as websites. Applications go through the Oman Business Platform. Check the current requirements with the ministry." },
     { q: "Should my Oman website be in Arabic or English?", a: "It depends on who buys. English is often enough for B2B and expatriate customers. If you sell to the general public, plan for both, with Arabic text written by a native speaker." },
+    { q: "Do you build websites for businesses in Sohar, Salalah and Nizwa?", a: "Yes. We work remotely, so it makes no difference whether you're in Muscat or another governorate. Delivery zones and contact details for each branch are set up for where you actually work." },
+    { q: "How long does a website take for an Oman business?", a: `As a guide, a starter business site takes ${WP_PACKAGES[0].time}, a larger company website ${WP_PACKAGES[1].time}, and a site with a custom design, Arabic or an online store ${WP_PACKAGES[2].time}. Content and approvals usually decide the timeline.` },
     { q: "Shopify or WooCommerce for an Oman store?", a: "Shopify is easier to run day to day. WooCommerce gives more control and has no platform subscription, but needs maintenance. Payment support for your business often decides it, so check that first." },
   ],
-  relatedSlugs: ["website-for-saudi-arabia-qatar-gcc", "do-you-need-a-website-if-you-have-instagram", "arabic-english-bilingual-website-guide"],
+  relatedSlugs: ["website-for-saudi-arabia-qatar-gcc", "do-you-need-a-website-if-you-have-instagram", "arabic-english-bilingual-website-guide", "what-a-business-website-should-include", "who-owns-your-website-domain-hosting", "best-ecommerce-platform-uae"],
 };
 
 export const metadata = landingMetadata(page);

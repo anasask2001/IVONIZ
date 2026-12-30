@@ -93,7 +93,7 @@ const page = {
     heading: "From workflow to working app",
     steps: [
       ["Workflow mapping", "Who does what today, where it breaks, and what the first phase must fix."],
-      ["Scope and fixed quote", "Screens, roles, integrations and timeline for phase one, in writing, in AED."],
+      ["Scope and written quote", "Screens, roles, integrations and timeline for phase one, in writing, in AED."],
       ["Design and prototype", "Clickable screens your team tries before development starts."],
       ["Build in short cycles", "Working features shown every couple of weeks on a test link."],
       ["Launch, train, extend", "Go live with training, then plan the next phase from real use."],
@@ -101,7 +101,7 @@ const page = {
   },
   form: {
     heading: "Tell us about the process you want to fix",
-    text: "Describe what happens today and who's involved. We reply with questions and a proposed first phase with a fixed AED quote.",
+    text: "Describe what happens today and who's involved. We reply with questions and a proposed first phase with a written AED quote.",
     aside: "Our team is in Kozhikode, Kerala. No office in Dubai; calls and WhatsApp in Gulf time.",
     props: {
       idPrefix: "wadxb",

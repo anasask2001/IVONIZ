@@ -29,7 +29,7 @@ import StaticQuoteForm from "@/components/static/StaticQuoteForm";
 const PAGE_URL = "https://ivoniz.com/website-development/static-website-development";
 const TITLE = "Static Website Design & Development in India | Ivoniz LLP";
 const DESCRIPTION =
-  "Static website design and development for small businesses in India. Fast, secure 5-page to 20-page sites at a fixed price. See costs and get a quote today.";
+  "Static website design and development for small businesses in India. Fast, secure 5-page to 20-page sites. See costs and get a quote today.";
 
 export const metadata = {
   title: { absolute: TITLE },
@@ -37,7 +37,7 @@ export const metadata = {
   alternates: { canonical: PAGE_URL },
   openGraph: {
     siteName: "Ivoniz LLP",
-    title: "Static Website Design & Development | Fixed Prices",
+    title: "Static Website Design & Development | Packages & Prices",
     description: DESCRIPTION,
     url: PAGE_URL,
     type: "website",
@@ -45,7 +45,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Static Website Design & Development | Fixed Prices",
+    title: "Static Website Design & Development | Packages & Prices",
     description: DESCRIPTION,
     images: ["/ivoniz-og-image.webp"],
   },
@@ -192,7 +192,7 @@ export default function StaticWebsiteDevelopmentPage() {
                 Ivoniz offers static website design and development for small businesses, startups, clinics, consultants
                 and professionals across India. A static website is the quickest and most affordable way to get a
                 professional online presence: fast to load, secure, cheap to host and almost maintenance-free. Choose a
-                fixed-price package, from a 5-page site upward.
+                package, from a 5-page site upward.
               </p>
               <p className="mt-6 inline-flex items-baseline gap-3 rounded-full border border-white/15 px-5 py-2.5">
                 <span className="text-[13px] text-white/55">Static websites from</span>
@@ -245,7 +245,7 @@ export default function StaticWebsiteDevelopmentPage() {
           <Label>Pricing</Label>
           <Heading className="max-w-[760px]">Static website cost in India</Heading>
           <p className="mt-5 text-white/60 text-[16px] leading-relaxed max-w-[720px]">
-            Fixed-price static website development packages. What affects the price: number of pages, custom vs
+            Static website development packages. What affects the price: number of pages, custom vs
             template-based design, content writing, number of images, forms and integrations, and languages.
           </p>
 
@@ -463,7 +463,7 @@ export default function StaticWebsiteDevelopmentPage() {
             </h2>
             <ul className="mt-6 grid gap-3 flex-1">
               {[
-                "Fixed, transparent prices with no hidden costs",
+                "Transparent prices with no hidden costs",
                 "Fast delivery, from 5 days for a starter site",
                 "Clean, hand-coded pages that load fast and rank well",
                 <>Easy upgrade to <Link key="wp" href="/website-development/wordpress-website-development" className={LINK}>WordPress</Link>, <Link key="ec" href="/website-development/ecommerce-website-development" className={LINK}>ecommerce website development</Link> or a web app when you grow, plus <Link key="dm" href="/digital-marketing" className={LINK}>digital marketing packages</Link> to bring enquiries</>,
@@ -507,7 +507,7 @@ export default function StaticWebsiteDevelopmentPage() {
               Get your business online <span style={OUTLINE}>this week</span>
             </h2>
             <p className="mt-7 text-white/60 text-[16px] sm:text-[17px] leading-relaxed">
-              Tell us how many pages you need and send your logo and content. We&apos;ll confirm a fixed price and
+              Tell us how many pages you need and send your logo and content. We&apos;ll confirm the price and
               delivery date.
             </p>
             <div className="mt-8 flex flex-col sm:flex-row lg:flex-col xl:flex-row gap-3">

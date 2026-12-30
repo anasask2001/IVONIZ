@@ -24,11 +24,11 @@ const PATH = `${W}/website-development-company-saudi-arabia`;
 
 const page = {
   url: `https://ivoniz.com${PATH}`,
-  title: "Web Design & Development for Saudi Arabia | Ivoniz LLP",
-  ogTitle: "Web Design and Development for Saudi Arabia",
+  title: "Website Development Company for Saudi Arabia | Ivoniz LLP",
+  ogTitle: "Website Design and Development Company for Saudi Arabia",
   description:
-    "Web design and development for companies in Riyadh, Jeddah and the Eastern Province: supplier websites, catalogues and stores in Arabic and English.",
-  schemaName: "Web Design and Development for Saudi Arabian Businesses",
+    "Website development company for businesses in Riyadh, Jeddah and the Eastern Province: web design, supplier websites, catalogues and stores in Arabic and English.",
+  schemaName: "Website Development Company for Saudi Arabian Businesses",
   serviceType: "Website development",
   areaServed: [{ "@type": "City", name: "Riyadh" }, { "@type": "City", name: "Jeddah" }, { "@type": "City", name: "Al Khobar" }, { "@type": "Country", name: "Saudi Arabia" }],
   crumbs: [
@@ -36,7 +36,7 @@ const page = {
     { label: "Websites for Saudi Arabia", href: PATH },
   ],
   label: "Riyadh · Jeddah · Eastern Province",
-  h1: "Web Design and Development",
+  h1: "Website Development Company",
   h1Outline: "for Saudi Arabia",
   intro: (
     <>
@@ -106,7 +106,7 @@ const page = {
   costs: {
     label: "Cost",
     heading: "What to budget for a Saudi website",
-    intro: "We have no reliable published average for Saudi Arabia, so these are our own estimates of UAE market prices, not published figures or quotes, as a guide to scale. Your fixed quote can be in SAR or USD.",
+    intro: "We have no reliable published average for Saudi Arabia, so these are our own estimates of UAE market prices, not published figures or quotes, as a guide to scale. Your written quote can be in SAR or USD.",
     cols: ["Project", "UAE estimate", "Covers"],
     rows: [
       ["Company website", WP_DUBAI_RANGE, "Business pages, enquiry form, WhatsApp, basic SEO"],
@@ -125,7 +125,7 @@ const page = {
     heading: "How a Saudi project runs",
     steps: [
       ["Call in Saudi time", "Your buyers, products, languages and approval process. Riyadh is 2.5 hours behind India, so our working days overlap."],
-      ["Written scope", "Pages in each language, features, dates and a fixed price."],
+      ["Written scope", "Pages in each language, features, dates and a quote."],
       ["Structure and design", "Arabic and English screens designed side by side."],
       ["Build and content", "Catalogue, certificates and profile loaded, and Arabic checked by your reviewer."],
       ["Launch", "Domain and accounts in your company's name, both languages submitted to Google."],
@@ -134,7 +134,7 @@ const page = {
   form: {
     label: "Quote in SAR or USD",
     heading: "Tell us about your company",
-    text: "What you supply, who buys it, and whether your Arabic content is ready. We reply with questions, then a fixed quote.",
+    text: "What you supply, who buys it, and whether your Arabic content is ready. We reply with questions, then a written quote.",
     aside: "Team in Kozhikode, Kerala. No office in Saudi Arabia.",
     props: {
       idPrefix: "ksa",
@@ -160,12 +160,12 @@ const page = {
   faqs: [
     { q: "Have you built websites for Saudi companies?", a: "Yes. We designed and built the website for Technical Trade Co., a telecom, networking and industrial supplier in Al Khobar. It's live and linked on this page." },
     { q: "Are you a web development company in Riyadh or Jeddah?", a: "No, we have no office in either city. Our office is in Kozhikode, Kerala, India. We work with Saudi companies by video call and WhatsApp." },
-    { q: "How much does website design cost in Saudi Arabia?", a: `We have no reliable published average for the Kingdom. As a guide to scale, we estimate a company website in the UAE market at ${WP_DUBAI_RANGE} and a business catalogue at ${CATALOGUE_PACKAGES[1].aed}. We send a fixed quote in SAR or USD after a short call.` },
+    { q: "How much does website design cost in Saudi Arabia?", a: `We have no reliable published average for the Kingdom. As a guide to scale, we estimate a company website in the UAE market at ${WP_DUBAI_RANGE} and a business catalogue at ${CATALOGUE_PACKAGES[1].aed}. We send a written quote in SAR or USD after a short call.` },
     { q: "Does my website need to be in Arabic?", a: "If you sell to Saudi consumers, we'd strongly suggest it. For B2B, plan both languages. Ask a local adviser whether any language rules apply to your contracts, invoices and official documents." },
     { q: "Does Saudi e-commerce law apply to a store based abroad?", a: "It can. Article 2 of the E-Commerce Law covers sellers outside the Kingdom who offer products or services to consumers in it. A new Consumer Protection Law is due to replace it in 2027. Get legal advice for your own case." },
     { q: "Can you connect the website to ZATCA e-invoicing?", a: "The compliant invoices should come from your accounting or e-invoicing system. We connect the website so orders and VAT details reach that system correctly, provided it has an API or import option." },
   ],
-  relatedSlugs: ["website-for-saudi-arabia-qatar-gcc", "arabic-english-bilingual-website-guide", "what-a-business-website-should-include"],
+  relatedSlugs: ["website-for-saudi-arabia-qatar-gcc", "arabic-english-bilingual-website-guide", "what-a-business-website-should-include", "best-web-development-company-uae", "web-development-company-dubai-contact", "who-owns-your-website-domain-hosting"],
 };
 
 export const metadata = landingMetadata(page);

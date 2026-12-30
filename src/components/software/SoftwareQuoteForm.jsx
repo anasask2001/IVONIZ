@@ -119,7 +119,7 @@ export default function SoftwareQuoteForm() {
             <FaEnvelope aria-hidden="true" /> Send by email
           </button>
         </div>
-        <p className="mt-4 text-[13px] text-white/55">We call you back to understand your workflow, then send a scope and fixed quote.</p>
+        <p className="mt-4 text-[13px] text-white/55">We call you back to understand your workflow, then send a scope and written quote.</p>
       </div>
     </form>
   );

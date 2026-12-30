@@ -7,7 +7,7 @@ import { postMetadata } from "@/lib/blog";
    Primary: "reasons for cart abandonment" (autocomplete; also "how to
    reduce cart abandonment on shopify", "abandoned cart whatsapp message",
    "cart abandonment woocommerce"). Volumes not verified. NO abandonment-rate
-   statistics (none verified for India/UAE). WhatsApp recovery: needs
+   statistics for India/UAE (none verified); the global Baymard average is cited. WhatsApp recovery: needs
    consent + approved templates via the Business Platform (Meta rules, see
    #19). Lead path → Shopify UAE / WooCommerce pages.
    ════════════════════════════════════════════════════════════════ */
@@ -58,7 +58,9 @@ export default function Page() {
 
       <h2 id="normal">Some abandonment is normal</h2>
       <p>
-        Many people use the cart as a wishlist, compare prices, or get interrupted. You won&apos;t get every cart back, and
+        Many people use the cart as a wishlist, compare prices, or get interrupted. Across 50 studies,{" "}
+        <a href="https://baymard.com/blog/cart-abandonment-rate" target="_blank" rel="noopener noreferrer">Baymard Institute&apos;s cart abandonment research</a> puts
+        the average at about 70%. You won&apos;t get every cart back, and
         chasing every one aggressively annoys customers. The goal is to remove the reasons that are your store&apos;s fault,
         and gently remind the people who were genuinely close to buying.
       </p>

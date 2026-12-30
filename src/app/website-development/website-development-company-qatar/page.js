@@ -1,6 +1,6 @@
 import Link from "next/link";
 import LandingPage, { landingMetadata, LINK, LINK_DARK } from "@/components/site/LandingPage";
-import { WP_DUBAI_RANGE, WOO_PACKAGES, PORTAL_PACKAGES } from "@/components/ecommerce/costs";
+import { WP_DUBAI_RANGE, WP_PACKAGES, WOO_PACKAGES, PORTAL_PACKAGES } from "@/components/ecommerce/costs";
 
 /* ════════════════════════════════════════════════════════════════
    /website-development/website-development-company-qatar
@@ -17,11 +17,11 @@ const W = "/website-development";
 
 const page = {
   url: PAGE_URL,
-  title: "Website Development for Qatar Businesses | Ivoniz LLP",
-  ogTitle: "Website Design and Development for Qatar Businesses",
+  title: "Website Development Company for Qatar Businesses | Ivoniz LLP",
+  ogTitle: "Website Design and Development Company for Qatar Businesses",
   description:
-    "Website design and development for businesses in Doha and Qatar: company websites, online stores and portals in English and Arabic. Built remotely from Kerala.",
-  schemaName: "Website Development for Qatar Businesses",
+    "Website development company for businesses in Doha and Qatar: web design, company websites, online stores and portals in English and Arabic. Built remotely from Kerala.",
+  schemaName: "Website Development Company for Qatar Businesses",
   serviceType: "Website development",
   areaServed: [{ "@type": "City", name: "Doha" }, { "@type": "Country", name: "Qatar" }],
   crumbs: [
@@ -29,7 +29,7 @@ const page = {
     { label: "Websites for Qatar", href: `${W}/website-development-company-qatar` },
   ],
   label: "Websites · Online Stores · Doha and Qatar",
-  h1: "Website Development",
+  h1: "Website Development Company",
   h1Outline: "for Qatar Businesses",
   intro: (
     <>
@@ -78,7 +78,7 @@ const page = {
   costs: {
     label: "Cost",
     heading: "What a website costs for a Qatar business",
-    intro: "Typical Gulf market ranges, shown in AED as a guide. We send fixed quotes in QAR or USD.",
+    intro: "Typical Gulf market ranges, shown in AED as a guide. We send quotes in QAR or USD.",
     cols: ["Website", "Typical range (AED)", "Includes"],
     rows: [
       ["Company website", WP_DUBAI_RANGE, "Business pages, enquiry and WhatsApp, basic SEO"],
@@ -96,7 +96,7 @@ const page = {
     heading: "How a Qatar website project runs",
     steps: [
       ["Call and brief", "Your business, customers, languages and what the site must do."],
-      ["Fixed quote", "Pages, features and timeline in writing, in QAR or USD."],
+      ["Written quote", "Pages, features and timeline in writing, in QAR or USD."],
       ["Design", "Mobile and desktop designs you review and approve."],
       ["Build and content", "English and Arabic pages, store setup, WhatsApp and tracking."],
       ["Launch", "Domain and accounts in your name, Google set up, your team trained."],
@@ -104,7 +104,7 @@ const page = {
   },
   form: {
     heading: "Tell us about your Qatar business",
-    text: "What you do, who your customers are, and whether you need Arabic or an online store. We reply with questions and a fixed quote.",
+    text: "What you do, who your customers are, and whether you need Arabic or an online store. We reply with questions and a written quote.",
     aside: "Our team is in Kozhikode, Kerala. No office in Qatar; calls and WhatsApp in Gulf time.",
     props: {
       idPrefix: "qa",
@@ -126,13 +126,16 @@ const page = {
   faqHeading: "Websites in Qatar: questions",
   faqs: [
     { q: "Do you build websites for businesses in Qatar?", a: "Yes. We've built Gaming Qatar's Shopify store and work with Gulf businesses remotely, in English and Arabic, with calls in Gulf time." },
-    { q: "How much does a website cost in Qatar?", a: `As typical Gulf market ranges, a company website costs about ${WP_DUBAI_RANGE} and a starter online store ${WOO_PACKAGES[0].aed}. We send a fixed quote in QAR or USD after a short call.` },
+    { q: "How much does a website cost in Qatar?", a: `As typical Gulf market ranges, a company website costs about ${WP_DUBAI_RANGE} and a starter online store ${WOO_PACKAGES[0].aed}. We send a written quote in QAR or USD after a short call.` },
     { q: "Do you have an office in Qatar?", a: "No. Our team is in Kozhikode, Kerala, India, and works with Qatar businesses remotely." },
     { q: "Can you build an Arabic website?", a: "Yes. We build Arabic-only and bilingual English–Arabic sites with proper right-to-left layouts." },
     { q: "Shopify or WooCommerce for a Qatar store?", a: "Shopify is quicker to run with less maintenance; WooCommerce gives more control and no platform subscription. We recommend one after checking your products, payment needs and who will manage the store." },
     { q: "Who owns the website?", a: "Your company does: the domain, hosting, store account and content are set up in your name." },
+    { q: "Do you do web design for businesses in Doha?", a: "Yes. We design and build websites for Doha businesses remotely: you review mobile and desktop designs on a private link, and we talk on WhatsApp or video calls in Gulf working hours." },
+    { q: "How long does a website take for a Qatar business?", a: `As a guide, a starter business site takes ${WP_PACKAGES[0].time}, a larger company website ${WP_PACKAGES[1].time}, and a site with a custom design, several languages or advanced features ${WP_PACKAGES[2].time}. Arabic content and approvals usually decide the timeline.` },
+    { q: "How do I choose a website development company in Qatar?", a: "Send the same written brief to three or four companies, check live websites they've built, and compare the quotes line by line: pages, Arabic, features, hosting, support and who owns the accounts. Ask the same questions of us." },
   ],
-  relatedSlugs: ["website-for-saudi-arabia-qatar-gcc", "arabic-english-bilingual-website-guide", "best-ecommerce-platform-uae"],
+  relatedSlugs: ["website-for-saudi-arabia-qatar-gcc", "best-web-development-company-uae", "arabic-english-bilingual-website-guide", "best-ecommerce-platform-uae", "web-development-company-dubai-contact", "who-owns-your-website-domain-hosting"],
 };
 
 export const metadata = landingMetadata(page);

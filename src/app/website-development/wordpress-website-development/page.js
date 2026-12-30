@@ -29,7 +29,7 @@ import WordPressQuoteForm from "@/components/wordpress/WordPressQuoteForm";
 const PAGE_URL = "https://ivoniz.com/website-development/wordpress-website-development";
 const TITLE = "WordPress Development Company in India & Dubai | Ivoniz LLP";
 const DESCRIPTION =
-  "WordPress website development company for business websites in India and Dubai. Fast, SEO-ready sites, fixed quotes, or hire a WordPress developer. Get a quote.";
+  "WordPress website development company for business websites in India and Dubai. Fast, SEO-ready sites, clear quotes, or hire a WordPress developer. Get a quote.";
 
 export const metadata = {
   title: { absolute: TITLE },
@@ -88,7 +88,7 @@ const WHY_WP = [
 
 /* TODO before launch: confirm engagement models and add starting rates. */
 const ENGAGEMENTS = [
-  { model: "Fixed-price project", best: "A new website or redesign with clear scope" },
+  { model: "Project-based quote", best: "A new website or redesign with clear scope" },
   { model: "Monthly retainer (set hours)", best: "Regular updates, new pages, SEO fixes" },
   { model: "Dedicated developer", best: "Agencies and companies with continuous WordPress work" },
 ];
@@ -118,8 +118,8 @@ const [STARTER, CORPORATE] = WP_PACKAGES;
 const FAQS = [
   { q: "How much does WordPress website development cost in India?", a: `A starter WordPress business website typically costs ${STARTER.inr}, and a corporate site with custom design costs ${CORPORATE.inr} or more, depending on pages and features.` },
   { q: "How much does a WordPress website cost in Dubai?", a: `A bilingual WordPress business website in Dubai typically costs ${WP_DUBAI_RANGE}, depending on pages, Arabic content and integrations.` },
-  { q: "Do you do WordPress website design in Dubai?", a: "Yes, for Dubai and UAE businesses, remotely from our team in Kozhikode, Kerala. We design and build bilingual English and Arabic WordPress sites with calls in Gulf time and a fixed quote in AED." },
-  { q: "Can I hire a dedicated WordPress developer?", a: "Yes. You can hire an Ivoniz WordPress developer for a fixed project, a monthly retainer, or as a dedicated developer for ongoing work." },
+  { q: "Do you do WordPress website design in Dubai?", a: "Yes, for Dubai and UAE businesses, remotely from our team in Kozhikode, Kerala. We design and build bilingual English and Arabic WordPress sites with calls in Gulf time and a written quote in AED." },
+  { q: "Can I hire a dedicated WordPress developer?", a: "Yes. You can hire an Ivoniz WordPress developer for a single project, a monthly retainer, or as a dedicated developer for ongoing work." },
   { q: "How long does it take to build a WordPress website?", a: "A starter business website takes 2 to 3 weeks, and larger corporate sites take 3 to 6 weeks." },
   { q: "Will I be able to update the website myself?", a: "Yes. You can edit text, images, pages and blog posts from the WordPress dashboard, and we train your team at launch." },
   { q: "Is a WordPress website good for SEO?", a: "Yes. A well-built WordPress site with a lightweight theme, fast hosting and an SEO plugin gives Google everything it needs to rank your pages." },
@@ -226,7 +226,7 @@ export default function WordPressWebsiteDevelopmentPage() {
             <div className="p-7 sm:p-8 flex flex-col" style={GLASS}>
               <p className="text-[11px] font-bold tracking-[0.22em] uppercase text-white/55">Need a website</p>
               <p className="mt-3 text-[24px] text-white" style={{ fontFamily: OPEN_SANS, fontWeight: 300, letterSpacing: "-0.02em" }}>Build or redesign my WordPress site</p>
-              <p className="mt-2 text-[14.5px] text-white/55 leading-relaxed flex-1">Design, development and launch, with a fixed quote and timeline.</p>
+              <p className="mt-2 text-[14.5px] text-white/55 leading-relaxed flex-1">Design, development and launch, with a written quote and timeline.</p>
               <div className="mt-6 flex flex-wrap gap-3">
                 <PillLink href="#quote-website" solid label="Get a WordPress Website Quote" location="hero_website" />
                 <PillLink href={waLink(WA.talk)} external event="whatsapp_click" label="Talk to a WordPress Developer" location="hero_website" icon={<FaWhatsapp aria-hidden="true" />} />
@@ -247,7 +247,7 @@ export default function WordPressWebsiteDevelopmentPage() {
           <ul className="mt-10 flex flex-wrap gap-x-8 gap-y-3 text-[13.5px] text-white/55">
             <li className="flex items-center gap-2"><FaMapMarkerAlt aria-hidden="true" className="text-white/55" /> Main office in Palazhi, Kozhikode</li>
             <li className="flex items-center gap-2"><FaCheck aria-hidden="true" className="text-white/55" /> <Link href="/clients" className="hover:text-white underline underline-offset-4 decoration-white/20">Live client websites in India, UAE, Saudi Arabia and Qatar</Link></li>
-            <li className="flex items-center gap-2"><FaCheck aria-hidden="true" className="text-white/55" /> Fixed quotes, one point of contact</li>
+            <li className="flex items-center gap-2"><FaCheck aria-hidden="true" className="text-white/55" /> Written quotes, one point of contact</li>
           </ul>
         </div>
       </section>
@@ -311,7 +311,7 @@ export default function WordPressWebsiteDevelopmentPage() {
             <Heading>Hire a WordPress developer</Heading>
             <p className="mt-6 text-white/60 text-[16px] leading-relaxed">
               Need ongoing WordPress help rather than a single project? Hire a dedicated WordPress developer from Ivoniz
-              by the hour, by the month, or for a fixed project. It suits agencies that need white-label support and
+              by the hour, by the month, or for a single project. It suits agencies that need white-label support and
               businesses with regular updates, new pages or plugin work.
             </p>
             <div className="mt-8 flex flex-col sm:flex-row lg:flex-col xl:flex-row gap-3">
@@ -443,7 +443,8 @@ export default function WordPressWebsiteDevelopmentPage() {
               We build bilingual English–Arabic WordPress websites with RTL layouts, hosting close to Gulf visitors,
               WhatsApp Business links and UAE payment gateways, for businesses in Dubai, Abu Dhabi, Saudi Arabia, Qatar
               and Oman. We have no office in the Gulf: we work remotely from Kozhikode, quote in AED (a bilingual
-              business site typically costs {WP_DUBAI_RANGE}) and schedule calls in Gulf time.
+              business site typically costs {WP_DUBAI_RANGE}) and schedule calls in Gulf time. Details, costs and timelines:{" "}
+              <Link href="/website-development/wordpress-development-dubai" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-white">WordPress development for Dubai</Link>.
             </p>
             <div className="mt-8">
               <PillLink href={waLink(WA.dubai)} external solid event="whatsapp_click" label="Talk to Our WordPress Team in Gulf Time" location="gcc_block" icon={<FaWhatsapp aria-hidden="true" />} />
@@ -499,7 +500,7 @@ export default function WordPressWebsiteDevelopmentPage() {
               "WordPress, WooCommerce and custom development under one team, so you get honest platform advice",
               "Lightweight builds with fewer plugins and faster pages",
               <>SEO built in at launch, plus <Link key="lseo" href="/digital-marketing/seo-services/local-seo-services" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-white">local SEO</Link> to get found on Google Maps</>,
-              "Fixed quotes and a single point of contact",
+              "Written quotes and a single point of contact",
               "You own the domain, content and code",
             ].map((t, i) => (
               <li key={i} className="flex items-baseline gap-6 border-b border-white/10 py-6">
@@ -543,7 +544,7 @@ export default function WordPressWebsiteDevelopmentPage() {
             </h2>
             <p className="mt-7 text-white/60 text-[16px] sm:text-[17px] leading-relaxed">
               Tell us about your business, how many pages you need and where your customers are. We&apos;ll send a
-              fixed quote and timeline.
+              written quote and timeline.
             </p>
             <p className="mt-6 text-[14px] text-white/50">
               Prefer to talk?{" "}

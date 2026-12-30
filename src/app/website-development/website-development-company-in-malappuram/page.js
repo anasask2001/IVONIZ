@@ -91,7 +91,7 @@ const page = {
   },
   form: {
     heading: "Tell us about your business",
-    text: "What you do, where you are in Malappuram, and what you want the website to do. We reply with questions and a fixed quote.",
+    text: "What you do, where you are in Malappuram, and what you want the website to do. We reply with questions and a written quote.",
     aside: "Offices: main office in Palazhi and a workspace at HiLITE Business Park, both in Kozhikode. No separate Malappuram office.",
     props: {
       idPrefix: "mlp",
@@ -111,7 +111,7 @@ const page = {
   faqHeading: "Malappuram websites: questions",
   faqs: [
     { q: "Do you have an office in Malappuram?", a: "No. Our offices are in Kozhikode: the main office in Palazhi and a workspace at HiLITE Business Park. We work with Malappuram businesses in person or online, and four of our clients are in the district: Rivaura Hospital in Areekode, Danthika Dental Zone and Nizra Gold and Diamonds in Kondotty, and Arlocks Gents Wear in Kooriyad." },
-    { q: "How much does a website cost in Malappuram?", a: `The same as elsewhere in Kerala. Typical market ranges start from ${STATIC_PACKAGES[0].inr} for a small static site and ${WP_PACKAGES[0].inr} for a WordPress business site. We send a fixed written quote after a short meeting.` },
+    { q: "How much does a website cost in Malappuram?", a: `The same as elsewhere in Kerala. Typical market ranges start from ${STATIC_PACKAGES[0].inr} for a small static site and ${WP_PACKAGES[0].inr} for a WordPress business site. We send a written quote after a short meeting.` },
     { q: "Can you come to our shop or hospital for the meeting?", a: "Yes, for the first meeting we can come to you in Malappuram district. After that, most of the work runs on WhatsApp and a private review link." },
     { q: "Do you also set up Google Maps for our business?", a: "Yes. We check or set up your Google Business Profile so the name, address, phone and hours match the website." },
     { q: "Who owns the website after it's built?", a: "You do. The domain and hosting are registered in your name, and we hand over all logins at launch." },

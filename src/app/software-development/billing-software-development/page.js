@@ -321,7 +321,7 @@ export default function BillingSoftwarePage() {
           </div>
           <ul className="grid sm:grid-cols-2 gap-3">
             {[
-              ["Does it keep up with GST changes?", "Rates, HSN rules and e-invoicing limits change. Updates should be included, not charged as extras."],
+              ["Does it keep up with GST changes?", <>Rates, HSN rules and <a href="https://einvoice1.gst.gov.in/" target="_blank" rel="noopener noreferrer" className={LINK}>GST e-invoicing</a> limits change. Updates should be included, not charged as extras.</>],
               ["What happens when the internet goes down?", "A busy counter can't wait. Check that billing continues offline and syncs later."],
               ["Where is your data backed up?", "Ask how often backups run and how quickly your data can be restored after a system failure."],
               ["Who answers when billing stops?", "A local number you can call or WhatsApp during shop hours matters more than a ticket system."],

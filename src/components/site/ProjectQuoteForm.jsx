@@ -28,7 +28,7 @@ const STR = {
     name: "Name", phone: "Phone / WhatsApp (with country code)", email: "Email", site: "Current website (optional)", details: "Details (optional)",
     errPlace: "Please choose where your business is.", errContact: "Please add your name and a phone number or email so we can reply.",
     wa: "Send on WhatsApp", mail: "Send by email",
-    note: "Your details go straight to our team. We reply with questions about scope, then a fixed written quote.",
+    note: "Your details go straight to our team. We reply with questions about scope, then a written quote.",
     noteStrict: "This opens WhatsApp or your email app with your details filled in. Press send there to reach us.",
   },
   ar: {

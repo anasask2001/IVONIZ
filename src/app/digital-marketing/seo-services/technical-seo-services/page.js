@@ -102,7 +102,7 @@ const PROCESS = [
 
 const FAQS = [
   { q: "What is technical SEO?", a: "Technical SEO is improving your website's infrastructure (speed, crawling, indexing, structure, mobile usability and structured data) so search engines can find, understand and rank your pages." },
-  { q: "How much does a technical SEO audit cost?", a: "It depends mainly on the size of your site. Small and medium websites cost less; larger and ecommerce sites are priced by the number of pages. Our Audit + Fix packages include implementation. Send your website for a free speed check and we'll quote a fixed price." },
+  { q: "How much does a technical SEO audit cost?", a: "It depends mainly on the size of your site. Small and medium websites cost less; larger and ecommerce sites are priced by the number of pages. Our Audit + Fix packages include implementation. Send your website for a free speed check and we'll send you a quote." },
   { q: "Do you fix the issues or only report them?", a: "We fix them. Our developers implement the changes on your website, then re-check everything with PageSpeed Insights and Google Search Console." },
   { q: "How long does a technical SEO audit take?", a: "Most audits take 5 to 10 working days, depending on the size of your site. Fixes usually follow within 1 to 3 weeks." },
   { q: "Will technical SEO improve my rankings?", a: "Fixing technical problems removes what is holding your site back, so your content can rank. Most sites see faster pages and better crawling quickly, and ranking gains over the following months, depending on how serious the issues were and on your content and links." },
@@ -256,7 +256,7 @@ export default function TechnicalSeoServicesPage() {
               <h3 className="text-white" style={{ fontFamily: OPEN_SANS, fontWeight: 300, fontSize: "clamp(22px,2.2vw,30px)", lineHeight: 1.15, letterSpacing: "-0.03em" }}>Core Web Vitals, in plain language</h3>
               <p className="mt-4 text-[14.5px] text-white/60 leading-relaxed">
                 Google measures three things about how your pages feel to real visitors, and uses them in ranking. These
-                are the targets a page needs to pass on mobile.
+                are the <a href="https://web.dev/articles/vitals" target="_blank" rel="noopener noreferrer" className={LINK}>Core Web Vitals targets</a> a page needs to pass on mobile.
               </p>
             </div>
             <dl className="grid sm:grid-cols-3 gap-3">

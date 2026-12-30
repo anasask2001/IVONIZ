@@ -491,7 +491,7 @@ export default function CatalogueWebsiteDevelopmentPage() {
               "Fast, mobile-first pages with SEO-friendly product URLs",
               <>Showroom traffic too: <Link key="lseo" href="/digital-marketing/seo-services/local-seo-services" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-white">get found on Google Maps</Link> with local SEO</>,
               "A clear upgrade path to full ecommerce when you're ready",
-              "Clear fixed quotes and a single point of contact",
+              "Clear written quotes and a single point of contact",
             ].map((t, i) => (
               <li key={i} className="flex items-center gap-5 border-b border-white/10 py-6">
                 <FaCheck aria-hidden="true" className="shrink-0 text-[13px] text-white/50" />
@@ -510,7 +510,7 @@ export default function CatalogueWebsiteDevelopmentPage() {
             <Heading>Tell us about your catalogue</Heading>
             <p className="mt-6 text-[16px] text-white/60 leading-relaxed">
               Roughly how many products you have, how buyers order today, and whether you have product photos. We reply
-              with questions, then a fixed written quote.
+              with questions, then a written quote.
             </p>
           </div>
           <ProjectQuoteForm
