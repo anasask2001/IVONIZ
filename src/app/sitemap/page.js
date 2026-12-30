@@ -193,7 +193,7 @@ export default function SiteMapPage() {
           </section>
         ))}
 
-        <p className="mt-2 pt-8 border-t border-black/10 text-[13px] text-black/50">
+        <p className="mt-2 pt-8 border-t border-black/10 text-[13px] text-black/60">
           For search engines: <a href="/sitemap.xml" className="underline underline-offset-4 hover:text-black">sitemap.xml</a>
         </p>
       </div>

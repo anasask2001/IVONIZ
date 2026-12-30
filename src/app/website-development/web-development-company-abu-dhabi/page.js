@@ -56,7 +56,7 @@ const ChooseSection = (
       <ol className="border-t border-black/10">
         {CHECKS.map(([t, d], i) => (
           <li key={t} className="border-b border-black/10 py-5 grid grid-cols-[36px_1fr] gap-3">
-            <span className="text-[13px] font-semibold text-black/40 tabular-nums pt-0.5">{String(i + 1).padStart(2, "0")}</span>
+            <span className="text-[13px] font-semibold text-black/60 tabular-nums pt-0.5">{String(i + 1).padStart(2, "0")}</span>
             <div>
               <h3 className="text-[17px] text-black" style={{ fontFamily: OPEN_SANS, fontWeight: 500 }}>{t}</h3>
               <p className="mt-1 text-[15px] text-black/60 leading-relaxed">{d}</p>

@@ -268,7 +268,7 @@ export default function SocialMediaManagementPage() {
             <p className="text-[12px] font-semibold tracking-[0.16em] uppercase text-white/60 pt-0.5">Not included</p>
             <ul className="grid gap-2 text-[14.5px] text-white/70">
               {NOT_INCLUDED.map((t) => (
-                <li key={t} className="flex gap-3"><FaTimes aria-hidden="true" className="shrink-0 mt-1.5 text-[11px] text-white/45" />{t}</li>
+                <li key={t} className="flex gap-3"><FaTimes aria-hidden="true" className="shrink-0 mt-1.5 text-[11px] text-white/60" />{t}</li>
               ))}
               <li className="text-white/55">Prices exclude GST/VAT.</li>
             </ul>

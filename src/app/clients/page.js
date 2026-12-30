@@ -204,7 +204,7 @@ export default function ClientsPage() {
                   </figure>
                   <div className="flex flex-col gap-6 md:pt-4">
                     <div>
-                      <p className="text-[11px] font-bold tracking-[0.2em] uppercase text-white/45">{[c.category, c.location].filter(Boolean).join(" · ")}</p>
+                      <p className="text-[11px] font-bold tracking-[0.2em] uppercase text-white/60">{[c.category, c.location].filter(Boolean).join(" · ")}</p>
                       <h3 className="mt-2 text-white" style={{ fontFamily: OPEN_SANS, fontWeight: 300, fontSize: "clamp(24px,2.4vw,32px)", letterSpacing: "-0.02em" }}>{c.title}</h3>
                       <p className="mt-3 text-white/65 text-[16px] leading-relaxed max-w-[640px]">
                         We designed and built the {c.title} website.{c.review.name && <> In the video, {c.review.name}{c.review.role ? `, ${c.review.role.toLowerCase()} of ${c.review.org},` : ","} talks about working with Ivoniz.</>}

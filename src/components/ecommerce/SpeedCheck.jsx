@@ -46,7 +46,7 @@ export default function SpeedCheck() {
           onChange={(e) => setUrl(e.target.value)}
           aria-invalid={!!error}
           aria-describedby={error ? "store-url-error" : "store-url-hint"}
-          className="flex-1 min-w-0 h-13 px-5 rounded-full bg-white/[0.06] border border-white/15 text-white text-[15px] placeholder:text-white/35 focus:outline-none focus:border-white/50"
+          className="flex-1 min-w-0 h-13 px-5 rounded-full bg-white/[0.06] border border-white/15 text-white text-[15px] placeholder:text-white/60 focus:outline-none focus:border-white/50"
         />
         <button
           type="submit"

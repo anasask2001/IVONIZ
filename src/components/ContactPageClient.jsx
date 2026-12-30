@@ -298,7 +298,7 @@ export default function ContactPageClient() {
 
             {/* Required notice when the floating reCAPTCHA badge is hidden (see globals.css) */}
             {recaptchaEnabled() && (
-              <p className="mt-4 text-[12px] leading-relaxed text-white/45">
+              <p className="mt-4 text-[12px] leading-relaxed text-white/60">
                 Protected by reCAPTCHA. Google&apos;s{" "}
                 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-white">Privacy Policy</a> and{" "}
                 <a href="https://policies.google.com/terms" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-white">Terms of Service</a> apply.

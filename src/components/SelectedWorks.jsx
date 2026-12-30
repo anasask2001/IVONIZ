@@ -78,7 +78,7 @@ export default function SelectedWorks({ works }) {
             </div>
             <FiArrowUpRight
               aria-hidden="true"
-              className="shrink-0 mt-1 text-[17px] text-black/40 transition-[transform,color] duration-300 group-hover:text-black group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+              className="shrink-0 mt-1 text-[17px] text-black/60 transition-[transform,color] duration-300 group-hover:text-black group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
             />
           </div>
         </Link>

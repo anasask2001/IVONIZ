@@ -344,7 +344,7 @@ export default function SocialMediaMarketingPage() {
                 "Monthly packages with everything agreed up front",
                 "Reporting on leads and results, not just likes",
               ].map((t) => (
-                <li key={t} className="flex gap-3"><FaCheck aria-hidden="true" className="shrink-0 mt-1.5 text-[12px] text-black/45" />{t}</li>
+                <li key={t} className="flex gap-3"><FaCheck aria-hidden="true" className="shrink-0 mt-1.5 text-[12px] text-black/60" />{t}</li>
               ))}
             </ul>
           </div>

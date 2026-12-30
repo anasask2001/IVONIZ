@@ -296,15 +296,17 @@ export default function Home() {
               { value: CLIENT_STATS.gcc,       label: "Clients in the GCC" },
               { value: CLIENT_STATS.countries, label: "Countries" },
             ].map(({ value, label }, i) => (
-              <Reveal key={label} y={24} delay={i * 0.08}>
-                <div
-                  className={`flex flex-col pt-8 pb-8 lg:pb-2 ${i % 2 ? "pl-6 border-l border-black/10" : "pr-6"} ${i > 1 ? "border-t border-black/10 lg:border-t-0" : ""} ${i === 2 ? "lg:pl-8 lg:border-l" : ""} ${i > 0 ? "lg:pl-8" : ""}`}
-                >
-                  <dd className="m-0 order-first leading-none tabular-nums" style={{ ...DISPLAY, fontSize: "clamp(56px, calc(4vw + 32px), 104px)" }}>
-                    {value}
-                  </dd>
-                  <dt className="mt-4 text-[15px] sm:text-[16px] text-black/55">{label}</dt>
-                </div>
+              <Reveal
+                key={label}
+                y={24}
+                delay={i * 0.08}
+                className={`flex flex-col pt-8 pb-8 lg:pb-2 ${i % 2 ? "pl-6 border-l border-black/10" : "pr-6"} ${i > 1 ? "border-t border-black/10 lg:border-t-0" : ""} ${i === 2 ? "lg:pl-8 lg:border-l" : ""} ${i > 0 ? "lg:pl-8" : ""}`}
+              >
+                {/* dt before dd for valid markup; order-first keeps the number on top */}
+                <dt className="mt-4 text-[15px] sm:text-[16px] text-black/55">{label}</dt>
+                <dd className="m-0 order-first leading-none tabular-nums" style={{ ...DISPLAY, fontSize: "clamp(56px, calc(4vw + 32px), 104px)" }}>
+                  {value}
+                </dd>
               </Reveal>
             ))}
           </dl>
@@ -447,9 +449,9 @@ export default function Home() {
                     {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                     className="group flex items-center justify-between gap-6 py-4"
                   >
-                    <span className="text-[11px] font-bold tracking-[0.2em] uppercase text-white/45 w-24 shrink-0">{k}</span>
+                    <span className="text-[11px] font-bold tracking-[0.2em] uppercase text-white/60 w-24 shrink-0">{k}</span>
                     <span className="flex-1 text-[15px] text-white/85 group-hover:text-white">{v}</span>
-                    <span aria-hidden="true" className="text-white/40 group-hover:text-white group-hover:translate-x-0.5 transition-transform">›</span>
+                    <span aria-hidden="true" className="text-white/60 group-hover:text-white group-hover:translate-x-0.5 transition-transform">›</span>
                   </a>
                 </li>
               ))}

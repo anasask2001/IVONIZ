@@ -356,7 +356,7 @@ export default function SeoAuditServicesPage() {
           <ul className="grid gap-3">
             {RECEIVE.map((t) => (
               <li key={t} className="rounded-2xl bg-white border border-black/10 p-5 flex gap-4 text-[15.5px] text-black/80">
-                <FaCheck aria-hidden="true" className="shrink-0 mt-1 text-[13px] text-black/45" />{t}
+                <FaCheck aria-hidden="true" className="shrink-0 mt-1 text-[13px] text-black/60" />{t}
               </li>
             ))}
           </ul>

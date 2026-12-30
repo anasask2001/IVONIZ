@@ -247,7 +247,7 @@ html[data-popup-open] .chat-root { display: none; }
 .article li::marker { color: rgba(0,0,0,0.4); }
 .article .table-wrap { overflow-x: auto; border: 1px solid rgba(0,0,0,0.1); border-radius: 14px; margin-top: 1.4em; }
 .article table { width: 100%; min-width: 520px; border-collapse: collapse; font-size: 15px; line-height: 1.5; text-align: left; }
-.article caption { caption-side: bottom; padding: 10px 16px; font-size: 13px; color: rgba(0,0,0,0.5); text-align: left; }
+.article caption { caption-side: bottom; padding: 10px 16px; font-size: 13px; color: rgba(0,0,0,0.6); text-align: left; }
 .article thead th { background: #f5f5f7; font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(0,0,0,0.55); padding: 12px 16px; }
 .article tbody th, .article tbody td { padding: 13px 16px; border-top: 1px solid rgba(0,0,0,0.08); vertical-align: top; }
 .article tbody th { font-weight: 400; color: #000; }

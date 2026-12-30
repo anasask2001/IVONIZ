@@ -78,7 +78,7 @@ function CountryPicker({ value, onChange }) {
       >
         <Flag code={current.iso} size={20} />
         <span className="tabular-nums">{current.dial}</span>
-        <FiChevronDown aria-hidden="true" className={`text-black/45 transition-transform ${open ? "rotate-180" : ""}`} />
+        <FiChevronDown aria-hidden="true" className={`text-black/60 transition-transform ${open ? "rotate-180" : ""}`} />
       </button>
       {open && (
         <ul
@@ -96,7 +96,7 @@ function CountryPicker({ value, onChange }) {
               >
                 <Flag code={c.iso} size={22} />
                 <span className="flex-1">{c.name}</span>
-                <span className="text-black/50 tabular-nums">{c.dial}</span>
+                <span className="text-black/60 tabular-nums">{c.dial}</span>
                 {c.iso === current.iso && <FiCheck aria-hidden="true" className="text-black/70" />}
               </button>
             </li>
@@ -363,7 +363,7 @@ export default function LeadPopup() {
                   </button>
                 </div>
 
-                <p className="m-0 text-center text-[12.5px] text-black/45">
+                <p className="m-0 text-center text-[12.5px] text-black/60">
                   WhatsApp opens with your details filled in. Email goes straight to our team.
                 </p>
               </form>

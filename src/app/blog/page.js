@@ -76,7 +76,7 @@ export default function BlogIndexPage() {
             {POSTS.map((p) => (
               <li key={p.slug} className="border-b border-black/10">
                 <Link href={`/blog/${p.slug}`} className="group grid md:grid-cols-[180px_1fr_auto] gap-3 md:gap-10 py-8 sm:py-10 items-start">
-                  <p className="text-[12px] font-bold tracking-[0.18em] uppercase text-black/50 pt-1.5">
+                  <p className="text-[12px] font-bold tracking-[0.18em] uppercase text-black/60 pt-1.5">
                     {p.topic} · {p.market}
                   </p>
                   <div>
@@ -84,7 +84,7 @@ export default function BlogIndexPage() {
                       {p.title}
                     </h2>
                     <p className="mt-3 text-[15.5px] text-black/60 leading-relaxed max-w-[760px]">{p.excerpt}</p>
-                    <p className="mt-4 text-[13px] text-black/50">
+                    <p className="mt-4 text-[13px] text-black/60">
                       <time dateTime={p.updated}>{formatDate(p.updated)}</time> · {p.minutes} min read
                     </p>
                   </div>

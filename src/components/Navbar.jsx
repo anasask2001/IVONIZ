@@ -514,7 +514,7 @@ export default function Navbar() {
                   <details className="group/svc">
                     <summary className={`${row} cursor-pointer list-none [&::-webkit-details-marker]:hidden text-white/80 hover:text-white active:bg-white/[0.06] group-open/svc:text-white`}>
                       {item.label}
-                      <ChevronDown className="h-5 w-5 text-white/45 transition-transform duration-300 ease-[cubic-bezier(0.32,0.72,0,1)] group-open/svc:rotate-180" />
+                      <ChevronDown className="h-5 w-5 text-white/60 transition-transform duration-300 ease-[cubic-bezier(0.32,0.72,0,1)] group-open/svc:rotate-180" />
                     </summary>
                     <div className="px-1 pt-1 pb-2 space-y-2">
                       {servicesCols.map((col) => (
@@ -525,7 +525,7 @@ export default function Navbar() {
                         >
                           <summary className="flex items-center justify-between min-h-[52px] px-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden text-[16.5px] font-medium text-white/90 active:bg-white/[0.05]">
                             {col.title}
-                            <ChevronDown className="h-4 w-4 text-white/40 transition-transform duration-300 ease-[cubic-bezier(0.32,0.72,0,1)] group-open/col:rotate-180" />
+                            <ChevronDown className="h-4 w-4 text-white/60 transition-transform duration-300 ease-[cubic-bezier(0.32,0.72,0,1)] group-open/col:rotate-180" />
                           </summary>
                           <ul className="border-t border-white/[0.07] divide-y divide-white/[0.06]">
                             {col.href && (

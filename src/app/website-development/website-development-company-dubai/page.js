@@ -263,7 +263,7 @@ export default function WebsiteDubaiPage() {
                   <tr key={q} className="border-t border-black/8 align-top">
                     <th scope="row" className="px-5 py-4 font-medium text-[15px] text-black">{q}</th>
                     <td className="px-5 py-4 text-[15px] text-black/65">{good}</td>
-                    <td className="px-5 py-4 text-[15px] text-black/50">{bad}</td>
+                    <td className="px-5 py-4 text-[15px] text-black/60">{bad}</td>
                   </tr>
                 ))}
               </tbody>

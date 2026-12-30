@@ -18,7 +18,7 @@ export default function DeviceShots({ devices, title }) {
   const { laptop, tablet, mobile } = devices;
   return (
     <figure className="m-0">
-      <figcaption className="text-[11px] font-bold tracking-[0.2em] uppercase text-white/45">
+      <figcaption className="text-[11px] font-bold tracking-[0.2em] uppercase text-white/60">
         The live site on laptop, tablet and mobile
       </figcaption>
 

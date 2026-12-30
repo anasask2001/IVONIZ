@@ -279,7 +279,7 @@ export default function CalicutWebsiteDevelopmentPage() {
                         <FaMapMarkerAlt aria-hidden="true" className="text-[11px]" /> {c.location} · {domainOf(c.url)}
                       </p>
                     </div>
-                    <FiArrowUpRight aria-hidden="true" className="shrink-0 mt-1 text-[18px] text-black/50 group-hover:text-black" />
+                    <FiArrowUpRight aria-hidden="true" className="shrink-0 mt-1 text-[18px] text-black/60 group-hover:text-black" />
                   </div>
                 </a>
                 <p className="mt-2 text-[14px] text-black/60 leading-relaxed">{c.about}</p>

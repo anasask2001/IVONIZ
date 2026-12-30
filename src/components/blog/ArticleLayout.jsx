@@ -88,7 +88,7 @@ export default function ArticleLayout({ slug, toc = [], faqs = [], related = [],
         <div className="mx-auto max-w-[1100px] grid lg:grid-cols-[220px_1fr] gap-10 lg:gap-16">
           {toc.length > 0 && (
             <nav aria-label="On this page" className="lg:sticky lg:top-28 self-start">
-              <p className="text-[11px] font-bold tracking-[0.2em] uppercase text-black/50">On this page</p>
+              <p className="text-[11px] font-bold tracking-[0.2em] uppercase text-black/60">On this page</p>
               <ol className="mt-4 grid gap-2.5 text-[14px] border-l border-black/10 pl-4">
                 {toc.map((t) => (
                   <li key={t.id}><a href={`#${t.id}`} className="text-black/60 hover:text-black leading-snug block">{t.label}</a></li>
@@ -100,7 +100,7 @@ export default function ArticleLayout({ slug, toc = [], faqs = [], related = [],
             {children}
             {sources.length > 0 && (
               <div className="mt-12 pt-6 border-t border-black/10">
-                <p className="text-[12px] font-bold tracking-[0.18em] uppercase text-black/50">Sources</p>
+                <p className="text-[12px] font-bold tracking-[0.18em] uppercase text-black/60">Sources</p>
                 <ul className="mt-3 !list-none !pl-0 grid gap-1.5 text-[14px]">
                   {sources.map(([label, href]) => (
                     <li key={href}><a href={href} target="_blank" rel="noopener noreferrer">{label}</a></li>

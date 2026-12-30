@@ -127,7 +127,7 @@ export const CLIENTS = [
     tech: ["Next.js","React"],
     services: ["Website design","Website development","Mobile-responsive build","On-page SEO setup"],
     category: "Water Trading",
-    location: "UAE",
+    location: "Dubai, UAE",
     region: "gcc",
     url: "https://www.skypurewater.com/",
     gradient: "linear-gradient(135deg, #0284c7 0%, #082f49 100%)",
@@ -141,7 +141,7 @@ export const CLIENTS = [
     tech: ["Next.js","React"],
     services: ["Website design","Website development","Mobile-responsive build","On-page SEO setup"],
     category: "Engineering & IT Solutions",
-    location: "Saudi Arabia",
+    location: "Al Khobar, Saudi Arabia",
     region: "gcc",
     url: "https://techtrade.sa/",
     gradient: "linear-gradient(135deg, #1e3a8a 0%, #020617 100%)",
@@ -155,7 +155,7 @@ export const CLIENTS = [
     tech: null,
     services: ["Website design","Website development","Mobile-responsive build","On-page SEO setup"],
     category: "Business Consulting",
-    location: "UAE",
+    location: "Sharjah, UAE",
     region: "gcc",
     url: "https://www.capitalcoreuae.com/",
     gradient: "linear-gradient(135deg, #525252 0%, #171717 100%)",
@@ -197,7 +197,7 @@ export const CLIENTS = [
     tech: null,
     services: ["Website design","Website development","Mobile-responsive build","On-page SEO setup"],
     category: "Business Consulting",
-    location: "UAE",
+    location: "Dubai, UAE",
     region: "gcc",
     url: "https://docviewbs.com/",
     gradient: "linear-gradient(135deg, #4338ca 0%, #1e1b4b 100%)",
@@ -211,7 +211,7 @@ export const CLIENTS = [
     tech: ["Next.js","React"],
     services: ["Website design","Website development","Mobile-responsive build","On-page SEO setup"],
     category: "General Trading",
-    location: "UAE",
+    location: "Dubai, UAE",
     region: "gcc",
     url: "https://elnyca.ae/",
     gradient: "linear-gradient(135deg, #b91c1c 0%, #450a0a 100%)",
@@ -257,7 +257,8 @@ export const clientBySlug = (slug) => CLIENTS.find((c) => c.slug === slug);
 
 /* Verifiable headline numbers, computed from the list above so they can't
    drift. Used instead of unverified "1000+ websites / 5+ years" style stats. */
-const COUNTRY = (c) => (c.region === "kerala" ? "India" : c.region === "gcc" ? c.location : null);
+/* GCC locations are "City, Country" or just "Country"; count the country part. */
+const COUNTRY = (c) => (c.region === "kerala" ? "India" : c.region === "gcc" ? c.location?.split(",").pop().trim() : null);
 export const CLIENT_STATS = {
   total: CLIENTS.length,
   kerala: CLIENTS.filter((c) => c.region === "kerala").length,
