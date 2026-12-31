@@ -48,7 +48,7 @@ const SECTIONS = [
       ["Catalogue Website Development", `${W}/catalogue-website-development`],
       ["Web Portal Development", `${W}/web-portal-development`],
       ["Website Development in Calicut", `${W}/best-website-development-company-in-calicut`],
-      ["Websites for Dubai Businesses", `${W}/website-development-company-dubai`],
+      ["Website Design in Dubai", `${W}/website-development-company-dubai`],
       ["Web Development for Abu Dhabi", `${W}/web-development-company-abu-dhabi`],
       ["Real Estate Websites", `${W}/real-estate-website-development`],
       ["Website Maintenance", `${W}/website-maintenance-services`],

@@ -7,6 +7,7 @@ import Reveal from "@/components/home/Reveal";
 import TextReveal from "@/components/home/TextReveal";
 import { FiArrowUpRight } from "react-icons/fi";
 import Footer from "@/components/Footer";
+import Testimonials from "@/components/home/Testimonials";
 import LazyVideo from "@/components/LazyVideo";
 import HeroVideo from "@/components/home/HeroVideo";
 import { webPageSchema, ORG_ID, organizationSchema } from "@/lib/schema";
@@ -232,7 +233,7 @@ export default function Home() {
             </h1>
             {/* Simple glass pills: white primary, clear secondary */}
             <div className="flex flex-wrap gap-3">
-              <Link href="#quote" className="lg-cta lg-cta-primary">Get a quote</Link>
+              <Link href="/contact" className="lg-cta lg-cta-primary">Get a quote</Link>
               <a
                 href={waLink("Hi Ivoniz, I'd like to discuss a project.")}
                 target="_blank"
@@ -370,55 +371,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── CLIENT REVIEW — real video review (same as /clients) ── */}
-      {REVIEW && (
-        <section className="py-20 sm:py-28 lg:py-32 px-5 sm:px-6 lg:px-10 xl:px-16 bg-[#f8f8f8]">
-          <div className="mx-auto max-w-[1120px]">
-            <div className="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
-              <div className="flex items-center justify-center gap-2.5 mb-5">
-                <span className="text-[10px] text-black" style={{ lineHeight: 1 }} aria-hidden="true">▶</span>
-                <span className="text-[12px] sm:text-[11px] font-bold tracking-[0.22em] uppercase text-black/55">Client Review</span>
-              </div>
-              <h2 className="text-black" style={{ ...DISPLAY, fontSize: "clamp(32px, calc(2vw + 20px), 52px)" }}>
-                In their <span style={OUT_DARK}>own words</span>
-              </h2>
-              <p className="mt-5 text-[16px] sm:text-[17px] text-black/60 leading-relaxed">
-                We built the website for {REVIEW.review.org} and design its Instagram content. Here&apos;s {REVIEW.review.name} on working with Ivoniz.
-              </p>
-            </div>
-
-            <div className="grid md:grid-cols-[minmax(0,330px)_1fr] gap-10 lg:gap-16 items-center">
-              <figure className="m-0">
-                <div className="mx-auto w-full max-w-[300px] md:max-w-none rounded-[34px] bg-white border border-black/[0.08] p-2.5 shadow-[0_2px_4px_rgba(0,0,0,0.04),0_30px_60px_-24px_rgba(0,0,0,0.28)]">
-                  <video
-                    className="block w-full rounded-[26px] bg-black"
-                    style={{ aspectRatio: "9/16" }}
-                    src={`${REVIEW.review.video}#t=0.5`}
-                    controls
-                    playsInline
-                    preload="metadata"
-                    aria-label={`Video review from ${REVIEW.review.name}, ${REVIEW.review.org}`}
-                  />
-                </div>
-              </figure>
-
-              <div className="text-center md:text-left">
-                <p className="text-[13px] font-semibold tracking-[0.16em] uppercase text-black/55">{REVIEW.category}</p>
-                <p className="mt-3 text-black" style={{ ...DISPLAY, fontSize: "clamp(26px, calc(1.2vw + 18px), 40px)" }}>{REVIEW.review.name}</p>
-                <p className="mt-2 text-[16px] text-black/55">{REVIEW.review.org} · {REVIEW.location}</p>
-                <div className="mt-8 flex flex-col sm:flex-row items-center md:items-start justify-center md:justify-start gap-3">
-                  <a href={REVIEW.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 h-12 px-6 rounded-full bg-black text-white text-[15px] font-medium hover:bg-black/85 transition-colors">
-                    Visit their website <FiArrowUpRight aria-hidden="true" />
-                  </a>
-                  <a href={organizationSchema.hasMap} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 h-12 px-6 rounded-full border border-black/15 text-black text-[15px] font-medium hover:bg-black hover:text-white hover:border-black transition-colors">
-                    Read our Google reviews <FiArrowUpRight aria-hidden="true" />
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-      )}
+      {/* ── TESTIMONIALS — client video + real Google reviews ── */}
+      <Testimonials client={REVIEW} />
 
       {/* ── QUOTE FORM — one short form for every service ── */}
       <section id="quote" className="relative bg-black px-5 sm:px-6 lg:px-10 xl:px-16 py-20 sm:py-28 scroll-mt-20">

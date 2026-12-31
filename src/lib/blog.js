@@ -59,13 +59,13 @@ export const POSTS = [
   },
   {
     slug: "website-design-dubai-process",
-    title: "Website Design in Dubai: The Process, Timeline and What You Provide",
-    seoTitle: "Website Design Dubai: Process, Timeline & What You Need",
+    title: "The Website Design Process for Dubai Businesses: Stages and Timeline",
+    seoTitle: "Website Design Process: Stages & Timeline for Dubai",
     description:
       "How website design works for a Dubai business, stage by stage: brief, structure, design, build and launch, typical timelines, and what you need to provide.",
     excerpt: "The stages of a website design project, how long each takes, and what you'll need to provide.",
     published: "2026-12-28",
-    updated: "2026-12-28",
+    updated: "2026-12-31",
     minutes: 7,
     market: "UAE",
     topic: "Design",

@@ -82,7 +82,7 @@ const page = {
     heading: "Starting digital marketing with us",
     aside: (
       <>
-        Need the website first? See <Link href="/website-development/website-development-company-dubai" className={LINK}>web design for Dubai</Link>.
+        Need the website first? See <Link href="/website-development/website-development-company-dubai" className={LINK}>website design in Dubai</Link>.
       </>
     ),
     steps: [

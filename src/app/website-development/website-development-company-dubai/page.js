@@ -15,7 +15,9 @@ import { WP_DUBAI_RANGE, CATALOGUE_PACKAGES, STORE_TYPES, PORTAL_PACKAGES } from
 
 /* ════════════════════════════════════════════════════════════════
    L1 — /website-development/website-development-company-dubai
-   Owns: "website development company in dubai" (Ubersuggest UAE: 2,900/mo,
+   Owns: "website design in dubai" (Ubersuggest UAE: 880/mo, SD 58, $11.56 CPC,
+   Dec 2026; title, H1 and design section target it since 31 Dec 2026),
+   "website development company in dubai" (Ubersuggest UAE: 2,900/mo,
    SD 42, $11.91 CPC), "web design company dubai" (1,900/mo, SD 22, $15.41),
    "best web design company dubai" (720) and "best website development
    company in dubai" (480) — Nov 2026. "Best" is NOT claimed in copy.
@@ -26,16 +28,17 @@ import { WP_DUBAI_RANGE, CATALOGUE_PACKAGES, STORE_TYPES, PORTAL_PACKAGES } from
    ════════════════════════════════════════════════════════════════ */
 
 const PAGE_URL = "https://ivoniz.com/website-development/website-development-company-dubai";
-const TITLE = "Web Development Company for Dubai Businesses | Ivoniz LLP";
+const TITLE = "Website Design in Dubai & Web Development | Ivoniz LLP";
+const OG_TITLE = "Website Design and Development in Dubai";
 const DESCRIPTION =
-  "Web development company for Dubai businesses: web design, English and Arabic websites, online stores and SEO built in. Quotes in AED, team in Kerala.";
+  "Website design in Dubai for businesses that need enquiries: English and Arabic websites, online stores and SEO basics built in. Quotes in AED, remote team.";
 
 export const metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: PAGE_URL },
-  openGraph: { siteName: "Ivoniz LLP", title: "Web Development Company for Dubai Businesses", description: DESCRIPTION, url: PAGE_URL, type: "website", images: [{ url: "/ivoniz-og-image.webp", width: 1734, height: 907, alt: "Website development for Dubai and UAE businesses by Ivoniz" }] },
-  twitter: { card: "summary_large_image", title: "Web Development Company for Dubai Businesses", description: DESCRIPTION, images: ["/ivoniz-og-image.webp"] },
+  openGraph: { siteName: "Ivoniz LLP", title: OG_TITLE, description: DESCRIPTION, url: PAGE_URL, type: "website", images: [{ url: "/ivoniz-og-image.webp", width: 1734, height: 907, alt: "Website development for Dubai and UAE businesses by Ivoniz" }] },
+  twitter: { card: "summary_large_image", title: OG_TITLE, description: DESCRIPTION, images: ["/ivoniz-og-image.webp"] },
   robots: { index: true, follow: true },
 };
 
@@ -51,6 +54,15 @@ const BUILD = [
   { t: "Product catalogues", d: "For suppliers and showrooms: buyers browse, filter and send an enquiry, with no checkout to manage.", from: `from ${low(CATALOGUE_PACKAGES[0].aed)}`, href: `${W}/catalogue-website-development` },
   { t: "Portals and web apps", d: "Logins for customers, dealers or staff, with dashboards, approvals and integrations, often built in phases.", from: `from ${low(PORTAL_PACKAGES[0].aed)}`, href: `${W}/web-portal-development` },
   { t: "Website redesign", d: "A faster, mobile-first rebuild of your current site, Arabic fixed properly, with every old URL redirected so you keep your Google visibility.", from: WP_DUBAI_RANGE, href: `${W}/website-redesign-dubai` },
+];
+
+const DESIGN = [
+  ["Page structure first", "Before any colours, we agree what each page has to do: the services people look for, the questions they ask, and where WhatsApp, call and enquiry buttons go."],
+  ["Design for your brand", "Your logo, colours and photos, laid out around your content. You review the key pages and ask for changes before we build the rest."],
+  ["Phone screens first", "Menus, text size and buttons are designed for a phone, then widened for tablets and desktops."],
+  ["Arabic layouts", "On a bilingual site, the Arabic pages are mirrored right to left and checked as their own design, not only translated."],
+  ["Ready for Google", "Clear headings, one topic per page, compressed images and a title and description for every page, so search engines can read the design too."],
+  ["Easy to update", "Your team gets logins and can change text and photos on a WordPress site without calling a developer."],
 ];
 
 const UAE_NOTES = [
@@ -79,7 +91,7 @@ const CHOOSE = [
 const FAQS = [
   { q: "What does a web development agency do?", a: "A web development agency plans, designs, builds and maintains websites and web applications. A full-service agency covers UI/UX design, front-end and back-end development, ecommerce, integrations, SEO setup at launch and ongoing support, so you deal with one team rather than several." },
   { q: "Do you have an office in Dubai?", a: "No. Our team is in Kozhikode, Kerala, India. We work with UAE businesses remotely: video calls and WhatsApp in Gulf time, and a private link where you review the site as it's built." },
-  { q: "How much does a website development company in Dubai charge?", a: `It depends on the type. As a guide, a bilingual English and Arabic business website on WordPress typically costs ${WP_DUBAI_RANGE}, and an online store starts around ${low(STORE_TYPES[0].aed)}. These are typical market ranges; we send a written quote in AED once we know your pages and features.` },
+  { q: "How much does website design in Dubai cost?", a: `It depends on the type. As a guide, a bilingual English and Arabic business website on WordPress typically costs ${WP_DUBAI_RANGE}, and an online store starts around ${low(STORE_TYPES[0].aed)}. These are typical market ranges; we send a written quote in AED once we know your pages and features.` },
   { q: "Have you built websites for UAE businesses?", a: "Yes. This page lists the websites we've built for businesses in the UAE, Saudi Arabia and Qatar, with links to each live site so you can judge the work yourself." },
   { q: "Can you build an Arabic website?", a: "Yes, we build English and Arabic websites with right-to-left layouts, Arabic fonts and the language tags Google uses. The Arabic text itself should be written or checked by a native speaker, either your team or a translator you choose." },
   { q: "How long does a website take?", a: "A business website usually takes a few weeks from approved content; a bilingual site or an online store takes longer. We give you a timeline in the written scope, and the biggest factor is how quickly content and approvals come in." },
@@ -107,7 +119,7 @@ const schema = {
       "@type": "WebPage",
       "@id": `${PAGE_URL}#webpage`,
       url: PAGE_URL,
-      name: "Web Development Company for Dubai Businesses",
+      name: OG_TITLE,
       description: DESCRIPTION,
       inLanguage: "en",
       isPartOf: { "@id": WEBSITE_ID },
@@ -121,7 +133,7 @@ const schema = {
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: "https://ivoniz.com/" },
         { "@type": "ListItem", position: 2, name: "Website Development", item: "https://ivoniz.com/website-development" },
-        { "@type": "ListItem", position: 3, name: "Websites for Dubai Businesses", item: PAGE_URL },
+        { "@type": "ListItem", position: 3, name: "Website Design in Dubai", item: PAGE_URL },
       ],
     },
     { "@type": "FAQPage", "@id": `${PAGE_URL}#faq`, mainEntity: FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
@@ -138,15 +150,15 @@ export default function WebsiteDubaiPage() {
         <Grid />
         <div className="relative mx-auto max-w-[1400px]">
           <div className="flex items-start justify-between gap-4">
-            <Breadcrumbs dark items={[{ label: "Website Development", href: W }, { label: "Websites for Dubai Businesses", href: `${W}/website-development-company-dubai` }]} />
+            <Breadcrumbs dark items={[{ label: "Website Development", href: W }, { label: "Website Design in Dubai", href: `${W}/website-development-company-dubai` }]} />
             <LanguageLink url={PAGE_URL} />
           </div>
           <div className="mt-8"><Label>Dubai · UAE · Remote team in Kerala</Label></div>
-          <HeroTitle outline="for Dubai Businesses">Web Development Company</HeroTitle>
+          <HeroTitle outline="and Development in Dubai">Website Design</HeroTitle>
           <div className="mt-10 grid lg:grid-cols-[1fr_auto] gap-8 lg:gap-16 items-end">
             <p className="text-white/60 text-[16px] sm:text-[18px] leading-relaxed max-w-[720px]">
-              We&apos;re a web development agency that designs and builds websites, online stores and web apps for UAE
-              businesses, in English and Arabic. Our team is in Kozhikode, Kerala, and we don&apos;t have an office in
+              We&apos;re a web design and development company that builds websites, online stores and web apps for
+              Dubai and UAE businesses, in English and Arabic. Our team is in Kozhikode, Kerala, and we don&apos;t have an office in
               Dubai: projects run on video calls and WhatsApp in Gulf time, with a written quote in AED.
             </p>
             <div className="flex flex-col sm:flex-row lg:flex-col gap-3">
@@ -179,6 +191,26 @@ export default function WebsiteDubaiPage() {
           </div>
           <p className="mt-6 text-[14.5px] text-white/55">
             How these prices are built up, and the yearly costs: <Link href="/blog/website-development-cost-dubai-uae" className={LINK}>website development cost in Dubai and the UAE</Link>.
+          </p>
+        </div>
+      </section>
+
+      {/* ── WEBSITE DESIGN ("website design in dubai") ── */}
+      <section className={`relative py-14 sm:py-24 ${PAD} bg-white text-black`}>
+        <div className="mx-auto max-w-[1100px]">
+          <Label dark={false}>Website Design</Label>
+          <Heading dark={false}>What our website design in Dubai includes</Heading>
+          <div className="mt-10 grid md:grid-cols-2 gap-x-10 gap-y-8">
+            {DESIGN.map(([t, d]) => (
+              <div key={t} className="border-t border-black/10 pt-5">
+                <h3 className="text-[19px] text-black" style={{ fontFamily: OPEN_SANS, fontWeight: 400 }}>{t}</h3>
+                <p className="mt-2 text-[15px] text-black/60 leading-relaxed">{d}</p>
+              </div>
+            ))}
+          </div>
+          <p className="mt-10 text-[15.5px] text-black/60 leading-relaxed max-w-[760px]">
+            Each stage, with typical timelines and what you provide:{" "}
+            <Link href="/blog/website-design-dubai-process" className="text-black font-medium underline underline-offset-4 decoration-black/25 hover:decoration-black">the website design process</Link>.
           </p>
         </div>
       </section>
