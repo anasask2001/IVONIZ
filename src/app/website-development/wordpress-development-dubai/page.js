@@ -25,7 +25,7 @@ const page = {
   title: "WordPress Development Services & Company for Dubai | Ivoniz LLP",
   ogTitle: "WordPress Development Company for Dubai Businesses",
   description:
-    "WordPress development services for Dubai businesses: bilingual English and Arabic sites, WooCommerce stores with AED and VAT, fixes, speed, security and maintenance. Costs in AED.",
+    "WordPress development for Dubai businesses: English and Arabic sites, WooCommerce stores with AED and VAT, fixes, speed and maintenance. Costs in AED.",
   schemaName: "WordPress Development Services for Dubai Businesses",
   serviceType: "WordPress website development",
   areaServed: [{ "@type": "City", name: "Dubai" }, { "@type": "Country", name: "United Arab Emirates" }],

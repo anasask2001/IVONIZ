@@ -121,7 +121,7 @@ const page = {
     { q: "Do you offer UI/UX design services in Dubai and the UAE?", a: "Yes, remotely. We design websites, apps and dashboards for UAE businesses with calls in Gulf time and shared Figma files, including right-to-left Arabic layouts. Our team is in Kozhikode, Kerala; we don't have a UAE office." },
     { q: "Do you work with businesses outside Kerala?", a: "Yes. We design for businesses across India and in the UAE, Saudi Arabia and Qatar, working remotely with calls and shared Figma files." },
   ],
-  relatedSlugs: ["how-to-make-a-website-that-gets-enquiries", "product-page-checklist", "signs-you-need-a-new-website"],
+  relatedSlugs: ["how-to-make-a-website-that-gets-enquiries", "product-page-checklist", "signs-you-need-a-new-website", "web-design-trends-2026"],
 };
 
 export const metadata = landingMetadata(page);

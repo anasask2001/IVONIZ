@@ -469,7 +469,8 @@ export default function FlutterAppDevelopmentPage() {
           </div>
           <p className="mt-4 text-[13px] text-white/55 max-w-[820px] leading-relaxed">
             Indicative ranges. A Flutter app often costs less than building separate native Android and iOS apps, because
-            most of the code is shared. UAE and GCC projects are quoted in AED.
+            most of the code is shared. UAE and GCC projects are quoted in AED. Full guide:{" "}
+            <Link href="/mobile-app-development/app-development-cost-in-kerala" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-white">app development cost in Kerala</Link>.
           </p>
           <div className="mt-8">
             <PillLink href="#quote-new" solid label="Get Your Flutter App Estimate" location="pricing" event="estimate_click" />

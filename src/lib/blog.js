@@ -23,7 +23,7 @@ export const POSTS = [
     title: "Web Development Company Reviews in Dubai: How to Tell Which Ones to Trust",
     seoTitle: "Website Development Company Dubai Reviews: What to Trust",
     description:
-      "How to read reviews of website development companies in Dubai: where to find them, how to spot fake reviews, what to check beyond stars, and what to ask past clients.",
+      "How to read reviews of website development companies in Dubai: where to find them, how to spot fakes, and what to ask past clients.",
     excerpt: "Where to find reviews of Dubai web companies, how to spot fake ones, and what to check beyond the stars.",
     published: "2026-12-28",
     updated: "2026-12-28",
@@ -36,7 +36,7 @@ export const POSTS = [
     title: "Best Website Development Company in Dubai: How to Choose the Right One",
     seoTitle: "Best Website Development Company in Dubai (2027 Guide)",
     description:
-      "How to find the best website development company in Dubai: services to expect, freelancer vs agency vs remote team, industry needs, process, AED costs and how to decide.",
+      "How to find the best website development company in Dubai: freelancer vs agency vs remote team, services to expect, AED costs and how to decide.",
     excerpt: "Services, provider types, industry needs, process and AED costs: how to pick the right Dubai web company.",
     published: "2026-12-28",
     updated: "2026-12-30",
@@ -49,7 +49,7 @@ export const POSTS = [
     title: "Top 10 Web Development Companies in Dubai: A Scorecard to Build Your Own List",
     seoTitle: "Top 10 Web Development Companies in Dubai: 10-Point Scorecard",
     description:
-      "Instead of another ranked list, a 10-point scorecard to find the top web development companies in Dubai for your project, with what each point means and how to check it.",
+      "A 10-point scorecard to find the top web development companies in Dubai for your project, with what each point means and how to check it.",
     excerpt: "A 10-point scorecard to build your own top-10 list of Dubai web development companies.",
     published: "2026-12-28",
     updated: "2026-12-28",
@@ -75,7 +75,7 @@ export const POSTS = [
     title: "Finding the Best Web Development Company in the UAE: Compare the Quotes",
     seoTitle: "Best Web Development Company in UAE: Compare Quotes",
     description:
-      "The best web development company in the UAE shows itself in the quote. Send one brief, then compare quotes line by line: pages, Arabic, SEO, hosting, ownership, VAT.",
+      "Find the best web development company in the UAE: send one brief, then compare quotes line by line on pages, Arabic, SEO, hosting, ownership and VAT.",
     excerpt: "Send one brief, then compare website quotes line by line to see which company is best.",
     published: "2026-12-28",
     updated: "2026-12-28",
@@ -88,7 +88,7 @@ export const POSTS = [
     title: "Website Development in the UAE: Domains, VAT, Data and Arabic",
     seoTitle: "Website Development UAE: What Your Site Must Plan For",
     description:
-      "What's different about website development in the UAE: .ae domains, VAT-inclusive prices, the UAE data protection law, selling online, Arabic, payments and WhatsApp.",
+      "What's different about website development in the UAE: .ae domains, VAT-inclusive prices, data protection law, Arabic, payments and WhatsApp.",
     excerpt: ".ae domains, VAT-inclusive prices, data protection, Arabic and payments: what a UAE website must plan for.",
     published: "2026-12-28",
     updated: "2026-12-28",
@@ -101,7 +101,7 @@ export const POSTS = [
     title: "Contacting a Web Development Company in Dubai: What to Have Ready",
     seoTitle: "Website Development Company Dubai Contact: What to Send",
     description:
-      "Before you call or WhatsApp a web development company in Dubai: what to have ready, a message you can copy, what the first call should cover, and how to read replies.",
+      "Before you contact a web development company in Dubai: what to have ready, a message you can copy, and what the first call should cover.",
     excerpt: "What to have ready before you call a web company, plus a WhatsApp message you can copy.",
     published: "2026-12-28",
     updated: "2026-12-28",
@@ -114,7 +114,7 @@ export const POSTS = [
     title: "Your Dubai Company's First Website: A Checklist for New Companies",
     seoTitle: "Dubai Company Website: Checklist for New Companies",
     description:
-      "A checklist for a new Dubai company's first website, mainland or free zone: trade name and domain, company email, first pages, legal pages, Google profile and budget.",
+      "A first-website checklist for new Dubai companies, mainland or free zone: domain, company email, first pages, legal pages, Google profile and budget.",
     excerpt: "Trade name, domain, email, first pages and legal pages: what a new Dubai company's website needs.",
     published: "2026-12-28",
     updated: "2026-12-28",
@@ -534,8 +534,12 @@ export const formatDate = (iso) =>
 export function postMetadata(slug) {
   const p = postBySlug(slug);
   const url = `${BLOG_URL}/${p.slug}`;
+  /* Leave the brand off when it would push the title past ~62 characters, where
+     Google cuts it; the site name is shown above the result anyway. */
+  const base = p.seoTitle || p.title;
+  const branded = `${base} | Ivoniz LLP`;
   return {
-    title: { absolute: `${p.seoTitle || p.title} | Ivoniz LLP` },
+    title: { absolute: branded.length > 62 ? base : branded },
     description: p.description,
     alternates: { canonical: url },
     authors: [{ name: AUTHOR.name, url: `https://ivoniz.com${AUTHOR.href}` }],

@@ -27,7 +27,7 @@ const page = {
   title: "Website Development Company for Saudi Arabia | Ivoniz LLP",
   ogTitle: "Website Design and Development Company for Saudi Arabia",
   description:
-    "Website development company for businesses in Riyadh, Jeddah and the Eastern Province: web design, supplier websites, catalogues and stores in Arabic and English.",
+    "Website development company for Riyadh, Jeddah and Eastern Province businesses: supplier websites, catalogues and online stores in Arabic and English.",
   schemaName: "Website Development Company for Saudi Arabian Businesses",
   serviceType: "Website development",
   areaServed: [{ "@type": "City", name: "Riyadh" }, { "@type": "City", name: "Jeddah" }, { "@type": "City", name: "Al Khobar" }, { "@type": "Country", name: "Saudi Arabia" }],

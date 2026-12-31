@@ -136,7 +136,7 @@ const page = {
     { q: "Should I redesign or rebuild from scratch?", a: "If the platform is sound, a redesign of design and content may be enough. If it's outdated, insecure or very slow, a rebuild is often cheaper over time. We'll tell you which after the review." },
     { q: "Do you redesign websites for UAE businesses?", a: "Yes, remotely from Kerala, in English and Arabic, with calls in Gulf time. We don't have a UAE office. See website redesign in Dubai for costs in AED and what a Dubai redesign should fix." },
   ],
-  relatedSlugs: ["website-redesign-without-losing-rankings", "signs-you-need-a-new-website", "why-website-not-generating-leads"],
+  relatedSlugs: ["website-redesign-without-losing-rankings", "signs-you-need-a-new-website", "web-design-trends-2026", "why-website-not-generating-leads"],
 };
 
 export const metadata = landingMetadata(page);

@@ -17,7 +17,7 @@ function Stars({ count }) {
   return (
     <span className="flex gap-0.5" role="img" aria-label={`${count} out of 5 stars`}>
       {[1, 2, 3, 4, 5].map((n) => (
-        <svg key={n} viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill={n <= count ? "#000" : "rgba(0,0,0,0.15)"}>
+        <svg key={n} viewBox="0 0 20 20" width="13" height="13" aria-hidden="true" fill={n <= count ? "#000" : "rgba(0,0,0,0.15)"}>
           <path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L10 14.9 4.4 18.1l1.4-6.3L1 7.5l6.4-.6z" />
         </svg>
       ))}
@@ -27,20 +27,20 @@ function Stars({ count }) {
 
 function ReviewTile({ r }) {
   return (
-    <figure className={`m-0 h-full p-6 sm:p-8 flex flex-col ${TILE}`}>
+    <figure className={`m-0 h-full p-5 flex flex-col ${TILE}`}>
       <Stars count={r.stars} />
       {r.text ? (
-        <blockquote className="m-0 my-auto py-6 text-[17px] lg:text-[21px] text-black/80 leading-[1.5] tracking-[-0.01em] max-w-[760px]">{r.text}</blockquote>
+        <blockquote className="m-0 mt-3 mb-4 text-[13.5px] text-black/75 leading-[1.5]">{r.text}</blockquote>
       ) : (
-        <p className="m-0 my-auto py-6 text-[17px] lg:text-[21px] text-black/60 leading-[1.5]">Left a rating without a comment.</p>
+        <p className="m-0 mt-3 mb-4 text-[13.5px] text-black/60 leading-[1.5]">Left a rating without a comment.</p>
       )}
-      <figcaption className="flex items-center gap-3">
-        <span aria-hidden="true" className="w-10 h-10 rounded-full bg-black text-white text-[15px] font-semibold flex items-center justify-center shrink-0">
+      <figcaption className="mt-auto flex items-center gap-2.5">
+        <span aria-hidden="true" className="w-8 h-8 rounded-full bg-black text-white text-[13px] font-semibold flex items-center justify-center shrink-0">
           {r.author.charAt(0).toUpperCase()}
         </span>
         <span>
-          <span className="block text-[15px] font-semibold leading-tight">{r.author}</span>
-          <span className="block mt-0.5 text-[13px] text-black/60">{r.project || "Google review"}</span>
+          <span className="block text-[14px] font-semibold leading-tight">{r.author}</span>
+          <span className="block mt-0.5 text-[12px] text-black/60">{r.project || "Google review"}</span>
         </span>
       </figcaption>
     </figure>
@@ -65,7 +65,7 @@ export default function Testimonials({ client }) {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-[280px_minmax(0,1fr)] gap-4">
+        <div className="grid md:grid-cols-[236px_minmax(0,1fr)] gap-4">
           {video && (
             <figure className={`m-0 p-2.5 flex flex-col ${TILE}`}>
               <video
@@ -77,7 +77,7 @@ export default function Testimonials({ client }) {
                 preload="metadata"
                 aria-label={`Video review from ${video.name}, ${video.org}`}
               />
-              <figcaption className="px-4 pt-4 pb-3 flex items-center justify-between gap-4">
+              <figcaption className="px-2 pt-3 pb-1.5 flex items-center justify-between gap-3">
                 <span>
                   <span className="block text-[15px] font-semibold leading-tight">{video.name}</span>
                   <span className="block mt-0.5 text-[13px] text-black/60">{video.org}</span>
@@ -100,10 +100,10 @@ export default function Testimonials({ client }) {
               href={MAIN_OFFICE.maps}
               target="_blank"
               rel="noopener noreferrer"
-              className="group rounded-[22px] bg-black text-white p-5 sm:px-7 sm:py-5 flex flex-col lg:flex-row lg:items-center justify-between gap-6"
+              className="group rounded-[22px] bg-black text-white p-5 sm:px-6 sm:py-4 flex flex-col lg:flex-row lg:items-center justify-between gap-6"
             >
               <span className="flex items-center gap-5">
-                <span className="tabular-nums" style={{ ...DISPLAY, fontSize: "clamp(52px, 4.6vw, 68px)", lineHeight: 0.9 }}>{RATING.value}</span>
+                <span className="tabular-nums" style={{ ...DISPLAY, fontSize: "clamp(44px, 3.8vw, 56px)", lineHeight: 0.9 }}>{RATING.value}</span>
                 <span className="text-[14px] sm:text-[15px] text-white/65 leading-snug">
                   out of 5, from {RATING.count} Google reviews
                   <br />
@@ -116,9 +116,9 @@ export default function Testimonials({ client }) {
               </span>
             </a>
 
-            <ReviewSlider count={GOOGLE_REVIEWS.length}>
+            <ReviewSlider>
               {GOOGLE_REVIEWS.map((r) => (
-                <li key={r.author} className="snap-start shrink-0 w-full">
+                <li key={r.author} className="snap-start shrink-0 w-[82%] sm:w-[calc((100%-16px)/2)] lg:w-[calc((100%-32px)/3)]">
                   <ReviewTile r={r} />
                 </li>
               ))}

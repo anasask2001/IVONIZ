@@ -154,7 +154,8 @@ export default function SeoDubaiPage() {
             <Heading>SEO work for UAE businesses</Heading>
             <p className="mt-5 text-white/55 text-[16px] leading-relaxed">
               The same services we offer in Kerala, adapted for UAE searches. Each links to the full detail. Need the
-              website built first? See <Link href="/website-development/website-development-company-dubai" className={LINK}>website design in Dubai</Link>.
+              website built first? See <Link href="/website-development/website-development-company-dubai" className={LINK}>website design in Dubai</Link>. Want
+              ads and social media as well? See <Link href="/digital-marketing/digital-marketing-agency-dubai" className={LINK}>digital marketing for Dubai businesses</Link>.
             </p>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 border-t border-l border-white/10">

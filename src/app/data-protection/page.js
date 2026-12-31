@@ -6,7 +6,7 @@ import LegalPage from "@/components/site/LegalPage";
 const PAGE_URL = "https://ivoniz.com/data-protection";
 const TITLE = "Data Protection Policy";
 const DESCRIPTION =
-  "How Ivoniz LLP, Kozhikode, Kerala, protects personal data under India's Digital Personal Data Protection Act, 2023, for website visitors, enquiries and client projects.";
+  "How Ivoniz LLP protects personal data under India's Digital Personal Data Protection Act, 2023, for website visitors, enquiries and client projects.";
 const UPDATED = { iso: "2026-12-28", label: "28 December 2026" };
 
 export const metadata = {

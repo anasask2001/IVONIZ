@@ -26,7 +26,7 @@ const page = {
   title: "Website Development Company for Oman & Muscat | Ivoniz LLP",
   ogTitle: "Website Development Company for Oman Businesses",
   description:
-    "Website development company for businesses in Muscat, Sohar, Salalah and across Oman: web design, company sites, catalogues and online stores in English and Arabic. Quotes in OMR or USD.",
+    "Website development company for Muscat, Sohar and Salalah businesses: company sites, catalogues and stores in English and Arabic. Quotes in OMR or USD.",
   schemaName: "Website Development Company for Oman Businesses",
   serviceType: "Website development",
   areaServed: [{ "@type": "City", name: "Muscat" }, { "@type": "Country", name: "Oman" }],

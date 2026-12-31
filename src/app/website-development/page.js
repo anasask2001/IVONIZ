@@ -109,6 +109,10 @@ const MARKETS = [
         team? See our{" "}
         <Link href="/website-development/best-website-development-company-in-calicut" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-white">
           Calicut website development page
+        </Link>{" "}
+        or our page for{" "}
+        <Link href="/website-development/website-development-company-in-malappuram" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-white">
+          Malappuram businesses
         </Link>.
       </>
     ),

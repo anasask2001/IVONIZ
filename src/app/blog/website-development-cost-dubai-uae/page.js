@@ -181,7 +181,9 @@ export default function Page() {
       </ul>
       <p>
         We work this way with Gulf clients. You can see the UAE, Saudi and Qatar websites we&apos;ve built on our{" "}
-        <Link href={`${W}/website-development-company-dubai`}>website development page for Dubai businesses</Link>.
+        <Link href={`${W}/website-development-company-dubai`}>website design in Dubai</Link> page. For AED ranges on a specific
+        job, see <Link href={`${W}/wordpress-development-dubai`}>WordPress development in Dubai</Link> and{" "}
+        <Link href={`${W}/website-redesign-dubai`}>website redesign in Dubai</Link>.
       </p>
     </ArticleLayout>
   );

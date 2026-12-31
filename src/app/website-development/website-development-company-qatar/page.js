@@ -20,7 +20,7 @@ const page = {
   title: "Website Development Company for Qatar Businesses | Ivoniz LLP",
   ogTitle: "Website Design and Development Company for Qatar Businesses",
   description:
-    "Website development company for businesses in Doha and Qatar: web design, company websites, online stores and portals in English and Arabic. Built remotely from Kerala.",
+    "Website development company for Doha and Qatar businesses: web design, online stores and portals in English and Arabic. Built remotely from Kerala.",
   schemaName: "Website Development Company for Qatar Businesses",
   serviceType: "Website development",
   areaServed: [{ "@type": "City", name: "Doha" }, { "@type": "Country", name: "Qatar" }],

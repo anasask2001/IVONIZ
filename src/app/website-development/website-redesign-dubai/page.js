@@ -24,7 +24,7 @@ const page = {
   title: "Website Redesign in Dubai: Services & AED Costs | Ivoniz LLP",
   ogTitle: "Website Redesign Services for Dubai Businesses",
   description:
-    "Website redesign in Dubai: a faster, mobile-first site in English and Arabic, built for WhatsApp enquiries, with redirects planned so you keep your Google rankings. Quotes in AED.",
+    "Website redesign in Dubai: a faster, mobile-first site in English and Arabic, with redirects planned to protect your Google rankings. Quotes in AED.",
   schemaName: "Website Redesign Services for Dubai Businesses",
   serviceType: "Website redesign",
   areaServed: [{ "@type": "City", name: "Dubai" }, { "@type": "Country", name: "United Arab Emirates" }],

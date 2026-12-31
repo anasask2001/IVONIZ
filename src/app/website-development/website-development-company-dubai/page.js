@@ -236,7 +236,10 @@ export default function WebsiteDubaiPage() {
             Need English and Arabic? See{" "}
             <Link href="/website-development/arabic-website-development" className="text-black font-medium underline underline-offset-4 decoration-black/25 hover:decoration-black">Arabic &amp; bilingual website development</Link>.{" "}
             Want people to find it on Google too? See{" "}
-            <Link href="/digital-marketing/seo-services/seo-services-dubai" className="text-black font-medium underline underline-offset-4 decoration-black/25 hover:decoration-black">SEO services for Dubai businesses</Link>.
+            <Link href="/digital-marketing/seo-services/seo-services-dubai" className="text-black font-medium underline underline-offset-4 decoration-black/25 hover:decoration-black">SEO services for Dubai businesses</Link>{" "}
+            or <Link href="/digital-marketing/digital-marketing-agency-dubai" className="text-black font-medium underline underline-offset-4 decoration-black/25 hover:decoration-black">digital marketing for Dubai SMEs</Link>.{" "}
+            A brokerage or developer? See{" "}
+            <Link href="/website-development/real-estate-website-development" className="text-black font-medium underline underline-offset-4 decoration-black/25 hover:decoration-black">real estate website development</Link>.
           </p>
         </div>
       </section>
