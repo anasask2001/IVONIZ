@@ -10,6 +10,7 @@ const FILTERS = [
   { value: "all", label: "All clients" },
   { value: "kerala", label: "Kerala" },
   { value: "gcc", label: "UAE & GCC" },
+  { value: "africa", label: "Africa" },
 ];
 
 /* Client cards: each one is a live site, shown in a minimal browser frame

@@ -10,6 +10,7 @@ import { webPageSchema, breadcrumbSchema } from "@/lib/schema";
 const COUNT = WORKS.length;
 const KERALA = WORKS.filter((w) => w.region === "kerala").length;
 const GCC = WORKS.filter((w) => w.region === "gcc").length;
+const AFRICA = WORKS.filter((w) => w.region === "africa").length;
 const NEXT = WORKS.filter((w) => (w.tech || []).includes("Next.js")).length;
 const LINK = "text-black underline underline-offset-4 decoration-black/25 hover:decoration-black";
 
@@ -27,7 +28,7 @@ const pageBreadcrumb = breadcrumbSchema([
 export const metadata = {
   title: "Our Works — Websites We Have Built",
   description:
-    "Explore live websites Ivoniz LLP has designed and built for clients across fashion, jewellery, healthcare, trading, and consulting in Kerala and the Gulf.",
+    "Explore live websites Ivoniz LLP has designed and built for clients across fashion, jewellery, healthcare and trading in Kerala, the Gulf and Rwanda.",
   alternates: {
     canonical: "https://ivoniz.com/works",
   },
@@ -50,7 +51,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Our Works | Ivoniz LLP",
-    description: "Live websites Ivoniz has designed and built for clients across Kerala.",
+    description: "Live websites Ivoniz has designed and built for clients across Kerala, the Gulf and Rwanda.",
     images: ["/ivoniz-og-image.webp"],
   },
   robots: { index: true, follow: true },
@@ -70,7 +71,7 @@ export default function WorksPage() {
           </h1>
           <p className="text-black/60 text-lg max-w-xl mt-6">
             Live websites we&apos;ve designed and built for clients across fashion, jewellery,
-            healthcare, trade, and consulting — in Kerala and across the Gulf.
+            healthcare, trade, and consulting — in Kerala, across the Gulf and in Rwanda.
           </p>
         </div>
       </section>
@@ -88,9 +89,9 @@ export default function WorksPage() {
           <h2 className="text-[24px] sm:text-[28px] font-semibold text-black leading-tight">About these projects</h2>
           <div className="grid gap-4 text-[16px] text-black/65 leading-relaxed max-w-3xl">
             <p>
-              These are {COUNT} live websites our team designed and built: {KERALA} for businesses in Kerala and {GCC} for
-              companies in the UAE, Qatar and Saudi Arabia. They range from fast static sites and product catalogues to an
-              online store with checkout. {NEXT} of them are built with Next.js and React for speed, and every one is built
+              These are {COUNT} live websites our team designed and built: {KERALA} for businesses in Kerala, {GCC} for
+              companies in the UAE, Qatar and Saudi Arabia, and {AFRICA} in Rwanda. They range from fast static sites and
+              product catalogues to online stores with a bag and checkout. {NEXT} of them are built with Next.js and React for speed, and every one is built
               mobile-first.
             </p>
             <p>

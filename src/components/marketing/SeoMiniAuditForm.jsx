@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { FaWhatsapp, FaEnvelope } from "react-icons/fa";
 import { track } from "@/components/comparison/Interactive";
-import { waLink, GLASS, OPEN_SANS } from "@/components/site/SiteUI";
+import { waLink, sentFrom, GLASS, OPEN_SANS } from "@/components/site/SiteUI";
 
 /*
  * SEO audit request form (SEO Audit brief, #free-audit): website, main
@@ -32,6 +32,7 @@ export default function SeoMiniAuditForm() {
       audit === "Not sure yet" ? `Audit type: not sure yet, please advise` : null,
       `Name: ${f.name}`,
       `WhatsApp: ${f.phone}`,
+      sentFrom(),
     ]
       .filter(Boolean)
       .join("\n");

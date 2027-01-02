@@ -17,22 +17,35 @@ const FIELD_BASE =
 
 const SERVICES = [
   "App Development",
+  "Software Development",
   "Website Design",
   "Web Development",
   "UI/UX Design",
+  "SEO",
   "Digital Marketing",
   "Ecommerce Development",
   "AI Automation",
   "Branding",
+  "Offshore Partnership",
   "Other / Not Sure Yet",
 ];
+
+/* The page the visitor came from on this site, e.g. "/ui-ux-design", or "" */
+function cameFrom() {
+  if (window.__fromPage && window.__fromPage !== "/contact") return window.__fromPage;
+  try {
+    const ref = new URL(document.referrer);
+    if (ref.host === window.location.host && ref.pathname !== "/contact") return ref.pathname;
+  } catch {}
+  return "";
+}
 
 /* CSS-only entrance (.hero-rise in globals.css): content is never hidden, it only
    slides up slightly, so the LCP text paints without waiting for JavaScript. */
 const rise = (delay = 0) => ({ animationDelay: `${0.1 + delay}s` });
 
 export default function ContactPageClient() {
-  const [form, setForm] = useState({ name: "", phone: "", email: "", service: "", message: "" });
+  const [form, setForm] = useState({ name: "", phone: "", email: "", location: "", service: "", message: "" });
   /* idle → sending → sent | failed. The enquiry is emailed by /contact-mail.php
      (Hostinger PHP). If that fails, the visitor gets a pre-filled WhatsApp
      message and an email link, so the enquiry is never lost. */
@@ -44,7 +57,7 @@ export default function ContactPageClient() {
   const update = (key) => (e) => setForm((f) => ({ ...f, [key]: e.target.value }));
 
   const summary = () =>
-    `Name: ${form.name}\nPhone: ${form.phone}\nEmail: ${form.email}\nService: ${form.service || "Not specified"}\n\nMessage:\n${form.message || "—"}`;
+    `Name: ${form.name}\nPhone: ${form.phone}\nEmail: ${form.email}\nLocation: ${form.location || "Not specified"}\nService: ${form.service || "Not specified"}\n\nMessage:\n${form.message || "—"}`;
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -55,11 +68,11 @@ export default function ContactPageClient() {
       const res = await fetch("/contact-mail.php", {
         method: "POST",
         headers: { "Content-Type": "application/x-www-form-urlencoded" },
-        body: new URLSearchParams({ ...form, website: honeypot, t: String(shownAt.current), page: window.location.pathname, recaptcha }),
+        body: new URLSearchParams({ ...form, website: honeypot, t: String(shownAt.current), page: cameFrom() ? `/contact (came from ${cameFrom()})` : "/contact", recaptcha }),
       });
       const data = await res.json();
       if (!res.ok || !data.ok) throw new Error(data.error || "send failed");
-      track("generate_lead", { lead_type: "contact_form", channel: "form", service: form.service || "not_specified", location: "contact_page_form" });
+      track("generate_lead", { lead_type: "contact_form", channel: "form", service: form.service || "not_specified", country: form.location || "not_specified", from_page: cameFrom() || "direct", location: "contact_page_form" });
       setStatus("sent");
     } catch {
       setStatus("failed");
@@ -236,6 +249,20 @@ export default function ContactPageClient() {
                   className={FIELD_BASE}
                 />
               </div>
+            </div>
+
+            <div className="mb-5">
+              <label htmlFor="contact-location" className="block text-[13px] font-semibold mb-2">City and Country</label>
+              <input
+                id="contact-location"
+                name="location"
+                type="text"
+                maxLength={100}
+                placeholder="e.g. Dubai, UAE"
+                value={form.location}
+                onChange={update("location")}
+                className={FIELD_BASE}
+              />
             </div>
 
             <div className="mb-5">

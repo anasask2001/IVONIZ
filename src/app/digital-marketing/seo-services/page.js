@@ -6,6 +6,8 @@ import {
 import Footer from "@/components/Footer";
 import RelatedReading from "@/components/blog/RelatedReading";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import { HeroLinks } from "@/components/site/ScopeSection";
+import GulfLinks from "@/components/site/GulfLinks";
 import { WEBSITE_ID, ORG_ID, organizationSchema } from "@/lib/schema";
 import { PillLink, StickyMobileCTA } from "@/components/comparison/Interactive";
 import { PAD, OPEN_SANS, GLASS, OUTLINE, waLink, Label, Heading, HeroTitle, Grid, PetalSketch, FaqList } from "@/components/site/SiteUI";
@@ -24,9 +26,9 @@ import SeoAuditForm from "@/components/marketing/SeoAuditForm";
    ════════════════════════════════════════════════════════════════ */
 
 const PAGE_URL = "https://ivoniz.com/digital-marketing/seo-services";
-const TITLE = "SEO Company in Calicut, Kerala | SEO Services – Ivoniz LLP";
+const TITLE = "SEO Services for UAE Businesses | Ivoniz, Kerala";
 const DESCRIPTION =
-  "SEO company in Calicut, Kerala. Local, technical and AI SEO that brings real leads. Transparent monthly packages and a free SEO audit. Talk to our team today.";
+  "Technical, on-page, local and ecommerce SEO for UAE businesses, delivered remotely from Kozhikode, Kerala. Explore Dubai SEO services and request a free audit.";
 
 export const metadata = {
   title: { absolute: TITLE },
@@ -34,7 +36,7 @@ export const metadata = {
   alternates: { canonical: PAGE_URL },
   openGraph: {
     siteName: "Ivoniz LLP",
-    title: "SEO Company in Calicut | Local, Technical & AI SEO",
+    title: TITLE,
     description: DESCRIPTION,
     url: PAGE_URL,
     type: "website",
@@ -42,7 +44,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "SEO Company in Calicut | Local, Technical & AI SEO",
+    title: TITLE,
     description: DESCRIPTION,
     images: ["/ivoniz-og-image.webp"],
   },
@@ -136,7 +138,7 @@ const schema = {
       "@type": "WebPage",
       "@id": `${PAGE_URL}#webpage`,
       url: PAGE_URL,
-      name: "SEO Company in Calicut, Kerala",
+      name: TITLE,
       description: DESCRIPTION,
       inLanguage: "en-IN",
       isPartOf: { "@id": WEBSITE_ID },
@@ -193,8 +195,13 @@ export default function SeoServicesPage() {
                 Maps and AI search, and turns that visibility into calls, WhatsApp enquiries and sales. As an SEO agency
                 in Kerala we handle the full job: technical fixes on your website, local SEO, content, links and monthly
                 reporting on leads, not just rankings. Our team works from our main office in Palazhi and a workspace at HiLITE Business Park, Kozhikode, and serves
-                businesses across Kerala and India.
-              </p>
+                businesses across Kerala and India. We also work with UAE businesses remotely from Kerala, with calls in
+                Gulf time and an AED proposal after an audit.
+              <HeroLinks links={[
+                ["SEO services for Dubai and UAE businesses", "/digital-marketing/seo-services/seo-services-dubai"],
+                ["Local SEO for Dubai businesses", "/digital-marketing/seo-services/local-seo-dubai"],
+              ]} />
+            </p>
               <p className="mt-6 inline-flex flex-wrap items-baseline gap-x-3 gap-y-1 rounded-full border border-white/15 px-5 py-2.5">
                 <span className="text-[14px] text-white/75">Free SEO audit · monthly packages · reports on leads, not just rankings</span>
               </p>
@@ -484,6 +491,16 @@ export default function SeoServicesPage() {
           </article>
         </div>
       </section>
+
+      <GulfLinks
+        heading="SEO for UAE businesses"
+        text="Selling in Dubai or elsewhere in the Emirates? The searches, competitors and languages differ from Kerala's, so we plan them separately. The work is remote from Kozhikode and quoted in AED."
+        links={[
+          ["SEO services for Dubai and the UAE", "/digital-marketing/seo-services/seo-services-dubai"],
+          ["Local SEO and Google Maps in Dubai", "/digital-marketing/seo-services/local-seo-dubai"],
+          ["Arabic and bilingual websites", "/website-development/arabic-website-development"],
+        ]}
+      />
 
       {/* ── FAQ ── */}
       <section className={`py-14 sm:py-28 ${PAD}`} style={{ background: "#0a0a0a" }}>

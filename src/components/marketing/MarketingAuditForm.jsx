@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { FaWhatsapp, FaEnvelope } from "react-icons/fa";
 import { track } from "@/components/comparison/Interactive";
-import { waLink, GLASS, OPEN_SANS } from "@/components/site/SiteUI";
+import { waLink, sentFrom, GLASS, OPEN_SANS } from "@/components/site/SiteUI";
 
 /*
  * Free marketing audit form (fields from the SEO brief): name, business name,
@@ -35,6 +35,7 @@ export default function MarketingAuditForm() {
       goal ? `Main goal: ${goal}` : null,
       `Name: ${f.name}`,
       `Phone / WhatsApp: ${f.phone}`,
+      sentFrom(),
     ]
       .filter(Boolean)
       .join("\n");

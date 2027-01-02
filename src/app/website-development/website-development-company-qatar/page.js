@@ -1,5 +1,6 @@
 import Link from "next/link";
 import LandingPage, { landingMetadata, LINK, LINK_DARK } from "@/components/site/LandingPage";
+import MarketTable from "@/components/site/MarketTable";
 import { WP_DUBAI_RANGE, WP_PACKAGES, WOO_PACKAGES, PORTAL_PACKAGES } from "@/components/ecommerce/costs";
 
 /* ════════════════════════════════════════════════════════════════
@@ -17,11 +18,12 @@ const W = "/website-development";
 
 const page = {
   url: PAGE_URL,
-  title: "Website Development Company for Qatar Businesses | Ivoniz LLP",
-  ogTitle: "Website Design and Development Company for Qatar Businesses",
+  title: "Website Development for Qatar & Doha | Ivoniz, Kerala",
+  ogTitle: "Website Development for Qatar & Doha | Ivoniz, Kerala",
   description:
-    "Website development company for Doha and Qatar businesses: web design, online stores and portals in English and Arabic. Built remotely from Kerala.",
+    "Websites and online stores for Qatar businesses, delivered remotely from Kerala. See the Gaming Qatar Shopify project and request a written quote in QAR or USD.",
   schemaName: "Website Development Company for Qatar Businesses",
+  pageName: "Website Development for Qatar & Doha | Ivoniz, Kerala",
   serviceType: "Website development",
   areaServed: [{ "@type": "City", name: "Doha" }, { "@type": "Country", name: "Qatar" }],
   crumbs: [
@@ -38,7 +40,8 @@ const page = {
       Kerala; we have no office in Qatar and run projects remotely in Gulf time.
     </>
   ),
-  cta: "Discuss Your Website",
+  introLinks: [["Website development services and delivery process", "/website-development"]],
+  cta: "Discuss Your Qatar Website Project",
   waMessage: "Hi Ivoniz, I need a website for my business in Qatar.",
   cards: {
     label: "What We Build",
@@ -74,7 +77,23 @@ const page = {
     heading: "Gulf websites we've built",
     intro: "Gaming Qatar is our Qatar client; the others are live sites for UAE and Saudi businesses.",
     slugs: ["gaming-qatar", "elnyca-solutions", "capitalcore", "technical-trade-co", "sky-pure-water"],
+    footer: <>More detail on each project: <Link href="/works" className={LINK_DARK}>case studies</Link>. Are you an agency or IT company in Qatar? See our <Link href="/offshore-development-partner" className={LINK_DARK}>offshore development partnership</Link>.</>,
   },
+  extra: (
+    <MarketTable
+      label="Scope"
+      heading="Company website, catalogue or online store?"
+      intro="The right type depends on how your customers in Qatar buy. Deciding this first keeps the quote accurate."
+      cols={["How you sell", "What we'd suggest", "What we need from you"]}
+      rows={[
+        ["Customers call or message before they buy", "Company website with a page for each service", "Your services, the areas you cover and who answers enquiries"],
+        ["Buyers ask for a price on many products", "Product catalogue with enquiry buttons", "A product list with categories, photos and data sheets"],
+        ["Customers pay online", "Online store with QAR prices and delivery zones", "Products, prices, delivery areas and your payment provider"],
+        ["Dealers or clients need their own login", "Portal or web app", "Who logs in, and what each person should see or do"],
+      ]}
+      footer={<>See a live example of the third type: our <Link href="/works/gaming-qatar" className={LINK_DARK}>Gaming Qatar case study</Link>, a Shopify store in English and Arabic.</>}
+    />
+  ),
   costs: {
     label: "Cost",
     heading: "What a website costs for a Qatar business",
@@ -102,6 +121,20 @@ const page = {
       ["Launch", "Domain and accounts in your name, Google set up, your team trained."],
     ],
   },
+  scope: {
+    heading: "Scope a Qatar website around enquiries or online orders",
+    paras: [
+      "For a Doha service business, start with service pages and the call, WhatsApp or enquiry action each page should support. For a Qatar store, establish product categories, QAR pricing, delivery areas and payment-provider eligibility before choosing the platform.",
+      "Gaming Qatar is our existing Shopify project in Qatar. The store has English and Arabic, QAR prices, product categories, accounts and checkout. These are delivered features; we do not claim sales or conversion results.",
+      "Tell us your city or service area, whether you need a company site or store, and who will review Arabic content. Our team works remotely from Kerala, with a written quote in QAR or USD.",
+    ],
+    links: [
+      ["Gaming Qatar: bilingual Shopify store case study", "/works/gaming-qatar"],
+      ["Business website development services", "/website-development"],
+      ["Compare ecommerce website development options", "/website-development/ecommerce-website-development"],
+      ["Request a Qatar website quote", "#quote"],
+    ],
+  },
   form: {
     heading: "Tell us about your Qatar business",
     text: "What you do, who your customers are, and whether you need Arabic or an online store. We reply with questions and a written quote.",
@@ -120,7 +153,9 @@ const page = {
         { id: "redesign", label: "Redesign" },
         { id: "unsure", label: "Not sure yet" },
       ],
-      places: ["Doha", "Elsewhere in Qatar", "UAE", "Saudi Arabia", "Other"],
+      places: ["Doha", "Al Rayyan", "Lusail", "Elsewhere in Qatar", "Outside Qatar"],
+      country: "Qatar",
+      phonePlaceholder: "+974 …",
     },
   },
   faqHeading: "Websites in Qatar: questions",

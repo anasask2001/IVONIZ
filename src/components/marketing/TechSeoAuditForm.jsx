@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { FaWhatsapp, FaEnvelope } from "react-icons/fa";
 import { track } from "@/components/comparison/Interactive";
-import { waLink, GLASS, OPEN_SANS } from "@/components/site/SiteUI";
+import { waLink, sentFrom, GLASS, OPEN_SANS } from "@/components/site/SiteUI";
 
 /*
  * Free speed check / technical SEO audit form (fields from the Technical SEO
@@ -37,6 +37,7 @@ export default function TechSeoAuditForm() {
       agency === AGENCY[1] ? `I'm an agency (white-label)` : null,
       `Name: ${f.name}`,
       `Phone / WhatsApp: ${f.phone}`,
+      sentFrom(),
     ]
       .filter(Boolean)
       .join("\n");

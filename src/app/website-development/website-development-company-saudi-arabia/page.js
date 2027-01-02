@@ -24,11 +24,12 @@ const PATH = `${W}/website-development-company-saudi-arabia`;
 
 const page = {
   url: `https://ivoniz.com${PATH}`,
-  title: "Website Development Company for Saudi Arabia | Ivoniz LLP",
-  ogTitle: "Website Design and Development Company for Saudi Arabia",
+  title: "Website Development for Saudi Arabia | Ivoniz, Kerala",
+  ogTitle: "Website Development for Saudi Arabia | Ivoniz, Kerala",
   description:
-    "Website development company for Riyadh, Jeddah and Eastern Province businesses: supplier websites, catalogues and online stores in Arabic and English.",
+    "Company and catalogue websites for Saudi businesses, built remotely from Kerala. See Technical Trade Co. in Al Khobar and request a written quote in SAR or USD.",
   schemaName: "Website Development Company for Saudi Arabian Businesses",
+  pageName: "Website Development for Saudi Arabia | Ivoniz, Kerala",
   serviceType: "Website development",
   areaServed: [{ "@type": "City", name: "Riyadh" }, { "@type": "City", name: "Jeddah" }, { "@type": "City", name: "Al Khobar" }, { "@type": "Country", name: "Saudi Arabia" }],
   crumbs: [
@@ -46,7 +47,8 @@ const page = {
       we have no office in Saudi Arabia.
     </>
   ),
-  cta: "Discuss Your Project",
+  introLinks: [["Website development services and delivery process", "/website-development"]],
+  cta: "Discuss Your Saudi Website Project",
   waMessage: "Hi Ivoniz, I need a website for my company in Saudi Arabia.",
   cards: {
     label: "What We Build",
@@ -88,6 +90,7 @@ const page = {
     heading: "Built for an Al Khobar supplier",
     intro: "Technical Trade Co. supplies telecom, networking and industrial materials. Its site has a product catalogue, ISO certifications, a careers page and a company profile to download. The other two are Gulf projects in Dubai and Qatar.",
     slugs: ["technical-trade-co", "elnyca-solutions", "gaming-qatar"],
+    footer: <>How the Al Khobar project was set out: <Link href="/works/technical-trade-co" className={LINK_DARK}>Technical Trade Co. case study</Link>. Are you an agency with Saudi clients? See our <Link href="/offshore-development-partner" className={LINK_DARK}>offshore development partnership</Link>.</>,
   },
   extra: (
     <MarketTable
@@ -129,6 +132,20 @@ const page = {
       ["Structure and design", "Arabic and English screens designed side by side."],
       ["Build and content", "Catalogue, certificates and profile loaded, and Arabic checked by your reviewer."],
       ["Launch", "Domain and accounts in your company's name, both languages submitted to Google."],
+    ],
+  },
+  scope: {
+    heading: "Saudi supplier websites: give buyers a usable catalogue",
+    paras: [
+      "For a supplier serving Saudi buyers, plan product groups, brand pages, certificates and a downloadable company profile before the design. A catalogue enquiry route is different from a store checkout: tell us which your company needs.",
+      "Technical Trade Co. in Al Khobar is an existing Saudi project. Its website groups telecom, networking and industrial products by category and brand, with certifications, a profile download and contact paths for quotes.",
+      "Use the enquiry form to specify your Saudi city, catalogue or company-site scope, current website and Arabic content readiness. We work remotely from Kozhikode and provide a written quote in SAR or USD; we have no Saudi office.",
+    ],
+    links: [
+      ["Technical Trade Co.: Al Khobar supplier website case study", "/works/technical-trade-co"],
+      ["Product catalogue website development", "/website-development/catalogue-website-development"],
+      ["Explore business website development", "/website-development"],
+      ["Request a Saudi website quote", "#quote"],
     ],
   },
   form: {

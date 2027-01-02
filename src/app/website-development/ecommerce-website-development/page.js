@@ -13,6 +13,8 @@ import { PillLink, StickyMobileCTA } from "@/components/comparison/Interactive";
 import { PAD, OPEN_SANS, GLASS, OUTLINE, waLink, Label, Heading, HeroTitle, Grid, PetalSketch, FaqList } from "@/components/site/SiteUI";
 import EstimateWidget from "@/components/ecommerce/EstimateWidget";
 import ProjectQuoteForm from "@/components/site/ProjectQuoteForm";
+import ScopeSection from "@/components/site/ScopeSection";
+import { hreflangFor } from "@/lib/arabic";
 import { STORE_TYPES } from "@/components/ecommerce/costs";
 
 /* ════════════════════════════════════════════════════════════════
@@ -33,7 +35,7 @@ const DESCRIPTION =
 export const metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
-  alternates: { canonical: PAGE_URL },
+  alternates: { canonical: PAGE_URL, ...hreflangFor(PAGE_URL) },
   openGraph: {
     siteName: "Ivoniz LLP",
     title: "Ecommerce Website Development Company in Kerala",
@@ -136,18 +138,18 @@ const MARKETS = [
   },
   {
     label: "Other countries",
-    text: "Selling outside India and the GCC? We can build multi-currency stores and connect the payment gateway your customers use, working with you remotely from India.",
+    text: <>Selling outside India and the GCC? We can build multi-currency stores and connect the payment gateway your customers use, working with you remotely from India. See <Link href="/works/vnv-collections" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-white">the jewellery store we built in Rwanda</Link>, where customers order on WhatsApp and pay by Mobile Money.</>,
     cta: "Talk to our team",
     message: "Hi Ivoniz, I want to start an online store outside India.",
     location: "markets_international",
   },
 ];
 
-/* Real work from /works. Only Gaming Qatar is a full online store; the others are retail brand sites. */
+/* Real work from /works. Gaming Qatar and VNV Collections are full online stores; Arlocks is a retail brand site. */
 const STORES = [
   { title: "Gaming Qatar", category: "Online store · Qatar", url: "https://mygamehobbies.qa/", image: "/Portfolios/MYGAME_HOBBIES_ecommerce.webp", tag: "Live online store" },
+  { title: "VNV Collections", category: "Jewellery store · Kigali, Rwanda", url: "https://www.vnvcollection.com/", image: "/Portfolios/VNV_COLLECTIONS_ecommerce.webp", tag: "Live online store" },
   { title: "Arlocks Gents Wear", category: "Men's fashion · Kerala", url: "https://arlocksgentswear.com/", image: "/Portfolios/ARLOCKS_GENTS_WEAR.webp", tag: "Retail brand website" },
-  { title: "Posh Palette", category: "Fashion & accessories · Calicut", url: "https://poshpalette.in/", image: "/Portfolios/POSHPALETTE.webp", tag: "Retail brand website" },
 ];
 
 const FAQS = [
@@ -574,6 +576,21 @@ export default function EcommerceWebsiteDevelopmentPage() {
           </ul>
         </div>
       </section>
+
+      {/* ── SCOPE BRIEF ── */}
+      <ScopeSection
+        heading="Online-store planning for Gulf businesses"
+        paras={[
+          "Choose your market before choosing a payment gateway. Tell us where the business is registered, where you deliver, your products and whether you need English and Arabic. Gaming Qatar is an existing bilingual Shopify project; its case study describes the delivered features.",
+        ]}
+        links={[
+          ["Website and online-store development for Qatar", "/website-development/website-development-company-qatar"],
+          ["Website development for Dubai businesses", "/website-development/website-development-company-dubai"],
+          ["Website development for UAE businesses", "/website-development/web-development-company-uae"],
+          ["Website development for Saudi businesses", "/website-development/website-development-company-saudi-arabia"],
+          ["Explore the Gaming Qatar Shopify case study", "/works/gaming-qatar"],
+        ]}
+      />
 
       {/* ── QUOTE FORM ── */}
       <section id="quote" className={`relative py-14 sm:py-28 ${PAD} bg-black scroll-mt-20`}>

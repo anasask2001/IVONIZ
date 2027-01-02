@@ -378,7 +378,8 @@ export default function TechnicalSeoServicesPage() {
             <p className="mt-6 text-[15.5px] leading-relaxed text-white/65">
               Many digital marketing agencies don&apos;t have developers in-house. Agencies in Kerala and beyond can
               outsource technical SEO audit services to Ivoniz: we deliver audits under your brand, our developers
-              implement the fixes, and you get reports your clients can understand.
+              implement the fixes, and you get reports your clients can understand. Need development too? See our{" "}
+              <Link href="/offshore-development-partner" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-white">white-label development partnership</Link>.
             </p>
             <ul className="mt-6 grid gap-3 text-[15px] text-white/80 flex-1">
               <Check>Audits and reports under your brand</Check>

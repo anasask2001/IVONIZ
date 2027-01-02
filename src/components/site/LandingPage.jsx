@@ -12,6 +12,8 @@ import ProjectQuoteForm from "@/components/site/ProjectQuoteForm";
 import RelatedReading from "@/components/blog/RelatedReading";
 import ArFooter from "@/components/ar/ArFooter";
 import LanguageLink from "@/components/ar/LanguageLink";
+import ScopeSection, { HeroLinks } from "@/components/site/ScopeSection";
+import { hreflangFor } from "@/lib/arabic";
 
 /*
  * Shared template for the landing pages in the 30-page content plan
@@ -39,14 +41,14 @@ export function landingMetadata({ url, title, ogTitle, description, ogAlt, lang 
   return {
     title: { absolute: title },
     description,
-    alternates: { canonical: url },
+    alternates: { canonical: url, ...hreflangFor(url) },
     openGraph: { siteName: "Ivoniz LLP", title: ogTitle, description, url, type: "website", ...(lang === "ar" ? { locale: "ar" } : {}), images: [{ url: "/ivoniz-og-image.webp", width: 1734, height: 907, alt: ogAlt || ogTitle }] },
     twitter: { card: "summary_large_image", title: ogTitle, description, images: ["/ivoniz-og-image.webp"] },
     robots: { index: true, follow: true },
   };
 }
 
-function ClientCard({ c, t }) {
+export function ClientCard({ c, t = UI.en }) {
   return (
     <a href={c.url} target="_blank" rel="noopener noreferrer" className="group block">
       <span className="sr-only">{t.newTab}</span>
@@ -62,7 +64,7 @@ function ClientCard({ c, t }) {
 
 export default function LandingPage({ page }) {
   const {
-    url, schemaName, serviceType, areaServed = [], crumbs, label, h1, h1Outline, intro,
+    url, schemaName, pageName, introLinks, scope, serviceType, areaServed = [], crumbs, label, h1, h1Outline, intro,
     lang = "en", cta = "Get a Quote", waMessage, cards, notes, proof, process, costs, extra, form, faqs = [], faqAside, stickyLabel, relatedSlugs = [],
   } = page;
   const clients = (proof?.slugs || []).map(clientBySlug).filter(Boolean).map((c) => ({ ...c, ...proof.text?.[c.slug] }));
@@ -84,7 +86,7 @@ export default function LandingPage({ page }) {
         "@type": "WebPage",
         "@id": `${url}#webpage`,
         url,
-        name: schemaName,
+        name: pageName || schemaName,
         description: page.description,
         inLanguage: lang,
         isPartOf: { "@id": WEBSITE_ID },
@@ -119,7 +121,7 @@ export default function LandingPage({ page }) {
           <div className="mt-8"><Label>{label}</Label></div>
           <HeroTitle outline={h1Outline}>{h1}</HeroTitle>
           <div className="mt-10 grid lg:grid-cols-[1fr_auto] gap-8 lg:gap-16 items-end">
-            <p className="text-white/60 text-[16px] sm:text-[18px] leading-relaxed max-w-[720px]">{intro}</p>
+            <p className="text-white/60 text-[16px] sm:text-[18px] leading-relaxed max-w-[720px]">{intro}{introLinks && <HeroLinks links={introLinks} />}</p>
             <div className="flex flex-col sm:flex-row lg:flex-col gap-3">
               <PillLink href="#quote" solid label={cta} location="hero" />
               <PillLink href={waLink(waMessage)} external event="whatsapp_click" label={t.wa} location="hero" icon={<FaWhatsapp aria-hidden="true" />} />
@@ -251,6 +253,9 @@ export default function LandingPage({ page }) {
           </div>
         </section>
       )}
+
+      {/* ── SCOPE BRIEF ── */}
+      {scope && <ScopeSection {...scope} />}
 
       {/* ── QUOTE FORM ── */}
       <section id="quote" className={`relative py-14 sm:py-24 ${PAD} bg-black scroll-mt-20`}>

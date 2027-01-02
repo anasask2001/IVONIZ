@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { FaWhatsapp, FaEnvelope } from "react-icons/fa";
 import { track } from "@/components/comparison/Interactive";
-import { waLink, GLASS, OPEN_SANS } from "@/components/site/SiteUI";
+import { waLink, sentFrom, GLASS, OPEN_SANS } from "@/components/site/SiteUI";
 
 /*
  * Social media management quote form (SMM management brief CTA: platforms,
@@ -38,6 +38,7 @@ export default function SmmQuoteForm() {
       market ? `Main market: ${market}` : null,
       `Name: ${f.name}`,
       `WhatsApp: ${f.phone}`,
+      sentFrom(),
     ]
       .filter(Boolean)
       .join("\n");

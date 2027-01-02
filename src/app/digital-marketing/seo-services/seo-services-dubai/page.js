@@ -10,6 +10,7 @@ import { CLIENTS, domainOf } from "@/lib/clients";
 import { PillLink, StickyMobileCTA } from "@/components/comparison/Interactive";
 import { PAD, OPEN_SANS, GLASS, waLink, Label, Heading, HeroTitle, Grid, FaqList } from "@/components/site/SiteUI";
 import ProjectQuoteForm from "@/components/site/ProjectQuoteForm";
+import { HeroLinks } from "@/components/site/ScopeSection";
 
 /* ════════════════════════════════════════════════════════════════
    /digital-marketing/seo-services/seo-services-dubai — owns "seo services dubai"
@@ -137,9 +138,14 @@ export default function SeoDubaiPage() {
               We&apos;re an SEO and web development team in Kozhikode, Kerala. We don&apos;t have an office in Dubai: we
               work with UAE businesses remotely, in Gulf time. You get technical fixes from our own developers, on-page
               and local SEO, and a monthly report on the enquiries it brings.
+              <HeroLinks links={[
+                ["Compare our technical, on-page and ecommerce SEO services", "/digital-marketing/seo-services"],
+                ["Docview: Dubai business-services website case study", "/works/docview-business-services"],
+                ["Elnyca: Dubai trading website case study", "/works/elnyca-solutions"],
+              ]} />
             </p>
             <div className="flex flex-col sm:flex-row lg:flex-col gap-3">
-              <PillLink href="#quote" solid label="Get a Free SEO Audit" location="hero" event="audit_click" />
+              <PillLink href="#quote" solid label="Request a Dubai SEO Audit in AED" location="hero" event="audit_click" />
               <PillLink href={waLink("Hi Ivoniz, I'd like SEO for my business in Dubai / UAE. Can we talk in Gulf time?")} external event="whatsapp_click" label="WhatsApp in Gulf Time" location="hero" icon={<FaWhatsapp aria-hidden="true" />} />
             </div>
           </div>

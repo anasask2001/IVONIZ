@@ -7,6 +7,8 @@ import {
 import Footer from "@/components/Footer";
 import RelatedReading from "@/components/blog/RelatedReading";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import { HeroLinks } from "@/components/site/ScopeSection";
+import GulfLinks from "@/components/site/GulfLinks";
 import { WEBSITE_ID, ORG_ID, organizationSchema } from "@/lib/schema";
 import { PillLink, StickyMobileCTA } from "@/components/comparison/Interactive";
 import { PAD, OPEN_SANS, GLASS, OUTLINE, waLink, Label, Heading, HeroTitle, Grid, PetalSketch, FaqList } from "@/components/site/SiteUI";
@@ -27,9 +29,9 @@ import MarketingAuditForm from "@/components/marketing/MarketingAuditForm";
    ════════════════════════════════════════════════════════════════ */
 
 const PAGE_URL = "https://ivoniz.com/digital-marketing";
-const TITLE = "Digital Marketing Agency in Calicut, Kerala | Ivoniz LLP";
+const TITLE = "Digital Marketing for Kerala & Dubai | Ivoniz LLP";
 const DESCRIPTION =
-  "Digital marketing agency in Calicut, Kerala. SEO, Google Ads, social media and lead generation that bring real enquiries. See packages and get a free audit.";
+  "SEO, Google Ads and social media from our Calicut, Kerala team. Explore digital marketing for Dubai businesses, compare services and request an audit.";
 
 export const metadata = {
   title: { absolute: TITLE },
@@ -37,7 +39,7 @@ export const metadata = {
   alternates: { canonical: PAGE_URL },
   openGraph: {
     siteName: "Ivoniz LLP",
-    title: "Digital Marketing Agency in Calicut | SEO, Ads & Social Media",
+    title: TITLE,
     description: DESCRIPTION,
     url: PAGE_URL,
     type: "website",
@@ -45,7 +47,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Digital Marketing Agency in Calicut | SEO, Ads & Social Media",
+    title: TITLE,
     description: DESCRIPTION,
     images: ["/ivoniz-og-image.webp"],
   },
@@ -137,7 +139,7 @@ const schema = {
       "@type": "WebPage",
       "@id": `${PAGE_URL}#webpage`,
       url: PAGE_URL,
-      name: "Digital Marketing Agency in Calicut, Kerala",
+      name: TITLE,
       description: DESCRIPTION,
       inLanguage: "en-IN",
       isPartOf: { "@id": WEBSITE_ID },
@@ -186,6 +188,10 @@ export default function DigitalMarketingPage() {
               sales for your business. We combine SEO, Google Ads, social media marketing and conversion-focused
               websites, and we report on leads, not likes. We work with businesses across Kerala and India, from local
               shops and clinics to schools, real estate and ecommerce brands.
+              <HeroLinks links={[
+                ["Digital marketing for Dubai businesses", "/digital-marketing/digital-marketing-agency-dubai"],
+                ["SEO services for Dubai businesses", "/digital-marketing/seo-services/seo-services-dubai"],
+              ]} />
             </p>
             <div className="order-first lg:order-none flex flex-col sm:flex-row lg:flex-col gap-3">
               <PillLink href="#quote" solid label="Get a Free Marketing Audit" location="hero" event="audit_click" />
@@ -450,6 +456,16 @@ export default function DigitalMarketingPage() {
           </article>
         </div>
       </section>
+
+      <GulfLinks
+        heading="Digital marketing for UAE businesses"
+        text="We also run SEO and ads for businesses in the UAE. The work is done remotely from Kozhikode, with calls in Gulf time and quotes in AED. We have no office in the Gulf."
+        links={[
+          ["Digital marketing for Dubai businesses", "/digital-marketing/digital-marketing-agency-dubai"],
+          ["SEO services for Dubai and the UAE", "/digital-marketing/seo-services/seo-services-dubai"],
+          ["Local SEO and Google Maps in Dubai", "/digital-marketing/seo-services/local-seo-dubai"],
+        ]}
+      />
 
       {/* ── FAQ ── */}
       <section className={`py-14 sm:py-28 ${PAD}`} style={{ background: "#0a0a0a" }}>

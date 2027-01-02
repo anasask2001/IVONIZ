@@ -42,7 +42,7 @@ const page = {
       the Arabic text is written or checked by a native speaker, never left to machine translation.
     </>
   ),
-  cta: "Get a Quote",
+  cta: "Get an Arabic Website Quote",
   waMessage: "Hi Ivoniz, I need an English and Arabic website for my business in the Gulf.",
   cards: {
     label: "What Goes Into It",

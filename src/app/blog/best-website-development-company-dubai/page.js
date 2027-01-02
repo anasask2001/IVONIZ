@@ -257,7 +257,7 @@ export default function Page() {
       </ul>
       <p>
         You can also watch <Link href="/clients">video reviews from our clients</Link>, and see how we work with UAE
-        businesses on our <Link href={`${W}/website-development-company-dubai`}>Dubai website development page</Link>.
+        businesses on our <Link href={`${W}/website-development-company-dubai`}>web design page for Dubai businesses</Link>.
       </p>
 
       <h2 id="next">A simple way to decide</h2>

@@ -10,13 +10,15 @@ import { CLIENTS, domainOf } from "@/lib/clients";
 import { PillLink, StickyMobileCTA } from "@/components/comparison/Interactive";
 import { PAD, OPEN_SANS, GLASS, waLink, Label, Heading, HeroTitle, Grid, FaqList } from "@/components/site/SiteUI";
 import LanguageLink from "@/components/ar/LanguageLink";
+import ScopeSection, { HeroLinks } from "@/components/site/ScopeSection";
+import { hreflangFor } from "@/lib/arabic";
 import ProjectQuoteForm from "@/components/site/ProjectQuoteForm";
 import { WP_DUBAI_RANGE, CATALOGUE_PACKAGES, STORE_TYPES, PORTAL_PACKAGES } from "@/components/ecommerce/costs";
 
 /* ════════════════════════════════════════════════════════════════
    L1 — /website-development/website-development-company-dubai
    Owns: "website design in dubai" (Ubersuggest UAE: 880/mo, SD 58, $11.56 CPC,
-   Dec 2026; title, H1 and design section target it since 31 Dec 2026),
+   Dec 2026). Title and H1 target "web design company in Dubai" since 2 Jan 2027),
    "website development company in dubai" (Ubersuggest UAE: 2,900/mo,
    SD 42, $11.91 CPC), "web design company dubai" (1,900/mo, SD 22, $15.41),
    "best web design company dubai" (720) and "best website development
@@ -28,16 +30,16 @@ import { WP_DUBAI_RANGE, CATALOGUE_PACKAGES, STORE_TYPES, PORTAL_PACKAGES } from
    ════════════════════════════════════════════════════════════════ */
 
 const PAGE_URL = "https://ivoniz.com/website-development/website-development-company-dubai";
-const TITLE = "Website Design in Dubai & Web Development | Ivoniz LLP";
-const OG_TITLE = "Website Design and Development in Dubai";
+const TITLE = "Web Design Company in Dubai | Website Design and Development | Ivoniz";
+const OG_TITLE = TITLE;
 const DESCRIPTION =
-  "Website design in Dubai for businesses that need enquiries: English and Arabic websites, online stores and SEO basics built in. Quotes in AED, remote team.";
+  "Web design company in Dubai for UAE businesses: websites, online stores and web apps in English and Arabic, delivered remotely from Kerala. Request an AED quote.";
 
 export const metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
-  alternates: { canonical: PAGE_URL },
-  openGraph: { siteName: "Ivoniz LLP", title: OG_TITLE, description: DESCRIPTION, url: PAGE_URL, type: "website", images: [{ url: "/ivoniz-og-image.webp", width: 1734, height: 907, alt: "Website development for Dubai and UAE businesses by Ivoniz" }] },
+  alternates: { canonical: PAGE_URL, ...hreflangFor(PAGE_URL) },
+  openGraph: { siteName: "Ivoniz LLP", title: OG_TITLE, description: DESCRIPTION, url: PAGE_URL, type: "website", images: [{ url: "/ivoniz-og-image.webp", width: 1734, height: 907, alt: "Web design company in Dubai: website design and development by Ivoniz" }] },
   twitter: { card: "summary_large_image", title: OG_TITLE, description: DESCRIPTION, images: ["/ivoniz-og-image.webp"] },
   robots: { index: true, follow: true },
 };
@@ -91,6 +93,7 @@ const CHOOSE = [
 const FAQS = [
   { q: "What does a web development agency do?", a: "A web development agency plans, designs, builds and maintains websites and web applications. A full-service agency covers UI/UX design, front-end and back-end development, ecommerce, integrations, SEO setup at launch and ongoing support, so you deal with one team rather than several." },
   { q: "Do you have an office in Dubai?", a: "No. Our team is in Kozhikode, Kerala, India. We work with UAE businesses remotely: video calls and WhatsApp in Gulf time, and a private link where you review the site as it's built." },
+  { q: "What should I ask a web design company in Dubai before signing?", a: "Ask for live sites you can open, who will actually do the work, what the quote includes and leaves out, who owns the domain, code and logins, who writes and checks the Arabic, and what support costs after launch. Get the answers in writing. We're happy to answer all of them." },
   { q: "How much does website design in Dubai cost?", a: `It depends on the type. As a guide, a bilingual English and Arabic business website on WordPress typically costs ${WP_DUBAI_RANGE}, and an online store starts around ${low(STORE_TYPES[0].aed)}. These are typical market ranges; we send a written quote in AED once we know your pages and features.` },
   { q: "Have you built websites for UAE businesses?", a: "Yes. This page lists the websites we've built for businesses in the UAE, Saudi Arabia and Qatar, with links to each live site so you can judge the work yourself." },
   { q: "Can you build an Arabic website?", a: "Yes, we build English and Arabic websites with right-to-left layouts, Arabic fonts and the language tags Google uses. The Arabic text itself should be written or checked by a native speaker, either your team or a translator you choose." },
@@ -154,15 +157,18 @@ export default function WebsiteDubaiPage() {
             <LanguageLink url={PAGE_URL} />
           </div>
           <div className="mt-8"><Label>Dubai · UAE · Remote team in Kerala</Label></div>
-          <HeroTitle outline="and Development in Dubai">Website Design</HeroTitle>
+          <HeroTitle outline="in Dubai">Web Design Company</HeroTitle>
           <div className="mt-10 grid lg:grid-cols-[1fr_auto] gap-8 lg:gap-16 items-end">
             <p className="text-white/60 text-[16px] sm:text-[18px] leading-relaxed max-w-[720px]">
-              We&apos;re a web design and development company that builds websites, online stores and web apps for
-              Dubai and UAE businesses, in English and Arabic. Our team is in Kozhikode, Kerala, and we don&apos;t have an office in
+              Looking for a web design company in Dubai? We build websites, online stores and web apps for UAE
+              businesses, in English and Arabic. Our team is in Kozhikode, Kerala, and we don&apos;t have an office in
               Dubai: projects run on video calls and WhatsApp in Gulf time, with a written quote in AED.
+              <HeroLinks links={[
+                ["Web design and development services and delivery process", "/website-development"],
+              ]} />
             </p>
             <div className="flex flex-col sm:flex-row lg:flex-col gap-3">
-              <PillLink href="#quote" solid label="Get a Quote in AED" location="hero" />
+              <PillLink href="#quote" solid label="Request a Dubai Website Quote in AED" location="hero" />
               <PillLink href={waLink("Hi Ivoniz, I need a website for my business in Dubai / UAE. Can we talk in Gulf time?")} external event="whatsapp_click" label="WhatsApp in Gulf Time" location="hero" icon={<FaWhatsapp aria-hidden="true" />} />
             </div>
           </div>
@@ -199,7 +205,10 @@ export default function WebsiteDubaiPage() {
       <section className={`relative py-14 sm:py-24 ${PAD} bg-white text-black`}>
         <div className="mx-auto max-w-[1100px]">
           <Label dark={false}>Website Design</Label>
-          <Heading dark={false}>What our website design in Dubai includes</Heading>
+          <Heading dark={false}>What our web design services in Dubai include</Heading>
+          <p className="mt-5 text-[16px] text-black/60 leading-relaxed max-w-[760px]">
+            Every website design in Dubai we take on covers these parts, whether it&apos;s a five-page company site or an online store.
+          </p>
           <div className="mt-10 grid md:grid-cols-2 gap-x-10 gap-y-8">
             {DESIGN.map(([t, d]) => (
               <div key={t} className="border-t border-black/10 pt-5">
@@ -259,7 +268,7 @@ export default function WebsiteDubaiPage() {
               <a key={c.slug} href={c.url} target="_blank" rel="noopener noreferrer" className="group block">
                 <span className="sr-only">Opens in a new tab: </span>
                 <div className="relative aspect-[2/1] rounded-xl overflow-hidden bg-white border border-black/8">
-                  <Image src={c.image} alt={`${c.title} website built by Ivoniz`} fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.03]" />
+                  <Image src={c.image} alt={`${c.title} website designed and built by Ivoniz`} fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.03]" />
                 </div>
                 <h3 className="mt-4 text-[18px] font-semibold leading-snug">{c.title}</h3>
                 <p className="mt-0.5 text-[13.5px] text-black/55">{c.location} · {domainOf(c.url)}</p>
@@ -334,6 +343,23 @@ export default function WebsiteDubaiPage() {
           </ol>
         </div>
       </section>
+
+      {/* ── SCOPE BRIEF ── */}
+      <ScopeSection
+        heading="Dubai service websites: scope and project evidence"
+        paras={[
+          "A Dubai service website needs pages for the services buyers ask about and a clear next step from each page. For a bilingual build, confirm who will supply and approve the Arabic copy before agreeing the schedule.",
+          "DocView in Al Qusais is an existing Dubai project with separate service pages, founder FAQs and an Arabic version. Elnyca Solutions is another Dubai project with distinct pages for its procurement, IT and trading business lines.",
+          "For your written AED quote, use the form below to share your location, website type, current site and languages. Delivery is remote from Kozhikode, Kerala; we have no Dubai office.",
+        ]}
+        links={[
+          ["DocView: Dubai service website case study", "/works/docview-business-services"],
+          ["Elnyca: Dubai trading website case study", "/works/elnyca-solutions"],
+          ["Compare website development options", "/website-development"],
+          ["Website development for the wider UAE", "/website-development/web-development-company-uae"],
+          ["Request a Dubai website quote", "#quote"],
+        ]}
+      />
 
       {/* ── QUOTE FORM ── */}
       <section id="quote" className={`relative py-14 sm:py-24 ${PAD} scroll-mt-20`} style={{ background: "#0a0a0a" }}>

@@ -23,11 +23,12 @@ const PATH = `${W}/web-development-company-uae`;
 
 const page = {
   url: `https://ivoniz.com${PATH}`,
-  title: "Web Development Company for UAE Businesses | Ivoniz LLP",
-  ogTitle: "Web Development Services for UAE Businesses",
+  title: "Website Development for UAE Businesses | Ivoniz, Kerala",
+  ogTitle: "Website Development for UAE Businesses | Ivoniz, Kerala",
   description:
-    "Web development services for UAE companies in Sharjah, Ajman, Ras Al Khaimah and every emirate: websites, stores and portals with a written quote in AED.",
+    "Websites, product catalogues and stores for UAE businesses, built remotely from Kerala. See UAE client work, plan your emirates and languages, and get an AED quote.",
   schemaName: "Web Development Services for UAE Businesses",
+  pageName: "Website Development for UAE Businesses | Ivoniz, Kerala",
   serviceType: "Web development",
   areaServed: [{ "@type": "Country", name: "United Arab Emirates" }, { "@type": "City", name: "Sharjah" }, { "@type": "City", name: "Ajman" }, { "@type": "City", name: "Ras Al Khaimah" }],
   crumbs: [
@@ -44,7 +45,7 @@ const page = {
       Kozhikode, Kerala. We don&apos;t have a UAE office. You get a written quote in AED and live UAE sites to check first.
     </>
   ),
-  cta: "Get a Quote in AED",
+  cta: "Get a UAE Website Quote",
   waMessage: "Hi Ivoniz, I need a website for my company in the UAE. We're based in: ",
   cards: {
     label: "Services",
@@ -82,6 +83,7 @@ const page = {
     heading: "UAE companies we've built websites for",
     intro: "A water supplier delivering in Dubai, Sharjah and Ajman, a general trading company and a business consultancy. All three are live, so open them on your phone.",
     slugs: ["sky-pure-water", "elnyca-solutions", "capitalcore"],
+    footer: <>Details of each project: <Link href="/works/sky-pure-water" className={LINK_DARK}>Sky Pure Water</Link>, <Link href="/works/elnyca-solutions" className={LINK_DARK}>Elnyca</Link> and <Link href="/works/capitalcore" className={LINK_DARK}>CapitalCore</Link> case studies. Are you an agency with UAE clients? See our <Link href="/offshore-development-partner" className={LINK_DARK}>offshore development partnership</Link>.</>,
   },
   extra: (
     <MarketTable
@@ -93,7 +95,7 @@ const page = {
         ["Sharjah", "Catalogue and enquiry pages, and a clear statement of which other emirates you deliver to", <Link key="s" href="#quote" className={LINK_DARK}>Get a quote</Link>],
         ["Ajman, Umm Al Quwain", "A small, fast site with service areas, prices where possible and WhatsApp", <Link key="a" href="#quote" className={LINK_DARK}>Get a quote</Link>],
         ["Ras Al Khaimah, Fujairah", "Enough detail for buyers who may never visit you: products, capacity, photos and documents", <Link key="r" href="#quote" className={LINK_DARK}>Get a quote</Link>],
-        ["Dubai", "Standing out in a crowded search market, often in two languages", <Link key="d" href={`${W}/website-development-company-dubai`} className={LINK_DARK}>Web design for Dubai</Link>],
+        ["Dubai", "Standing out in a crowded search market, often in two languages", <Link key="d" href={`${W}/website-development-company-dubai`} className={LINK_DARK}>Web design company for Dubai</Link>],
         ["Abu Dhabi, Al Ain", "Corporate and supplier sites that show credentials clearly", <Link key="ad" href={`${W}/web-development-company-abu-dhabi`} className={LINK_DARK}>Web development for Abu Dhabi</Link>],
       ]}
     />
@@ -129,6 +131,19 @@ const page = {
       ["Design review", "Phone and desktop screens on a private link, for you to comment on and approve."],
       ["Build and test", "Forms, WhatsApp, VAT and payments tested before anyone else sees the site."],
       ["Launch and handover", "Accounts in your name, Google set up, and a short training call."],
+    ],
+  },
+  scope: {
+    heading: "Plan a website for the emirates you actually serve",
+    paras: [
+      "For a UAE-wide company website, distinguish your business address from your service area. Tell us which emirates you serve, which services or products need their own pages, and whether customers should request a quote or order online.",
+      "CapitalCore in Sharjah is an existing UAE project: its website explains company setup packages and services and provides phone, email and WhatsApp contact paths. This is project evidence, not a claim that Ivoniz has a UAE office.",
+    ],
+    links: [
+      ["CapitalCore: Sharjah business setup website case study", "/works/capitalcore"],
+      ["Website design for Dubai businesses", "/website-development/website-development-company-dubai"],
+      ["Explore our website development service", "/website-development"],
+      ["Request a UAE website quote", "#quote"],
     ],
   },
   form: {

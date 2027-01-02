@@ -7,6 +7,8 @@ import {
 import Footer from "@/components/Footer";
 import RelatedReading from "@/components/blog/RelatedReading";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import { HeroLinks } from "@/components/site/ScopeSection";
+import GulfLinks from "@/components/site/GulfLinks";
 import { WEBSITE_ID, ORG_ID, organizationSchema } from "@/lib/schema";
 import { PillLink, StickyMobileCTA } from "@/components/comparison/Interactive";
 import { PAD, OPEN_SANS, GLASS, OUTLINE, waLink, Label, Heading, HeroTitle, Grid, PetalSketch, FaqList } from "@/components/site/SiteUI";
@@ -25,9 +27,9 @@ import SoftwareQuoteForm from "@/components/software/SoftwareQuoteForm";
    ════════════════════════════════════════════════════════════════ */
 
 const PAGE_URL = "https://ivoniz.com/software-development";
-const TITLE = "Software Development Company in Calicut, Kerala | Ivoniz LLP";
+const TITLE = "Custom Software for UAE & GCC Businesses | Ivoniz, Kerala";
 const DESCRIPTION =
-  "Custom software development company in Calicut, Kerala. ERP, CRM, billing and business software built for your workflow. Talk to our team for a free quote.";
+  "Plan custom ERP, CRM and business software with our Kozhikode, Kerala team. Discuss UAE and GCC workflows, integrations and remote delivery in a written quote.";
 
 export const metadata = {
   title: { absolute: TITLE },
@@ -35,7 +37,7 @@ export const metadata = {
   alternates: { canonical: PAGE_URL },
   openGraph: {
     siteName: "Ivoniz LLP",
-    title: "Custom Software Development Company in Kerala & India",
+    title: TITLE,
     description: DESCRIPTION,
     url: PAGE_URL,
     type: "website",
@@ -43,7 +45,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Custom Software Development Company in Kerala & India",
+    title: TITLE,
     description: DESCRIPTION,
     images: ["/ivoniz-og-image.webp"],
   },
@@ -143,7 +145,7 @@ const schema = {
       "@type": "WebPage",
       "@id": `${PAGE_URL}#webpage`,
       url: PAGE_URL,
-      name: "Software Development Company in Calicut, Kerala",
+      name: TITLE,
       description: DESCRIPTION,
       inLanguage: "en-IN",
       isPartOf: { "@id": WEBSITE_ID },
@@ -191,7 +193,13 @@ export default function SoftwareDevelopmentPage() {
               Ivoniz is a software development company in Calicut (Kozhikode), Kerala, that builds custom business
               software around the way your team actually works. From ERP and CRM systems to GST billing, inventory and
               industry-specific software, we replace spreadsheets and disconnected tools with one secure system your
-              staff can use on any device. We work with businesses across Kerala and India.
+              staff can use on any device. We work with businesses across Kerala and India. For UAE and GCC
+              enquiries, discuss your workflows, integrations and remote-delivery requirements with our Kerala team before
+              agreeing the scope.
+              <HeroLinks links={[
+                ["Web applications and business portals for Dubai companies", "/website-development/web-application-development-dubai"],
+                ["AI chatbots and WhatsApp automation for UAE businesses", "/software-development/ai-chatbot-whatsapp-automation"],
+              ]} />
             </p>
             <div className="order-first lg:order-none flex flex-col sm:flex-row lg:flex-col gap-3">
               <PillLink href="#quote" solid label="Discuss Your Software Project" location="hero" />
@@ -496,6 +504,16 @@ export default function SoftwareDevelopmentPage() {
           </ul>
         </div>
       </section>
+
+      <GulfLinks
+        heading="Software for UAE and Gulf companies"
+        text="We build web apps, portals and automation for Gulf companies remotely from Kozhikode, with calls in Gulf time. We have no office in the Gulf. Agencies and IT companies can also outsource their client projects to us."
+        links={[
+          ["Web applications and portals for Dubai businesses", "/website-development/web-application-development-dubai"],
+          ["AI chatbots and WhatsApp automation", "/software-development/ai-chatbot-whatsapp-automation"],
+          ["Offshore development partnership for agencies and IT companies", "/offshore-development-partner"],
+        ]}
+      />
 
       {/* ── FAQ ── */}
       <section className={`py-14 sm:py-28 ${PAD}`} style={{ background: "#0a0a0a" }}>

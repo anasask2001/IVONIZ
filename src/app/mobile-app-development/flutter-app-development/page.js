@@ -351,7 +351,8 @@ export default function FlutterAppDevelopmentPage() {
             <p className="mt-6 text-white/60 text-[16px] leading-relaxed">
               Need Flutter skills on your team? Hire dedicated Flutter developers in India from Ivoniz for your product,
               or as white-label support for your agency. You work directly with the developers, with regular demos and
-              clear weekly progress.
+              clear weekly progress. For 6 or 12-month contracts, see our{" "}
+              <Link href="/offshore-development-partner" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-white">offshore development partnership</Link>.
             </p>
             <div className="mt-8 flex flex-col sm:flex-row lg:flex-col xl:flex-row gap-3">
               <PillLink href="#quote-hire" solid label="Hire Flutter Developers" location="hire_section" event="hire_click" />

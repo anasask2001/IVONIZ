@@ -169,7 +169,7 @@ export default function Page() {
       </p>
       <p>
         More useful than either: our{" "}
-        <Link href={`${W}/website-development-company-dubai`}>Dubai website development page</Link> links to every
+        <Link href={`${W}/website-development-company-dubai`}>web design page for Dubai businesses</Link> links to every
         Gulf website we&apos;ve built, so you can open them and judge the work yourself. If you&apos;d like to speak to one
         of our clients before you decide, ask us. Where a client is happy to take a call, we&apos;ll put you in touch.
       </p>

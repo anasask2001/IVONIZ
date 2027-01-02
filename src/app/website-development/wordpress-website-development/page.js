@@ -312,7 +312,8 @@ export default function WordPressWebsiteDevelopmentPage() {
             <p className="mt-6 text-white/60 text-[16px] leading-relaxed">
               Need ongoing WordPress help rather than a single project? Hire a dedicated WordPress developer from Ivoniz
               by the hour, by the month, or for a single project. It suits agencies that need white-label support and
-              businesses with regular updates, new pages or plugin work.
+              businesses with regular updates, new pages or plugin work. Agencies with steady work can also read about our{" "}
+              <Link href="/offshore-development-partner" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-white">offshore development partnership</Link>.
             </p>
             <div className="mt-8 flex flex-col sm:flex-row lg:flex-col xl:flex-row gap-3">
               <PillLink href="#quote-hire" solid label="Hire a WordPress Developer" location="hire_section" />

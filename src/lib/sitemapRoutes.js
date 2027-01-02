@@ -61,6 +61,7 @@ const routes = [
   { path: "/mobile-app-development/android-app-development", priority: 0.9, changeFrequency: "monthly" },
   { path: "/mobile-app-development/native-app-development", priority: 0.85, changeFrequency: "monthly" },
   { path: "/mobile-app-development/app-development-cost-in-kerala", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/offshore-development-partner", priority: 0.9, changeFrequency: "monthly" },
   { path: "/software-development", priority: 0.9, changeFrequency: "monthly" },
   { path: "/software-development/erp-software-development", priority: 0.85, changeFrequency: "monthly" },
   { path: "/software-development/crm-software-development", priority: 0.85, changeFrequency: "monthly" },

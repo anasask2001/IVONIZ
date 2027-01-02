@@ -45,7 +45,7 @@ const page = {
       and WhatsApp in Oman time.
     </>
   ),
-  cta: "Get a Quote",
+  cta: "Get an Oman Website Quote",
   waMessage: "Hi Ivoniz, I need a website for my business in Oman. Can we talk?",
   cards: {
     label: "What We Build",
@@ -84,6 +84,7 @@ const page = {
     heading: "Gulf websites you can open now",
     intro: "We don't have an Oman client to show you yet. These are live sites we built for businesses in the UAE, Saudi Arabia and Qatar: a trading company, an industrial supplier and an online store.",
     slugs: ["elnyca-solutions", "technical-trade-co", "gaming-qatar"],
+    footer: <>More detail on each project: <Link href="/works" className={LINK_DARK}>case studies</Link>. Are you an agency in Oman? See our <Link href="/offshore-development-partner" className={LINK_DARK}>offshore development partnership</Link>.</>,
   },
   extra: (
     <>

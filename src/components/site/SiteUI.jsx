@@ -13,6 +13,10 @@ export const WA_NUMBER = "919645760023";
 /* Pre-filled WhatsApp link */
 export const waLink = (message) => `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(message)}`;
 
+/* Last line of every form message, so the team sees which page an enquiry came from.
+   Browser only: call it when the message is built, not while rendering. */
+export const sentFrom = () => `Sent from: ivoniz.com${window.location.pathname}`;
+
 /* Glass card style from the homepage stats row */
 export const GLASS = {
   background: "rgba(255,255,255,0.04)",

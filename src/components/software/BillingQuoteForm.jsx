@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { FaWhatsapp, FaEnvelope } from "react-icons/fa";
 import { track } from "@/components/comparison/Interactive";
-import { waLink, GLASS, OPEN_SANS } from "@/components/site/SiteUI";
+import { waLink, sentFrom, GLASS, OPEN_SANS } from "@/components/site/SiteUI";
 
 /*
  * Short billing-software lead form (brief: price- and time-sensitive buyer):
@@ -30,6 +30,7 @@ export default function BillingQuoteForm() {
       counters ? `Billing counters: ${counters}` : null,
       `Name: ${f.name}`,
       `Phone / WhatsApp: ${f.phone}`,
+      sentFrom(),
     ]
       .filter(Boolean)
       .join("\n");

@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { FaWhatsapp, FaEnvelope } from "react-icons/fa";
 import { track } from "@/components/comparison/Interactive";
-import { waLink, GLASS, OPEN_SANS } from "@/components/site/SiteUI";
+import { waLink, sentFrom, GLASS, OPEN_SANS } from "@/components/site/SiteUI";
 
 /*
  * App lead form with qualification fields from the SEO brief (platforms, stage,
@@ -77,6 +77,7 @@ export default function AppQuoteForm({ needs, tech, leadType = "mobile_app", pla
       f.phone ? `Phone / WhatsApp: ${f.phone}` : null,
       f.email ? `Email: ${f.email}` : null,
       f.message ? `About the app: ${f.message}` : null,
+      sentFrom(),
     ]
       .filter(Boolean)
       .join("\n");

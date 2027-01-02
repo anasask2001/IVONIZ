@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { FaWhatsapp, FaEnvelope } from "react-icons/fa";
 import { track } from "@/components/comparison/Interactive";
-import { waLink, GLASS, OPEN_SANS } from "@/components/site/SiteUI";
+import { waLink, sentFrom, GLASS, OPEN_SANS } from "@/components/site/SiteUI";
 
 /*
  * Short static-website lead form (budget buyers: every extra field loses leads).
@@ -46,6 +46,7 @@ export default function StaticQuoteForm() {
       `Name: ${f.name}`,
       f.phone ? `WhatsApp / phone: ${f.phone}` : null,
       f.message ? `Message: ${f.message}` : null,
+      sentFrom(),
     ]
       .filter(Boolean)
       .join("\n");

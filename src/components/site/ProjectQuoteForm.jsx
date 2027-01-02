@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { FaWhatsapp, FaEnvelope } from "react-icons/fa";
 import { track } from "@/components/comparison/Interactive";
-import { waLink, OPEN_SANS, GLASS } from "@/components/site/SiteUI";
+import { waLink, sentFrom, OPEN_SANS, GLASS } from "@/components/site/SiteUI";
 
 /*
  * Shared project enquiry form for service pages (website hub, Calicut page,
@@ -28,8 +28,8 @@ const STR = {
     name: "Name", phone: "Phone / WhatsApp (with country code)", email: "Email", site: "Current website (optional)", details: "Details (optional)",
     errPlace: "Please choose where your business is.", errContact: "Please add your name and a phone number or email so we can reply.",
     wa: "Send on WhatsApp", mail: "Send by email",
-    note: "Your details go straight to our team. We reply with questions about scope, then a written quote.",
-    noteStrict: "This opens WhatsApp or your email app with your details filled in. Press send there to reach us.",
+    note: "Your details go straight to our team. We usually reply within one working day, first with questions about scope, then a written quote.",
+    noteStrict: "This opens WhatsApp or your email app with your details filled in. Press send there to reach us. We usually reply within one working day.",
   },
   ar: {
     where: "أين يقع نشاطك التجاري؟", when: "متى تريد البدء؟ (اختياري)",
@@ -81,7 +81,7 @@ export default function ProjectQuoteForm({
       f.phone ? `الهاتف (Phone): ${f.phone}` : null,
       f.email ? `البريد (Email): ${f.email}` : null,
       f.message ? `التفاصيل (Details): ${f.message}` : null,
-      `Sent from: ivoniz.com${window.location.pathname}`,
+      sentFrom(),
     ].filter(Boolean).join("\n");
 
   const summary = () => lang === "ar" ? summaryAr() :
@@ -96,7 +96,7 @@ export default function ProjectQuoteForm({
       f.phone ? `Phone / WhatsApp: ${f.phone}` : null,
       f.email ? `Email: ${f.email}` : null,
       f.message ? `Details: ${f.message}` : null,
-      country ? `Sent from: ivoniz.com${window.location.pathname}` : null,
+      sentFrom(),
     ].filter(Boolean).join("\n");
 
   const send = (channel) => (e) => {

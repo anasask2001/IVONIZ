@@ -7,6 +7,7 @@ import {
 } from "react-icons/fa";
 import Footer from "@/components/Footer";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import { HeroLinks } from "@/components/site/ScopeSection";
 import { WEBSITE_ID, ORG_ID, organizationSchema } from "@/lib/schema";
 import { PillLink, StickyMobileCTA } from "@/components/comparison/Interactive";
 import { PAD, OPEN_SANS, GLASS, OUTLINE, waLink, Label, Heading, HeroTitle, Grid, PetalSketch, FaqList } from "@/components/site/SiteUI";
@@ -27,9 +28,9 @@ import AppQuoteForm from "@/components/app/AppQuoteForm";
    ════════════════════════════════════════════════════════════════ */
 
 const PAGE_URL = "https://ivoniz.com/mobile-app-development";
-const TITLE = "Mobile App Development Company in Kerala, India | Ivoniz LLP";
+const TITLE = "Mobile App Development for UAE & GCC | Ivoniz, Kerala";
 const DESCRIPTION =
-  "Mobile app development company in Kerala building Android, iOS and Flutter apps for businesses in India and the GCC. See typical app costs and get an estimate.";
+  "Android, iOS and Flutter app development for UAE and GCC businesses, delivered remotely from Kerala. Plan your backend, Arabic layouts and launch with our team.";
 
 export const metadata = {
   title: { absolute: TITLE },
@@ -37,7 +38,7 @@ export const metadata = {
   alternates: { canonical: PAGE_URL },
   openGraph: {
     siteName: "Ivoniz LLP",
-    title: "Mobile App Development Company | Android, iOS, Flutter",
+    title: TITLE,
     description: DESCRIPTION,
     url: PAGE_URL,
     type: "website",
@@ -45,7 +46,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mobile App Development Company | Android, iOS, Flutter",
+    title: TITLE,
     description: DESCRIPTION,
     images: ["/ivoniz-og-image.webp"],
   },
@@ -173,7 +174,7 @@ const schema = {
       "@type": "WebPage",
       "@id": `${PAGE_URL}#webpage`,
       url: PAGE_URL,
-      name: "Mobile App Development Company in Kerala, India & UAE",
+      name: TITLE,
       description: DESCRIPTION,
       inLanguage: "en",
       isPartOf: { "@id": WEBSITE_ID },
@@ -222,6 +223,10 @@ export default function MobileAppDevelopmentPage() {
               businesses in Kerala, across India and in the GCC. One team handles the app design, development, the
               backend and admin panel, and Play Store and App Store submission, so you deal with one point of contact
               from idea to launch.
+              <HeroLinks links={[
+                ["Web applications and portals for Dubai businesses", "/website-development/web-application-development-dubai"],
+                ["Ecommerce websites for Dubai businesses", "/website-development/ecommerce-website-development/ecommerce-website-development-dubai"],
+              ]} />
             </p>
             <div className="order-first lg:order-none flex flex-col sm:flex-row lg:flex-col gap-3">
               <PillLink href="#estimate" solid label="Get a Free App Development Estimate" location="hero" event="estimate_click" />
@@ -477,6 +482,11 @@ export default function MobileAppDevelopmentPage() {
               phone. We build bilingual English–Arabic apps with right-to-left layouts, can connect local payment
               gateways such as PayTabs, Telr, Tap, Apple Pay and Mada, and host in the region where your data rules
               require it. Estimates are in AED.
+            </p>
+            <p className="mt-4 text-[15px] leading-relaxed text-white/65">
+              Need something beside the app? See <Link href="/website-development/web-application-development-dubai" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-white">web apps and portals for Dubai</Link>,{" "}
+              <Link href="/website-development/ecommerce-website-development/ecommerce-website-development-dubai" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-white">ecommerce websites for Dubai</Link>, or our{" "}
+              <Link href="/offshore-development-partner" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-white">offshore development partnership</Link> for agencies.
             </p>
             <div className="mt-8">
               <PillLink href={waLink(WA.gcc)} external solid event="whatsapp_click" label="Talk to Our App Team in Gulf Time" location="gcc_block" icon={<FaWhatsapp aria-hidden="true" />} />

@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { FaWhatsapp, FaEnvelope } from "react-icons/fa";
 import { track } from "@/components/comparison/Interactive";
-import { waLink, OPEN_SANS, GLASS } from "@/components/site/SiteUI";
+import { waLink, sentFrom, OPEN_SANS, GLASS } from "@/components/site/SiteUI";
 
 /*
  * WordPress lead form (fields from the SEO brief). Static site, so there is no
@@ -63,6 +63,7 @@ export default function WordPressQuoteForm() {
       f.phone ? `Phone / WhatsApp: ${f.phone}` : null,
       f.email ? `Email: ${f.email}` : null,
       f.message ? `Message: ${f.message}` : null,
+      sentFrom(),
     ]
       .filter(Boolean)
       .join("\n");

@@ -1,6 +1,6 @@
 # Ivoniz LLP
 
-> Ivoniz LLP is a digital marketing, website development, mobile app development, and AI solutions company headquartered in Kozhikode (Calicut), Kerala, India. Founded by Muhammed Anas. Live client websites in Kerala, the UAE, Saudi Arabia and Qatar are listed at https://ivoniz.com/works.
+> Ivoniz LLP is a digital marketing, website development, mobile app development, and AI solutions company headquartered in Kozhikode (Calicut), Kerala, India. Founded by Muhammed Anas. Live client websites in Kerala, the UAE, Saudi Arabia, Qatar and Rwanda are listed at https://ivoniz.com/works.
 
 ## Key Facts
 
@@ -11,7 +11,7 @@
 - Phone / WhatsApp: +91 96457 60023
 - Email: info@ivoniz.com (general), sales@ivoniz.com (sales), hr@ivoniz.com (careers)
 - Instagram: https://www.instagram.com/ivoniz.official/ (@ivoniz.official, the official account)
-- Portfolio: 14 live client websites (7 in Kerala, 6 in the UAE, Saudi Arabia and Qatar), each linked at https://ivoniz.com/works
+- Portfolio: 15 live client websites (7 in Kerala, 6 in the UAE, Saudi Arabia and Qatar, 1 in Rwanda), each linked at https://ivoniz.com/works
 - Mission: Transform ideas into powerful digital experiences.
 - Vision: To become a globally recognized technology company known for delivering innovative, reliable, and impactful digital solutions.
 
@@ -72,6 +72,7 @@ Calicut (Kozhikode), Kochi, and across Kerala, India — also serving clients na
 - [Hospital & Clinic Website Development](https://ivoniz.com/website-development/hospital-website-development): Websites for hospitals, clinics and dental practices: doctors, OP timings, click-to-call emergency, WhatsApp booking. Proof: Rivaura Hospital and Danthika Dental Zone.
 - [UI/UX Design for Websites and Apps](https://ivoniz.com/ui-ux-design): Wireframes, Figma designs, clickable prototypes and design systems for websites, mobile apps and dashboards; available standalone or with development, by the Kozhikode team that also builds the product.
 - [Website Development in Malappuram](https://ivoniz.com/website-development/website-development-company-in-malappuram): Websites for Malappuram district businesses by the Kozhikode team (no Malappuram office); clients in Areekode, Kondotty and Kooriyad.
+- [Offshore Development Partner](https://ivoniz.com/offshore-development-partner): White-label and offshore development for agencies and IT companies in the UAE, Qatar, Oman and Saudi Arabia, delivered remotely from Kozhikode, Kerala on 6 or 12-month contracts (no Gulf office).
 - [Software Development](https://ivoniz.com/software-development): Custom software development company in Calicut (Kozhikode), Kerala: ERP, CRM, GST billing and industry-specific business software, with costs and process.
 - [ERP Software Development](https://ivoniz.com/software-development/erp-software-development): Custom ERP software for manufacturers, distributors, retailers, schools and hospitals in Kerala and India: modules, industries, custom vs SAP/Odoo, costs and phased delivery.
 - [CRM Software Development](https://ivoniz.com/software-development/crm-software-development): Custom CRM software with WhatsApp Business API integration, lead capture from Facebook, IndiaMart and JustDial, call tracking, mobile app, industry CRMs and costs.

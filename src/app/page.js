@@ -14,6 +14,7 @@ import { webPageSchema, ORG_ID, organizationSchema } from "@/lib/schema";
 import { clientBySlug, CLIENTS as CLIENT_LIST, CLIENT_STATS } from "@/lib/clients";
 import { waLink } from "@/components/site/SiteUI";
 import ProjectQuoteForm from "@/components/site/ProjectQuoteForm";
+import { hreflangFor } from "@/lib/arabic";
 
 /* Code-split below-the-fold sections — still statically prerendered
    (no ssr:false) so content stays in the static HTML for SEO/no-JS,
@@ -24,10 +25,22 @@ const ShowcaseSections = dynamic(() => import("@/components/ShowcaseSections"));
 const SelectedWorks    = dynamic(() => import("@/components/SelectedWorks"));
 
 /* ── JSON-LD — WebPage and Service catalog. ───────────────────── */
+const TITLE = "Web & App Development for UAE & GCC | Ivoniz, Kerala";
+const DESCRIPTION =
+  "Websites, mobile apps and digital marketing for UAE and GCC businesses, delivered remotely from Kozhikode, Kerala. Explore Gulf work and request a quote.";
+
+export const metadata = {
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
+  alternates: { canonical: "https://ivoniz.com/", ...hreflangFor("/") },
+  openGraph: { type: "website", locale: "en_IN", url: "https://ivoniz.com/", siteName: "Ivoniz LLP", title: TITLE, description: DESCRIPTION, images: [{ url: "/ivoniz-og-image.webp", width: 1734, height: 907, alt: "Ivoniz LLP — Web & App Development Company in Kerala" }] },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: ["/ivoniz-og-image.webp"] },
+};
+
 const homePageSchema = webPageSchema({
   url: "https://ivoniz.com/",
-  name: "Ivoniz LLP | Web & App Development Company in Kerala",
-  description: "Ivoniz LLP is a web development, mobile app development, and digital marketing company in Kozhikode, Kerala — scalable apps, websites, and AI tools.",
+  name: TITLE,
+  description: DESCRIPTION,
 });
 
 const homeServiceSchema = {
@@ -122,7 +135,7 @@ const SERVICES = [
 ];
 
 /* Real client projects (same data as /works) — cards link to the live sites */
-const WORKS = ["posh-palette", "nizra-gold-and-diamonds", "rivaura-hospital", "opiz-global"].map(clientBySlug);
+const WORKS = ["vnv-collections", "nizra-gold-and-diamonds", "rivaura-hospital", "posh-palette"].map(clientBySlug);
 
 const PARTNERS = ["React","Next.js","Flutter","Node.js","MongoDB","AWS","Firebase","WordPress","Figma","PostgreSQL","Shopify","Tailwind CSS"];
 
@@ -355,7 +368,7 @@ export default function Home() {
       {/* ── CLIENTS — real client names only ── */}
       <section id="clients" className="py-20 sm:py-24 bg-[#060606] overflow-hidden">
         <p className="text-center text-[12px] sm:text-[11px] font-semibold tracking-[0.22em] uppercase text-white/50 mb-8 sm:mb-10">
-          Trusted by businesses across Kerala and the Gulf
+          Trusted by businesses in Kerala, the Gulf and Rwanda
         </p>
         <div className={`overflow-hidden ${EDGE_FADE}`}>
           <div className="flex animate-marquee gap-14 sm:gap-20 whitespace-nowrap">

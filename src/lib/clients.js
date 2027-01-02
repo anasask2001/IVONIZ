@@ -2,7 +2,7 @@
    Verified clients: every entry is a live website Ivoniz built.
    Single source for /works and /clients. Add new clients here only
    once their site is live, with a screenshot in /public/Portfolios.
-   region: "kerala" | "gcc" (UAE, Saudi Arabia, Qatar) | null if unknown
+   region: "kerala" | "gcc" (UAE, Saudi Arabia, Qatar) | "africa" | null if unknown
    slug → case-study page /works/<slug>. about: what the business does (from
    the client's own site); tech: platform detected on the live site (null if
    unknown); services: what Ivoniz delivered. Optional extras per project:
@@ -14,6 +14,26 @@
    ════════════════════════════════════════════════════════════════ */
 
 export const CLIENTS = [
+  {
+    title: "VNV Collections",
+    slug: "vnv-collections",
+    about: "VNV Collections is an online fashion jewellery shop in Kigali, Rwanda, selling necklaces, earrings, rings, bracelets and jewellery sets for women and men, with delivery across the country.",
+    tech: ["Next.js","React"],
+    services: ["Ecommerce store design","Custom online store development","Bag and WhatsApp checkout","Mobile-first build","On-page SEO setup"],
+    category: "Jewellery & E-Commerce",
+    location: "Kigali, Rwanda",
+    region: "africa",
+    url: "https://www.vnvcollection.com/",
+    gradient: "linear-gradient(135deg, #6b1530 0%, #2a0812 100%)",
+    image: "/Portfolios/VNV_COLLECTIONS_ecommerce.webp",
+    /* Screenshots of the live store, taken 2 Jan 2027. */
+    devices: {
+      laptop: { src: "/clients/vnv-collections/vnv-collections-laptop.webp", w: 1440, h: 686 },
+      tablet: { src: "/clients/vnv-collections/vnv-collections-tablet.webp", w: 1024, h: 640 },
+      mobile: { src: "/clients/vnv-collections/vnv-collections-mobile.webp", w: 390, h: 844 },
+    },
+    type: "fully-dynamic",
+  },
   {
     title: "Posh Palette",
     slug: "posh-palette",
@@ -237,7 +257,7 @@ export const CLIENTS = [
 /* Broad industry groups for the /clients "industries" strip, derived from
    the list above so the counts always match. */
 export const INDUSTRY_GROUPS = [
-  { name: "Retail & Fashion", match: ["Fashion & Accessories", "Men's Fashion", "Jewellery", "Gaming & E-Commerce"] },
+  { name: "Retail & Fashion", match: ["Fashion & Accessories", "Men's Fashion", "Jewellery", "Jewellery & E-Commerce", "Gaming & E-Commerce"] },
   { name: "Healthcare", match: ["Healthcare"] },
   { name: "Education", match: ["Art & Music Academy"] },
   { name: "Trading & Export", match: ["Agro-Food Export & Logistics", "Water Trading", "General Trading"] },
@@ -258,10 +278,11 @@ export const clientBySlug = (slug) => CLIENTS.find((c) => c.slug === slug);
 /* Verifiable headline numbers, computed from the list above so they can't
    drift. Used instead of unverified "1000+ websites / 5+ years" style stats. */
 /* GCC locations are "City, Country" or just "Country"; count the country part. */
-const COUNTRY = (c) => (c.region === "kerala" ? "India" : c.region === "gcc" ? c.location?.split(",").pop().trim() : null);
+const COUNTRY = (c) => (c.region === "kerala" ? "India" : c.region === "gcc" || c.region === "africa" ? c.location?.split(",").pop().trim() : null);
 export const CLIENT_STATS = {
   total: CLIENTS.length,
   kerala: CLIENTS.filter((c) => c.region === "kerala").length,
   gcc: CLIENTS.filter((c) => c.region === "gcc").length,
+  africa: CLIENTS.filter((c) => c.region === "africa").length,
   countries: new Set(CLIENTS.map(COUNTRY).filter(Boolean)).size,
 };

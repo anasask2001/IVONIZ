@@ -13,6 +13,7 @@ import { PillLink, StickyMobileCTA } from "@/components/comparison/Interactive";
 import { PAD, OPEN_SANS, GLASS, OUTLINE, waLink, Label, Heading, HeroTitle, Grid, PetalSketch, FaqList } from "@/components/site/SiteUI";
 import DemoCatalogue from "@/components/catalogue/DemoCatalogue";
 import ProjectQuoteForm from "@/components/site/ProjectQuoteForm";
+import ScopeSection from "@/components/site/ScopeSection";
 import { CATALOGUE_PACKAGES } from "@/components/ecommerce/costs";
 
 /* ════════════════════════════════════════════════════════════════
@@ -501,6 +502,19 @@ export default function CatalogueWebsiteDevelopmentPage() {
           </ul>
         </div>
       </section>
+
+      {/* ── SCOPE BRIEF ── */}
+      <ScopeSection
+        heading="Catalogue websites for UAE and Saudi buyers"
+        paras={[
+          "Technical Trade Co. in Al Khobar is an existing supplier project with categories, brands, certifications and a company profile download. For your catalogue, specify whether enquiries need product codes and quantities rather than an online checkout.",
+        ]}
+        links={[
+          ["Supplier website development for Saudi Arabia", "/website-development/website-development-company-saudi-arabia"],
+          ["Website development for Dubai businesses", "/website-development/website-development-company-dubai"],
+          ["Technical Trade Co. catalogue website case study", "/works/technical-trade-co"],
+        ]}
+      />
 
       {/* ── QUOTE FORM ── */}
       <section id="quote" className={`relative py-14 sm:py-28 ${PAD} bg-black scroll-mt-20`}>

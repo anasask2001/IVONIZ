@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { FaWhatsapp, FaEnvelope } from "react-icons/fa";
 import { track } from "@/components/comparison/Interactive";
-import { waLink, GLASS, OPEN_SANS } from "@/components/site/SiteUI";
+import { waLink, sentFrom, GLASS, OPEN_SANS } from "@/components/site/SiteUI";
 
 /*
  * Free ecommerce SEO audit form (Ecommerce SEO brief CTA: "10 product and
@@ -35,6 +35,7 @@ export default function EcomSeoAuditForm() {
       f.competitors.trim() ? `Top competitors: ${f.competitors.trim()}` : null,
       `Name: ${f.name}`,
       `Phone / WhatsApp: ${f.phone}`,
+      sentFrom(),
     ]
       .filter(Boolean)
       .join("\n");

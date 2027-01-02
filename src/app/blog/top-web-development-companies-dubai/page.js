@@ -168,7 +168,7 @@ export default function Page() {
       </ul>
       <p>
         If you&apos;d like to include us, our{" "}
-        <Link href={`${W}/website-development-company-dubai`}>Dubai website development page</Link> has the evidence for
+        <Link href={`${W}/website-development-company-dubai`}>web design page for Dubai businesses</Link> has the evidence for
         most of these points, including links to the Gulf websites we&apos;ve built. We&apos;re a remote team in
         Kozhikode, Kerala, with no UAE office, and we&apos;ll answer the rest of the scorecard in writing.
       </p>

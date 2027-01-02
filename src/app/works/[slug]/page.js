@@ -9,6 +9,8 @@ import { PillLink, StickyMobileCTA } from "@/components/comparison/Interactive";
 import { PAD, OPEN_SANS, GLASS, waLink, Label, Heading, HeroTitle, Grid, PetalSketch, FaqList } from "@/components/site/SiteUI";
 import ProjectQuoteForm from "@/components/site/ProjectQuoteForm";
 import RelatedReading from "@/components/blog/RelatedReading";
+import MarketTable from "@/components/site/MarketTable";
+import ScopeSection from "@/components/site/ScopeSection";
 import DeviceShots from "@/components/clients/DeviceShots";
 import { CLIENTS, INDUSTRY_GROUPS, TYPE_LABEL, clientBySlug, domainOf } from "@/lib/clients";
 import { caseStudyFor } from "@/lib/caseStudies";
@@ -37,7 +39,7 @@ const who = (r) => [r.name, r.role && r.name ? `${r.role.toLowerCase()} of ${r.o
 function relatedService(c) {
   if (/Healthcare/.test(c.category)) return { href: "/website-development/hospital-website-development", label: "hospital and clinic website development" };
   if (c.type === "static") return { href: "/website-development/static-website-development", label: "static website development" };
-  if (/Gaming|Fashion|Men's Fashion/.test(c.category)) return { href: "/website-development/ecommerce-website-development", label: "ecommerce website development" };
+  if (/E-Commerce|Gaming|Fashion|Men's Fashion/.test(c.category)) return { href: "/website-development/ecommerce-website-development", label: "ecommerce website development" };
   if (/Jewellery|Steel|Engineering|Export/.test(c.category)) return { href: "/website-development/catalogue-website-development", label: "product catalogue website development" };
   return { href: "/website-development", label: "website development" };
 }
@@ -282,6 +284,16 @@ export default async function ProjectPage({ params }) {
         </section>
       )}
 
+      {/* ── ANALYSIS (light table, where available) ── */}
+      {cs.analysis && <MarketTable label="Analysis" {...cs.analysis} />}
+
+      {/* ── DEVICE SCREENSHOTS (projects with no review; otherwise shown beside the review) ── */}
+      {c.devices && !c.review && (
+        <section className={`relative py-12 sm:py-24 ${PAD} bg-black`}>
+          <div className="mx-auto max-w-[1000px]"><DeviceShots devices={c.devices} title={c.title} /></div>
+        </section>
+      )}
+
       {/* ── CLIENT REVIEW + SHOWCASE (where available) ── */}
       {(c.review || c.showcase) && (
         <section className={`relative py-12 sm:py-24 ${PAD} bg-black`} aria-labelledby="review-heading">
@@ -378,6 +390,9 @@ export default async function ProjectPage({ params }) {
           </div>
         </section>
       )}
+
+      {/* ── DELIVERED SCOPE (where available) ── */}
+      {cs.scope && <ScopeSection id="case-study-scope" {...cs.scope} />}
 
       {/* ── QUOTE FORM, or the plain CTA when a project has no form ── */}
       {cs.form ? (

@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { FaWhatsapp, FaEnvelope } from "react-icons/fa";
 import { track } from "@/components/comparison/Interactive";
-import { waLink, GLASS, OPEN_SANS } from "@/components/site/SiteUI";
+import { waLink, sentFrom, GLASS, OPEN_SANS } from "@/components/site/SiteUI";
 
 /*
  * Software lead form (fields from the SEO brief): name, business name, phone,
@@ -55,6 +55,7 @@ export default function SoftwareQuoteForm() {
       `Name: ${f.name}`,
       `Phone / WhatsApp: ${f.phone}`,
       f.message ? `Message: ${f.message}` : null,
+      sentFrom(),
     ]
       .filter(Boolean)
       .join("\n");

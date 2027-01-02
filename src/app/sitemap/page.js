@@ -85,6 +85,7 @@ const SECTIONS = [
       ["CRM Software Development", `${S}/crm-software-development`],
       ["Billing Software", `${S}/billing-software-development`],
       ["AI Chatbots & WhatsApp Automation", `${S}/ai-chatbot-whatsapp-automation`],
+      ["Offshore Development Partner", "/offshore-development-partner"],
     ],
   },
   {

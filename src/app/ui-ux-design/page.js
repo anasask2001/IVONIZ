@@ -18,11 +18,12 @@ const PAGE_URL = "https://ivoniz.com/ui-ux-design";
 
 const page = {
   url: PAGE_URL,
-  title: "UI/UX Design Company in Kerala | Ivoniz LLP",
-  ogTitle: "UI/UX Design for Websites and Apps",
+  title: "UI/UX Design for UAE & GCC Websites & Apps | Ivoniz",
+  ogTitle: "UI/UX Design for UAE & GCC Websites & Apps | Ivoniz",
   description:
-    "UI/UX design for websites, apps and dashboards: wireframes, Figma designs and clickable prototypes from a Kozhikode team that also builds.",
+    "Figma designs, wireframes and prototypes for UAE and GCC websites, apps and dashboards. Arabic RTL layouts, delivered remotely from Kozhikode, Kerala.",
   schemaName: "UI/UX Design for Websites and Apps",
+  pageName: "UI/UX Design for UAE & GCC Websites & Apps | Ivoniz",
   serviceType: "UI/UX design",
   areaServed: [{ "@type": "State", name: "Kerala" }, { "@type": "Country", name: "India" }, { "@type": "Country", name: "United Arab Emirates" }],
   crumbs: [{ label: "UI/UX Design", href: "/ui-ux-design" }],

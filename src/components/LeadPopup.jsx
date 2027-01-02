@@ -29,7 +29,7 @@ const CLOSED_THIS_VISIT = "ivz_lead_popup_closed";
 const DONE_DAYS = 180;
 const KEY = "ivz_lead_popup";
 const T0 = "ivz_t0";
-const SKIP = [/^\/contact/, /^\/privacy/, /^\/terms/, /^\/sitemap/, /^\/company-information/, /^\/cookie-policy/, /^\/data-protection/, /^\/refund-policy/, /^\/disclaimer/];
+const SKIP = [/^\/contact/, /^\/offshore-development-partner/, /^\/privacy/, /^\/terms/, /^\/sitemap/, /^\/company-information/, /^\/cookie-policy/, /^\/data-protection/, /^\/refund-policy/, /^\/disclaimer/];
 const COUNTRIES = [
   { iso: "IN", name: "India", dial: "+91" },
   { iso: "AE", name: "United Arab Emirates", dial: "+971" },
@@ -205,6 +205,7 @@ export default function LeadPopup() {
       f.location.trim() ? `Location: ${f.location.trim()}` : null,
       "",
       `Message: ${f.message.trim()}`,
+      `Sent from: ivoniz.com${window.location.pathname}`,
     ].filter((l) => l !== null).join("\n");
 
   function done(channel) {

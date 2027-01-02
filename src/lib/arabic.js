@@ -12,7 +12,7 @@ export const ARABIC_PAGES = [
   { path: "/ar/web-development-company-abu-dhabi", en: `${W}/web-development-company-abu-dhabi`, label: "مواقع للشركات في أبوظبي" },
   { path: "/ar/website-development-company-qatar", en: `${W}/website-development-company-qatar`, label: "مواقع للشركات في قطر" },
   { path: "/ar/website-development-company-oman", en: `${W}/website-development-company-oman`, label: "مواقع للشركات في عُمان" },
-  { path: "/ar/ecommerce-website-development", en: `${W}/ecommerce-website-development`, pair: false, label: "تصميم المتاجر الإلكترونية" },
+  { path: "/ar/ecommerce-website-development", en: `${W}/ecommerce-website-development`, label: "تصميم المتاجر الإلكترونية" },
   { path: "/ar/arabic-website-development", en: `${W}/arabic-website-development`, label: "المواقع العربية وثنائية اللغة" },
 ];
 
@@ -24,6 +24,12 @@ export const englishFor = (arPath) => ARABIC_PAGES.find((p) => p.path === arPath
 export function alternatesFor(path) {
   const p = paired.find((x) => x.en === path || x.path === path);
   return p ? [["en", p.en], ["ar", p.path], ["x-default", p.en]] : null;
+}
+
+/* The same set for page metadata (spread into `alternates`). */
+export function hreflangFor(url) {
+  const set = alternatesFor(url.replace("https://ivoniz.com", "") || "/");
+  return set ? { languages: Object.fromEntries(set.map(([lang, path]) => [lang, `https://ivoniz.com${path}`])) } : {};
 }
 
 export const isArabicPath = (pathname) => /^\/ar(\/|$)/.test(pathname || "");

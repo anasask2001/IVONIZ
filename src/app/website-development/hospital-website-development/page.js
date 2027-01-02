@@ -36,7 +36,7 @@ const page = {
       Built by our team in Kozhikode, Kerala.
     </>
   ),
-  cta: "Get a Quote",
+  cta: "Get a Hospital Website Quote",
   waMessage: "Hi Ivoniz, I need a website for our hospital / clinic.",
   cards: {
     label: "What Patients Look For",

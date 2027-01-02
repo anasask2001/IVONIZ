@@ -4,7 +4,7 @@ import { CLIENT_TEXT, PROOF_FOOTER, ROWS, COST_COLS, TYPES, COUNTRIES, LANGUAGE_
 
 /* Arabic online-store page for the Gulf. Ubersuggest KSA (14 Dec 2026):
    تصميم متجر الكتروني 590/mo SD 17 (the largest Arabic term we found).
-   No hreflang pair: the English ecommerce page targets Kerala and India. */
+   hreflang pair of the English ecommerce page since 2 Jan 2027. */
 
 const PATH = `${W}/ecommerce-website-development`;
 

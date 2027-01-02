@@ -10,6 +10,7 @@
 
    Fields: seoTitle (≤60), description (≤158), h1, outline, intro,
    features [{title,text}], tips {heading, intro, items [[t,d]]},
+   analysis {heading, intro, cols, rows, footer} (optional table),
    faqs [{q,a}], form {heading, text, props}, links [{href,label}],
    relatedSlugs (blog), wa (WhatsApp message).
    ════════════════════════════════════════════════════════════════ */
@@ -17,6 +18,79 @@
 const W = "/website-development";
 
 export const CASE_STUDIES = {
+  /* ── VNV Collections, Rwanda (live store checked 2 Jan 2027) ───
+     No search volumes: Ubersuggest's daily limit was used up and Semrush has
+     no units. Orders are NOT paid on the website: never write that the store
+     takes Mobile Money at checkout. */
+  "vnv-collections": {
+    seoTitle: "Ecommerce Website in Rwanda: VNV Collections Case Study",
+    description: "How the VNV Collections jewellery store in Kigali works: WhatsApp orders, MTN MoMo and Airtel Money after confirmation, and delivery across Rwanda.",
+    h1: "Ecommerce Website",
+    outline: "for VNV Collections, Kigali",
+    intro: "VNV Collections sells fashion jewellery online from Kigali, Rwanda. Ivoniz LLP designed and built its store around the way its customers order: choose on a phone, send the order on WhatsApp, and pay by Mobile Money once the shop has confirmed it.",
+    features: [
+      { title: "WhatsApp checkout with an order ID", text: "Customers fill a bag and enter their details. The store then writes the whole order as a WhatsApp message with an order ID, ready to send." },
+      { title: "Mobile Money after confirmation", text: "Customers choose MTN MoMo or Airtel Money and pay only after the shop confirms the order. Nothing is charged on the website." },
+      { title: "Delivery by district", text: "The checkout asks for the district and can take an exact map location, so the rider can find the address. Kigali has free delivery over RF 30,000, and the bag shows how much more is needed." },
+      { title: "Filters for price, person and occasion", text: "Shoppers can search, sort, set a price range, shop for women, men or unisex, and open wedding and gift ideas in one tap." },
+      { title: "Guest checkout and accounts", text: "No account is needed to order. Customers who sign in, with Google or a password, can see their orders and follow delivery." },
+      { title: "Built for phones first", text: "A fixed bottom menu, a Buy now bar on product pages, and an option to add the store to the phone's home screen, where it opens like an app." },
+    ],
+    analysis: {
+      heading: "Why an online store in Rwanda needs a different checkout",
+      intro: "We went through the live store step by step. These are the decisions that shape it, and what another shop can learn from each one.",
+      cols: ["Decision", "How the store does it", "Why it helps"],
+      rows: [
+        ["Payment", "The shop confirms the order first, then sends Mobile Money details", "Stock and the delivery fee are settled before any money moves, so there is less to refund"],
+        ["Ordering", "The website builds the order; WhatsApp carries it", "The customer gets a real person to talk to, and the shop gets a complete order instead of a loose chat"],
+        ["Trust", "Every key page says the shop never asks for a MoMo PIN and names the one number to pay", "A first-time buyer's biggest worry is answered before they have to ask"],
+        ["Delivery", "Times and fees are shown for Kigali and for other districts", "Customers know what to expect before they order, not after"],
+        ["Basket size", "A progress bar in the bag counts up to free delivery", "It gives shoppers a clear, honest reason to add one more piece"],
+        ["Search", "Category and product pages name Kigali, and some add the Kinyarwanda and French words, such as impeta and bague for rings", "The pages can match more of the ways local customers search"],
+      ],
+      footer: "On 2 January 2027 the store listed 51 pieces in six categories, priced in Rwandan francs from RF 500 to RF 34,000. This is our analysis of how the store is built, not a report of its sales. Prices, stock and delivery terms can change.",
+    },
+    tips: {
+      heading: "Planning an online store in Rwanda or East Africa?",
+      intro: "Decide these five things before you ask anyone for a price:",
+      items: [
+        ["Pay now or pay after?", "Automatic payment at checkout is quicker. Paying after confirmation suits shops with limited stock or delivery fees that vary. Choose the one your team can run every day."],
+        ["Who answers WhatsApp?", "A WhatsApp checkout only works if someone replies. Set the hours, show them on the site, and agree who covers busy days."],
+        ["Set delivery zones first", "List where you deliver, how long it takes and what it costs. Put it on the product page, not only at checkout."],
+        ["Plan for phones and mobile data", "Keep pages light, photos compressed and buttons easy to reach with a thumb."],
+        ["Photograph before you build", "Two or three clear photos of each product, in the same light and size, do more for sales than any design effect."],
+      ],
+    },
+    faqs: [
+      { q: "Can you build an ecommerce website for a business in Rwanda?", a: "Yes. We designed and built the VNV Collections store in Kigali, and it is live now. Our team is in Kozhikode, India, and we have no office in Rwanda, so we work by WhatsApp, video call and email." },
+      { q: "Can my online store accept MTN MoMo and Airtel Money?", a: "Yes, in one of two ways. Customers can pay after you confirm the order, as VNV Collections does, or pay automatically at checkout through a payment provider. The second way needs a merchant account approved for your business, so we check what is available to you before we quote." },
+      { q: "Do I need an online payment gateway to start selling?", a: "No. VNV Collections takes orders through its website and WhatsApp, then collects Mobile Money after confirming each one. You can start that way and add automatic payment later if order numbers justify it." },
+      { q: "How much does an ecommerce website cost in Rwanda?", a: "It depends on the number of products, how customers will pay, delivery rules and languages. Tell us those four things and we'll send a written quote in US dollars." },
+      { q: "Do you work with businesses in other African countries?", a: "Yes, remotely. Payment and delivery differ in each country, so we start by checking which mobile money and card options your business can use." },
+    ],
+    form: {
+      heading: "Planning an online store in Africa?",
+      text: "Tell us what you sell, roughly how many products you have, and how your customers like to pay. We reply with questions and a written quote.",
+      props: {
+        idPrefix: "cs-vnv", subject: "online store", leadType: "ecommerce_quote", location: "case_study_vnv_form",
+        question: "What do you need?",
+        messageHint: "What you sell, number of products, how customers pay, and where you deliver.",
+        types: [{ id: "store", label: "New online store" }, { id: "whatsapp", label: "WhatsApp ordering store" }, { id: "redesign", label: "Store redesign" }, { id: "other", label: "Not sure yet" }],
+        places: ["Kigali", "Elsewhere in Rwanda", "Another African country", "UAE / GCC", "India", "Other"],
+        requirePlace: true,
+        phonePlaceholder: "+250 …",
+      },
+    },
+    links: [
+      { href: `${W}/ecommerce-website-development`, label: "Ecommerce website development" },
+      { href: "/works/nizra-gold-and-diamonds", label: "Jewellery showroom website case study" },
+      { href: "/works/gaming-qatar", label: "Shopify store case study" },
+      { href: "/digital-marketing/seo-services/ecommerce-seo-services", label: "Ecommerce SEO" },
+    ],
+    relatedSlugs: ["product-page-checklist", "cart-abandonment-reasons", "ecommerce-website-no-sales"],
+    wa: "Hi Ivoniz, I saw the VNV Collections store in Rwanda. I'd like an online store for my business.",
+  },
+
   /* ── 1. Hospital ─────────────────────────────────────────────── */
   "rivaura-hospital": {
     seoTitle: "Hospital Website Design: Rivaura Hospital Case Study",
@@ -113,6 +187,7 @@ export const CASE_STUDIES = {
     links: [
       { href: `${W}/catalogue-website-development`, label: "Catalogue website development" },
       { href: `${W}/ecommerce-website-development`, label: "Ecommerce website development" },
+      { href: "/works/vnv-collections", label: "Online jewellery store case study" },
       { href: "/works/posh-palette", label: "Fashion retail website case study" },
       { href: "/digital-marketing/social-media-marketing/instagram-marketing-services", label: "Instagram marketing" },
     ],
@@ -121,6 +196,19 @@ export const CASE_STUDIES = {
 
   /* ── 3. Shopify Qatar ────────────────────────────────────────── */
   "gaming-qatar": {
+    scope: {
+      heading: "Gaming Qatar: delivered store scope",
+      paras: [
+        "Qatar; Shopify online store. Ivoniz set up and designed the store for gaming gear, accessories and digital vouchers.",
+        "The delivered store includes English and Arabic, QAR pricing, a category menu, brand and best-seller sections, accounts, cart and checkout.",
+        "The evidence here describes the website and delivered features. No sales, traffic or conversion results are claimed.",
+      ],
+      links: [
+        ["Website and store development for Qatar businesses", "/website-development/website-development-company-qatar"],
+        ["Explore the matching website development service", "/website-development"],
+        ["Request a quote for a similar website", "#quote"],
+      ],
+    },
     seoTitle: "Shopify Store in Qatar: Gaming Qatar Case Study",
     description: "Gaming Qatar's Shopify store: QAR pricing, English and Arabic, dozens of product categories, cart and checkout. Built by Ivoniz LLP.",
     h1: "Shopify Store",
@@ -264,6 +352,19 @@ export const CASE_STUDIES = {
 
   /* ── 6. Saudi Arabia ─────────────────────────────────────────── */
   "technical-trade-co": {
+    scope: {
+      heading: "Technical Trade Co.: delivered catalogue scope",
+      paras: [
+        "Al Khobar, Saudi Arabia; semi-dynamic website built with Next.js and React. Ivoniz designed and built the supplier catalogue.",
+        "The delivered website includes category and brand pages, certifications, a company profile download, quote contacts and a careers page.",
+        "The evidence here describes the website and delivered features. No sales, traffic or conversion results are claimed.",
+      ],
+      links: [
+        ["Catalogue and company websites for Saudi businesses", "/website-development/website-development-company-saudi-arabia"],
+        ["Explore the matching website development service", "/website-development"],
+        ["Request a quote for a similar website", "#quote"],
+      ],
+    },
     seoTitle: "Website Design in Saudi Arabia: Technical Trade Co.",
     description: "Website for Technical Trade Co., a telecom and IT products supplier in Al Khobar, Saudi Arabia: product catalogue by brand, certifications and RFQ contact.",
     h1: "Website Design in Saudi Arabia",
@@ -413,6 +514,19 @@ export const CASE_STUDIES = {
 
   /* ── 9. UAE general trading ──────────────────────────────────── */
   "elnyca-solutions": {
+    scope: {
+      heading: "Elnyca Solutions: delivered trading website scope",
+      paras: [
+        "Dubai, UAE; semi-dynamic website built with Next.js and React. Ivoniz designed and built the website for Elnyca Solutions General Trading LLC.",
+        "The delivered website separates procurement, cybersecurity, IT and trading into business-line pages, with industry sections and departmental email, WhatsApp and map contacts.",
+        "The evidence here describes the website and delivered features. No sales, traffic or conversion results are claimed.",
+      ],
+      links: [
+        ["Website development for Dubai trading businesses", "/website-development/website-development-company-dubai"],
+        ["Explore the matching website development service", "/website-development"],
+        ["Request a quote for a similar website", "#quote"],
+      ],
+    },
     seoTitle: "Trading Company Website, Dubai: Elnyca Solutions",
     description: "Website for Elnyca Solutions General Trading LLC, Dubai: procurement, IT and cybersecurity, general trading and industries served, in one clear structure.",
     h1: "Trading Company Website",
@@ -460,6 +574,19 @@ export const CASE_STUDIES = {
 
   /* ── 10. UAE business setup (Sharjah) ───────────────────────── */
   capitalcore: {
+    scope: {
+      heading: "CapitalCore: delivered company website scope",
+      paras: [
+        "Sharjah, UAE; business setup consultancy website. Ivoniz designed and built the website for CapitalCore Business Solutions.",
+        "The delivered website explains company setup packages and services and includes a blog and direct phone, email and WhatsApp contact paths.",
+        "The evidence here describes the website and delivered features. No sales, traffic or conversion results are claimed.",
+      ],
+      links: [
+        ["Website development for UAE service businesses", "/website-development/web-development-company-uae"],
+        ["Explore the matching website development service", "/website-development"],
+        ["Request a quote for a similar website", "#quote"],
+      ],
+    },
     seoTitle: "Business Setup Consultant Website: CapitalCore, UAE",
     description: "Website for CapitalCore Business Solutions, Sharjah: business setup packages, company formation, banking support and a blog for UAE founders.",
     h1: "Business Setup Consultant Website",
@@ -506,6 +633,19 @@ export const CASE_STUDIES = {
 
   /* ── 11. UAE business setup (Dubai) ─────────────────────────── */
   "docview-business-services": {
+    scope: {
+      heading: "DocView: delivered service website scope",
+      paras: [
+        "Al Qusais, Dubai; semi-dynamic business setup website. Ivoniz designed and built the site for the consultancy.",
+        "The delivered website includes individual service pages, a company-formation guide, founder FAQs, an Arabic version and opening-hours and location information.",
+        "The evidence here describes the website and delivered features. No sales, traffic or conversion results are claimed.",
+      ],
+      links: [
+        ["Website design and development for Dubai businesses", "/website-development/website-development-company-dubai"],
+        ["Explore the matching website development service", "/website-development"],
+        ["Request a quote for a similar website", "#quote"],
+      ],
+    },
     seoTitle: "Business Setup Website Design, Dubai: DocView",
     description: "Website for DocView Business Setup in Dubai: step-by-step setup guide, service pages for visas, tax and PRO work, FAQs and an Arabic version.",
     h1: "Business Setup Website Design",

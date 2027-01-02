@@ -9,6 +9,7 @@ import {
 import Footer from "@/components/Footer";
 import RelatedReading from "@/components/blog/RelatedReading";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import { HeroLinks } from "@/components/site/ScopeSection";
 import { WEBSITE_ID, ORG_ID } from "@/lib/schema";
 import { PillLink, StickyMobileCTA } from "@/components/comparison/Interactive";
 import { PAD, OPEN_SANS, GLASS, waLink, Label, Heading, Grid, PetalSketch } from "@/components/site/SiteUI";
@@ -35,9 +36,9 @@ const GCC_COUNT = CLIENTS.filter((c) => c.region === "gcc").length;
    ════════════════════════════════════════════════════════════════ */
 
 const PAGE_URL = "https://ivoniz.com/website-development";
-const TITLE = "Website Development Company in Kerala, India | Ivoniz LLP";
+const TITLE = "Web Development Company in Calicut | Website Development, Kerala & Gulf";
 const DESCRIPTION =
-  "Custom, WordPress and ecommerce website development for businesses in Kerala, the UAE and the GCC. Fast, SEO-ready sites built to bring enquiries. Get a quote.";
+  "Web development company in Calicut building business websites, online stores and portals for Kerala, India and the Gulf. WordPress and custom builds, English and Arabic, delivered remotely from Kozhikode. Get a quote.";
 
 export const metadata = {
   title: { absolute: TITLE },
@@ -45,7 +46,7 @@ export const metadata = {
   alternates: { canonical: PAGE_URL },
   openGraph: {
     siteName: "Ivoniz LLP",
-    title: "Website Development Services for Growing Businesses | Ivoniz LLP",
+    title: TITLE,
     description: DESCRIPTION,
     url: PAGE_URL,
     type: "website",
@@ -53,7 +54,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Website Development Services for Growing Businesses | Ivoniz LLP",
+    title: TITLE,
     description: DESCRIPTION,
     images: ["/ivoniz-og-image.webp"],
   },
@@ -144,6 +145,9 @@ const MARKETS = [
         </Link>{" "}and{" "}
         <Link href="/website-development/website-development-company-qatar" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-white">
           Qatar
+        </Link>. Agencies can read about our{" "}
+        <Link href="/offshore-development-partner" className="text-white underline underline-offset-4 decoration-white/30 hover:decoration-white">
+          offshore development partnership
         </Link>.
       </>
     ),
@@ -162,7 +166,7 @@ const MARKETS = [
 
 /* Real, live client sites (from /works), one per market */
 const PROJECTS = [
-  { title: "Rivaura Hospital", category: "Healthcare", market: "Kerala, India", url: "https://www.rivaurahospital.com/", image: "/Portfolios/RIVAURA_HOSPITAL.webp" },
+  { title: "Rivaura Hospital", category: "Healthcare", market: "Kerala, India", url: "https://www.rivaurahospital.com/", image: "/Portfolios/RIVAURA_HOSPITAL.webp", alt: "Rivaura Hospital website built by Ivoniz, a website development company in Calicut" },
   { title: "CapitalCore", category: "Business Consulting", market: "UAE", url: "https://www.capitalcoreuae.com/", image: "/Portfolios/CAPITAL_CORE_UAE.webp" },
   { title: "Technical Trade Co.", category: "Engineering & IT Solutions", market: "Saudi Arabia", url: "https://techtrade.sa/", image: "/Portfolios/TECH_TRADE.webp" },
   { title: "Gaming Qatar", category: "Gaming & E-Commerce", market: "Qatar", url: "https://mygamehobbies.qa/", image: "/Portfolios/MYGAME_HOBBIES_ecommerce.webp" },
@@ -211,7 +215,7 @@ const schema = {
       "@type": "WebPage",
       "@id": `${PAGE_URL}#webpage`,
       url: PAGE_URL,
-      name: "Website Development Company in Kerala, India",
+      name: TITLE,
       description: DESCRIPTION,
       inLanguage: "en",
       isPartOf: { "@id": WEBSITE_ID },
@@ -252,17 +256,23 @@ export default function WebsiteDevelopmentPage() {
           <div className="mt-8"><Label>Website Development Services</Label></div>
 
           <h1 className="m-0 max-w-[1100px]" style={{ fontFamily: OPEN_SANS, fontWeight: 300, fontSize: "clamp(40px, 6.4vw, 96px)", lineHeight: 0.98, letterSpacing: "-0.03em", color: "#D9D9D9" }}>
-            Website Development Company in Kerala,{" "}
+            Web Development Company in Calicut,{" "}
             <span style={{ WebkitTextStroke: "1.5px rgba(217,217,217,0.45)", WebkitTextFillColor: "transparent", color: "transparent" }}>
-              for India and the Gulf
+              for Kerala, India and the Gulf
             </span>
           </h1>
 
           <div className="mt-10 grid lg:grid-cols-[1fr_auto] gap-8 lg:gap-16 items-end">
             <p className="text-white/60 text-[16px] sm:text-[18px] leading-relaxed max-w-[680px]">
-              We design and build business websites, online stores, product catalogues and web portals from our office
+              As a web development company in Calicut, we design and build business websites, online stores, product catalogues and web portals from our office
               in Kozhikode. Our live client sites include a hospital in Malappuram, a jewellery showroom in Kondotty,
               trading companies in Dubai and an online store in Qatar.
+              <HeroLinks links={[
+                ["Website development for UAE businesses", "/website-development/web-development-company-uae"],
+                ["Website development for Dubai companies", "/website-development/website-development-company-dubai"],
+                ["Website development for Qatar companies", "/website-development/website-development-company-qatar"],
+                ["Website development for Saudi companies", "/website-development/website-development-company-saudi-arabia"],
+              ]} />
             </p>
             <div className="flex flex-col sm:flex-row gap-3">
               <PillLink href="#quote" solid label="Request a Website Development Quote" location="hero" />
@@ -280,7 +290,7 @@ export default function WebsiteDevelopmentPage() {
           {/* trust strip — glass cards, only verifiable facts */}
           <ul className="mt-14 sm:mt-20 grid grid-cols-2 lg:grid-cols-4 gap-3">
             {[
-              [`${CLIENTS.length} live client websites`, `${KERALA_COUNT} in Kerala, ${GCC_COUNT} in the GCC`],
+              [`${CLIENTS.length} live client websites`, `${KERALA_COUNT} in Kerala, ${GCC_COUNT} in the GCC, ${CLIENTS.filter((c) => c.region === "africa").length} in Rwanda`],
               ["WordPress + Custom", "Under one team"],
               ["English + Arabic", "RTL builds for the GCC"],
               ["Main office in Palazhi", "Kozhikode, Kerala"],
@@ -300,7 +310,7 @@ export default function WebsiteDevelopmentPage() {
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-8 sm:mb-14">
             <div>
               <Label>Our Services</Label>
-              <Heading>Website development services we offer</Heading>
+              <Heading>Web development services in Calicut and beyond</Heading>
             </div>
             <Link href="/works" className="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-white/25 text-white text-[13px] font-medium whitespace-nowrap hover:bg-white hover:text-black transition-all duration-300">
               See our work <FiArrowUpRight aria-hidden="true" />
@@ -531,7 +541,7 @@ export default function WebsiteDevelopmentPage() {
             {PROJECTS.map((p) => (
               <a key={p.url} href={p.url} target="_blank" rel="noopener noreferrer" className="group block"><span className="sr-only">Opens in a new tab: </span>
                 <div className="relative aspect-[2/1] rounded-xl overflow-hidden bg-white border border-black/8 transition-shadow duration-500 group-hover:shadow-[0_20px_40px_-20px_rgba(0,0,0,0.25)]">
-                  <Image src={p.image} alt={`${p.title} website built by Ivoniz`} fill sizes="(max-width: 640px) 100vw, 50vw" className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.03]" />
+                  <Image src={p.image} alt={p.alt || `${p.title} website built by Ivoniz`} fill sizes="(max-width: 640px) 100vw, 50vw" className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.03]" />
                 </div>
                 <div className="mt-5 flex items-start justify-between gap-4">
                   <div>
@@ -555,7 +565,7 @@ export default function WebsiteDevelopmentPage() {
         <div className="relative mx-auto max-w-[1400px] grid lg:grid-cols-[340px_1fr] gap-10 lg:gap-20 items-start">
           <div>
             <Label>Why Ivoniz</Label>
-            <Heading>Why businesses choose Ivoniz</Heading>
+            <Heading>Why businesses choose our web development company in Calicut</Heading>
             <div className="mt-8">
               <PillLink href="/contact" label="Talk to Our Development Team" location="why_ivoniz" />
             </div>
